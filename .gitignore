@@ -23,3 +23,22 @@ client_data_full/
 client_data_full_all/
 geodata_tmp/
 AL-Game/data/static_data/static_data.xml
+
+# one-time fix scripts - local only, ne pusim
+fix_*.py
+fix_*.sh
+find_*.py
+find_*.sh
+check_*.py
+gen_*.py
+verify_*.py
+rewrite_*.py
+inspect_*.py
+list_*.py
+show_*.py
+test_log.py
+search_kill.py
+split_pernon.py
+upgrade_to_java21_84.py
+*.bak_direct
+*.bak
