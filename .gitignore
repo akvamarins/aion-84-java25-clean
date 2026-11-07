@@ -1,0 +1,15 @@
+AL-Game/cache/
+AL-Game/target/
+AL-Game/log/
+AL-Login/cache/
+AL-Login/target/
+AL-Login/log/
+AL-Chat/target/
+AL-Commons/target/
+*.log
+*.class
+*.jar
+.DS_Store
+backups/
+geodata_tmp/
+logs/
