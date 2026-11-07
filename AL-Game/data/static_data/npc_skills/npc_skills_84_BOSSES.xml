@@ -1,0 +1,2932 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc_skill_templates>
+    <npcskills npcid="252434">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="252435">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="252436">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="252437">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="252438">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="252439">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="252440">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="252441">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="252442">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="252443">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="252464">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="252465">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="252466">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="252467">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="252468">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="252469">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="252470">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="252471">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="252472">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="252473">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="257102">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="257103">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="257104">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="257105">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="257106">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="257107">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="257108">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="257109">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="257110">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="257111">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="257147">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="257148">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="257149">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="257150">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="257151">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="257152">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="257153">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="257154">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="257155">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="257156">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="257702">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="257703">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="257704">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="257705">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="257706">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="257707">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="257708">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="257709">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="257710">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="257711">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="257747">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="257748">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="257749">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="257750">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="257751">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="257752">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="257753">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="257754">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="257755">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="257756">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="650016">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="650017">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="650018">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="650019">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="650020">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="650021">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="650022">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="650023">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="650024">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="650025">
+        <npcskill skillid="23370" skilllevel="80" probability="25" minhp="100" maxhp="100"/>
+        <npcskill skillid="23371" skilllevel="80" probability="20" minhp="75" maxhp="100"/>
+        <npcskill skillid="23372" skilllevel="80" probability="20" minhp="50" maxhp="75"/>
+        <npcskill skillid="23373" skilllevel="80" probability="15" minhp="25" maxhp="50"/>
+        <npcskill skillid="23374" skilllevel="80" probability="15" minhp="0" maxhp="25"/>
+        <npcskill skillid="22961" skilllevel="80" probability="30"/>
+        <npcskill skillid="22954" skilllevel="80" probability="25"/>
+        <npcskill skillid="22956" skilllevel="80" probability="20"/>
+        <npcskill skillid="20900" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="650026">
+        <npcskill skillid="23370" skilllevel="80" probability="25" minhp="100" maxhp="100"/>
+        <npcskill skillid="23371" skilllevel="80" probability="20" minhp="75" maxhp="100"/>
+        <npcskill skillid="23372" skilllevel="80" probability="20" minhp="50" maxhp="75"/>
+        <npcskill skillid="23373" skilllevel="80" probability="15" minhp="25" maxhp="50"/>
+        <npcskill skillid="23374" skilllevel="80" probability="15" minhp="0" maxhp="25"/>
+        <npcskill skillid="22961" skilllevel="80" probability="30"/>
+        <npcskill skillid="22954" skilllevel="80" probability="25"/>
+        <npcskill skillid="22956" skilllevel="80" probability="20"/>
+        <npcskill skillid="20900" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="650027">
+        <npcskill skillid="23370" skilllevel="80" probability="25" minhp="100" maxhp="100"/>
+        <npcskill skillid="23371" skilllevel="80" probability="20" minhp="75" maxhp="100"/>
+        <npcskill skillid="23372" skilllevel="80" probability="20" minhp="50" maxhp="75"/>
+        <npcskill skillid="23373" skilllevel="80" probability="15" minhp="25" maxhp="50"/>
+        <npcskill skillid="23374" skilllevel="80" probability="15" minhp="0" maxhp="25"/>
+        <npcskill skillid="22961" skilllevel="80" probability="30"/>
+        <npcskill skillid="22954" skilllevel="80" probability="25"/>
+        <npcskill skillid="22956" skilllevel="80" probability="20"/>
+        <npcskill skillid="20900" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="650028">
+        <npcskill skillid="23370" skilllevel="80" probability="25" minhp="100" maxhp="100"/>
+        <npcskill skillid="23371" skilllevel="80" probability="20" minhp="75" maxhp="100"/>
+        <npcskill skillid="23372" skilllevel="80" probability="20" minhp="50" maxhp="75"/>
+        <npcskill skillid="23373" skilllevel="80" probability="15" minhp="25" maxhp="50"/>
+        <npcskill skillid="23374" skilllevel="80" probability="15" minhp="0" maxhp="25"/>
+        <npcskill skillid="22961" skilllevel="80" probability="30"/>
+        <npcskill skillid="22954" skilllevel="80" probability="25"/>
+        <npcskill skillid="22956" skilllevel="80" probability="20"/>
+        <npcskill skillid="20900" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="650291">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="650440">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="650748">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="652353">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="652892">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="655465">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="656127">
+        <npcskill skillid="23370" skilllevel="80" probability="25" minhp="100" maxhp="100"/>
+        <npcskill skillid="23371" skilllevel="80" probability="20" minhp="75" maxhp="100"/>
+        <npcskill skillid="23372" skilllevel="80" probability="20" minhp="50" maxhp="75"/>
+        <npcskill skillid="23373" skilllevel="80" probability="15" minhp="25" maxhp="50"/>
+        <npcskill skillid="23374" skilllevel="80" probability="15" minhp="0" maxhp="25"/>
+        <npcskill skillid="22961" skilllevel="80" probability="30"/>
+        <npcskill skillid="22954" skilllevel="80" probability="25"/>
+        <npcskill skillid="22956" skilllevel="80" probability="20"/>
+        <npcskill skillid="20900" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="656266">
+        <npcskill skillid="23370" skilllevel="80" probability="25" minhp="100" maxhp="100"/>
+        <npcskill skillid="23371" skilllevel="80" probability="20" minhp="75" maxhp="100"/>
+        <npcskill skillid="23372" skilllevel="80" probability="20" minhp="50" maxhp="75"/>
+        <npcskill skillid="23373" skilllevel="80" probability="15" minhp="25" maxhp="50"/>
+        <npcskill skillid="23374" skilllevel="80" probability="15" minhp="0" maxhp="25"/>
+        <npcskill skillid="22961" skilllevel="80" probability="30"/>
+        <npcskill skillid="22954" skilllevel="80" probability="25"/>
+        <npcskill skillid="22956" skilllevel="80" probability="20"/>
+        <npcskill skillid="20900" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="656276">
+        <npcskill skillid="23370" skilllevel="80" probability="25" minhp="100" maxhp="100"/>
+        <npcskill skillid="23371" skilllevel="80" probability="20" minhp="75" maxhp="100"/>
+        <npcskill skillid="23372" skilllevel="80" probability="20" minhp="50" maxhp="75"/>
+        <npcskill skillid="23373" skilllevel="80" probability="15" minhp="25" maxhp="50"/>
+        <npcskill skillid="23374" skilllevel="80" probability="15" minhp="0" maxhp="25"/>
+        <npcskill skillid="22961" skilllevel="80" probability="30"/>
+        <npcskill skillid="22954" skilllevel="80" probability="25"/>
+        <npcskill skillid="22956" skilllevel="80" probability="20"/>
+        <npcskill skillid="20900" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="656410">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="656411">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="656412">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="656413">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="656414">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="657407">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="657408">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="657409">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="658669">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="658670">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="659226">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="659227">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="659232">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="659233">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="659238">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="659239">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="659244">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="659245">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="660773">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="660774">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="660775">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="660776">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="660777">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="660778">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="661284">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="661285">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="663198">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="663201">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="663206">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="663214">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="663466">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="663469">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="663475">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="663476">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="663504">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="663505">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="663506">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="663507">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="663512">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="663520">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="663522">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="663524">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="663531">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="663533">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="663543">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="663545">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="663569">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="663571">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="663580">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="663584">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="663598">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="663599">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="663618">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="663619">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="663708">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="663715">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="663721">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="663728">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="663738">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="663739">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="663746">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="663755">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="663756">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="663763">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="663764">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="663772">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="663773">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="663782">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="663783">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="663793">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="663794">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="663795">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="663810">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="663811">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="663812">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="663821">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="663829">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="663830">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="663831">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="663839">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="663842">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="663843">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="663844">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="664023">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="664024">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="664025">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="664026">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="664027">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="664028">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="664029">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="664068">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="664069">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="664070">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="664071">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="664072">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="664073">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="664074">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="807470">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="807510">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="807539">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="807622">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="807623">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="842030">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="842031">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="842032">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="842033">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="842034">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="842035">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="842036">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="842037">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="842038">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="842039">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="842040">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="842041">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="842042">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="842043">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="842044">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="842045">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="842046">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="842047">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="842048">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="842049">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="842050">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="842051">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="842052">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="842053">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="842054">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="842328">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="842329">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="842330">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="842331">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="842332">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="842333">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="842334">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="842335">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858112">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858113">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858114">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858115">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858128">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858129">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858130">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858131">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858134">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858135">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858136">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858137">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858138">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858140">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858142">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858143">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858144">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858145">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858146">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858147">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858148">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858150">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858153">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858154">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858156">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858157">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858158">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858160">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858161">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858162">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858163">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858164">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858165">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858166">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858167">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858168">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858169">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858170">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858172">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858173">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858174">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858175">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858176">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858177">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858178">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858180">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858192">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858193">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858194">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858195">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858196">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858197">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858198">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858199">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858200">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858201">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858202">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858203">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858204">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858205">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858206">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858207">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858208">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858209">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858210">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858211">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858212">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858213">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858214">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858215">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858216">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858217">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858218">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858219">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858220">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858221">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858222">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858223">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858224">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858225">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858226">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858227">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858228">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858229">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858230">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858231">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858232">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858233">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858234">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858235">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858236">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858237">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858238">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858239">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858240">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858241">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858242">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858243">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858244">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858245">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858246">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858247">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858257">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858258">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858259">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858260">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858261">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858262">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858263">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858264">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858265">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858266">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858267">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858271">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858272">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858273">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858274">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858275">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858276">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858277">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858284">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858285">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858286">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858287">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858288">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858289">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858290">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858291">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858292">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858293">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858313">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858326">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858327">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858328">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858329">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858330">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858331">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858332">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858333">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858334">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858335">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858336">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858337">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858338">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858339">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858340">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858341">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858342">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858343">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858344">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858345">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858347">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858348">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858349">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858350">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858351">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858352">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858353">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858355">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858365">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858366">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858367">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858368">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858369">
+        <npcskill skillid="23370" skilllevel="80" probability="25" minhp="100" maxhp="100"/>
+        <npcskill skillid="23371" skilllevel="80" probability="20" minhp="75" maxhp="100"/>
+        <npcskill skillid="23372" skilllevel="80" probability="20" minhp="50" maxhp="75"/>
+        <npcskill skillid="23373" skilllevel="80" probability="15" minhp="25" maxhp="50"/>
+        <npcskill skillid="23374" skilllevel="80" probability="15" minhp="0" maxhp="25"/>
+        <npcskill skillid="22961" skilllevel="80" probability="30"/>
+        <npcskill skillid="22954" skilllevel="80" probability="25"/>
+        <npcskill skillid="22956" skilllevel="80" probability="20"/>
+        <npcskill skillid="20900" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="858376">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858387">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858396">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858397">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858398">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858399">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858471">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="858472">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858473">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858611">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858727">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858832">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="858864">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="858865">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="858897">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="858985">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="859017">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="859055">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="859059">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="859060">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="859062">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="859063">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="859064">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="859065">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="859083">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="859084">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="859085">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="859086">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="859087">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="859088">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="859089">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="859090">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="859182">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="859183">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="859184">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="859185">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="859186">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="859187">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="859188">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="859189">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="859190">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="859191">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="859192">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="859193">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="859194">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="859195">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="859196">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="859197">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="859198">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="859199">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="859200">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="859228">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="859229">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="859236">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="859250">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="859251">
+        <npcskill skillid="22961" skilllevel="80" probability="15"/>
+        <npcskill skillid="22954" skilllevel="80" probability="15"/>
+        <npcskill skillid="17542" skilllevel="80" probability="10"/>
+    </npcskills>
+    <npcskills npcid="859286">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="859287">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="859288">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="859289">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="859290">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="859291">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="859292">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="859293">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="859303">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="859310">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="859311">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="859312">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="859313">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+    <npcskills npcid="859314">
+        <npcskill skillid="22961" skilllevel="80" probability="20"/>
+        <npcskill skillid="22954" skilllevel="80" probability="20"/>
+        <npcskill skillid="22956" skilllevel="80" probability="15"/>
+        <npcskill skillid="22947" skilllevel="80" probability="15" minhp="50" maxhp="100"/>
+        <npcskill skillid="22924" skilllevel="80" probability="10" minhp="0" maxhp="50"/>
+    </npcskills>
+</npc_skill_templates>

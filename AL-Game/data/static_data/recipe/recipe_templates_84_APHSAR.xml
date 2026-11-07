@@ -1,0 +1,307 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<recipe_templates>
+    <recipe_template id="155205159" nameid="0" skillid="40001" race="PC_ALL" skillpoint="1" dp="0" productid="152080231" quantity="1">
+        <component quantity="5" itemid="152003043"/>
+    </recipe_template>
+    <recipe_template id="155205160" nameid="0" skillid="40001" race="PC_ALL" skillpoint="1" dp="0" productid="152080231" quantity="1">
+        <component quantity="5" itemid="152003043"/>
+    </recipe_template>
+    <recipe_template id="155205161" nameid="0" skillid="40011" race="PC_ALL" skillpoint="1" dp="0" productid="152080231" quantity="1">
+        <component quantity="5" itemid="152003043"/>
+        <component quantity="5" itemid="152003044"/>
+    </recipe_template>
+    <recipe_template id="155205162" nameid="0" skillid="40011" race="PC_ALL" skillpoint="1" dp="0" productid="100050329" quantity="1">
+        <component quantity="120" itemid="152003072"/>
+    </recipe_template>
+    <recipe_template id="155205163" nameid="0" skillid="40011" race="PC_ALL" skillpoint="1" dp="0" productid="166250001" quantity="1">
+        <component quantity="5" itemid="152080233"/>
+        <component quantity="5" itemid="152080234"/>
+    </recipe_template>
+    <recipe_template id="155205164" nameid="0" skillid="40011" race="PC_ALL" skillpoint="1" dp="0" productid="164200001" quantity="1">
+        <component quantity="90" itemid="188120225"/>
+        <component quantity="1" itemid="152080236"/>
+    </recipe_template>
+    <recipe_template id="155205165" nameid="0" skillid="40011" race="PC_ALL" skillpoint="1" dp="0" productid="188970032" quantity="1">
+        <component quantity="2" itemid="152080233"/>
+        <component quantity="1" itemid="152080235"/>
+        <component quantity="1" itemid="152080240"/>
+    </recipe_template>
+    <recipe_template id="155205166" nameid="0" skillid="40011" race="PC_ALL" skillpoint="10" dp="0" productid="188077568" quantity="1">
+        <component quantity="90" itemid="188120225"/>
+        <component quantity="300" itemid="152003072"/>
+        <component quantity="1" itemid="152080232"/>
+        <component quantity="50" itemid="152003070"/>
+    </recipe_template>
+    <recipe_template id="155205167" nameid="0" skillid="40011" race="PC_ALL" skillpoint="10" dp="0" productid="188077569" quantity="1">
+        <component quantity="70" itemid="188120225"/>
+        <component quantity="250" itemid="152003072"/>
+        <component quantity="1" itemid="152080241"/>
+        <component quantity="50" itemid="152003071"/>
+    </recipe_template>
+    <recipe_template id="155205168" nameid="0" skillid="40011" race="PC_ALL" skillpoint="10" dp="0" productid="188077570" quantity="1">
+        <component quantity="70" itemid="188120225"/>
+        <component quantity="250" itemid="152003072"/>
+        <component quantity="1" itemid="152080241"/>
+        <component quantity="50" itemid="152003071"/>
+    </recipe_template>
+    <recipe_template id="155205169" nameid="0" skillid="40011" race="PC_ALL" skillpoint="10" dp="0" productid="188077571" quantity="1">
+        <component quantity="70" itemid="188120225"/>
+        <component quantity="250" itemid="152003072"/>
+        <component quantity="1" itemid="152080241"/>
+        <component quantity="50" itemid="152003071"/>
+    </recipe_template>
+    <recipe_template id="155205170" nameid="0" skillid="40011" race="PC_ALL" skillpoint="10" dp="0" productid="188077572" quantity="1">
+        <component quantity="70" itemid="188120225"/>
+        <component quantity="250" itemid="152003072"/>
+        <component quantity="1" itemid="152080241"/>
+        <component quantity="50" itemid="152003071"/>
+    </recipe_template>
+    <recipe_template id="155205171" nameid="0" skillid="40011" race="PC_ALL" skillpoint="10" dp="0" productid="188077573" quantity="1">
+        <component quantity="70" itemid="188120225"/>
+        <component quantity="250" itemid="152003072"/>
+        <component quantity="1" itemid="152080241"/>
+        <component quantity="50" itemid="152003071"/>
+    </recipe_template>
+    <recipe_template id="155205172" nameid="0" skillid="40011" race="PC_ALL" skillpoint="10" dp="0" productid="188077574" quantity="1">
+        <component quantity="70" itemid="188120225"/>
+        <component quantity="250" itemid="152003072"/>
+        <component quantity="1" itemid="152080241"/>
+        <component quantity="50" itemid="152003071"/>
+    </recipe_template>
+    <recipe_template id="155205173" nameid="0" skillid="40001" race="PC_ALL" skillpoint="1" dp="0" productid="188072797" quantity="1">
+        <component quantity="6" itemid="152080149"/>
+    </recipe_template>
+    <recipe_template id="155205174" nameid="0" skillid="40001" race="PC_ALL" skillpoint="1" dp="0" productid="188072798" quantity="1">
+        <component quantity="1" itemid="188072798"/>
+        <component quantity="3" itemid="152080149"/>
+    </recipe_template>
+    <recipe_template id="155205175" nameid="0" skillid="40001" race="PC_ALL" skillpoint="1" dp="0" productid="188076107" quantity="1">
+        <component quantity="1" itemid="188076107"/>
+        <component quantity="1" itemid="166025100"/>
+        <component quantity="9" itemid="166024100"/>
+    </recipe_template>
+    <recipe_template id="155205176" nameid="0" skillid="40001" race="PC_ALL" skillpoint="1" dp="0" productid="188076099" quantity="1">
+        <component quantity="1" itemid="188076099"/>
+        <component quantity="1" itemid="166025100"/>
+        <component quantity="9" itemid="166024100"/>
+    </recipe_template>
+    <recipe_template id="155205177" nameid="0" skillid="40011" race="PC_ALL" skillpoint="1" dp="0" productid="188077684" quantity="1">
+        <component quantity="20" itemid="152003070"/>
+        <component quantity="20" itemid="152003071"/>
+    </recipe_template>
+    <recipe_template id="155205178" nameid="0" skillid="40011" race="PC_ALL" skillpoint="1" dp="0" productid="186030068" quantity="1">
+        <component quantity="15" itemid="152003072"/>
+        <component quantity="60" itemid="152003070"/>
+        <component quantity="1" itemid="152080235"/>
+    </recipe_template>
+    <recipe_template id="155205179" nameid="0" skillid="40011" race="PC_ALL" skillpoint="1" dp="0" productid="186030069" quantity="1">
+        <component quantity="60" itemid="152003071"/>
+        <component quantity="60" itemid="152003070"/>
+        <component quantity="1" itemid="152080242"/>
+    </recipe_template>
+    <recipe_template id="155205182" nameid="0" skillid="40001" race="PC_ALL" skillpoint="1" dp="0" productid="188077736" quantity="1">
+        <component quantity="1" itemid="152080219"/>
+    </recipe_template>
+    <recipe_template id="155205183" nameid="0" skillid="40001" race="PC_ALL" skillpoint="1" dp="0" productid="188071863" quantity="1">
+        <component quantity="1" itemid="188071863"/>
+        <component quantity="5" itemid="166070000"/>
+    </recipe_template>
+    <recipe_template id="155205184" nameid="0" skillid="40001" race="PC_ALL" skillpoint="1" dp="0" productid="188071865" quantity="1">
+        <component quantity="1" itemid="188071865"/>
+        <component quantity="5" itemid="166070000"/>
+    </recipe_template>
+    <recipe_template id="155205185" nameid="0" skillid="40011" race="PC_ALL" skillpoint="1" dp="0" productid="188077820" quantity="1">
+        <component quantity="5" itemid="152080246"/>
+        <component quantity="3" itemid="152080247"/>
+        <component quantity="1" itemid="152080233"/>
+        <component quantity="20" itemid="152003072"/>
+        <component quantity="5" itemid="152080235"/>
+    </recipe_template>
+    <recipe_template id="155205186" nameid="0" skillid="40011" race="PC_ALL" skillpoint="1" dp="0" productid="186030070" quantity="1">
+        <component quantity="1" itemid="186020213"/>
+        <component quantity="1" itemid="152080241"/>
+    </recipe_template>
+    <recipe_template id="155205188" nameid="0" skillid="40011" race="PC_ALL" skillpoint="1" dp="0" productid="188077821" quantity="1">
+        <component quantity="10" itemid="152080248"/>
+        <component quantity="10" itemid="186020070"/>
+    </recipe_template>
+    <recipe_template id="155205189" nameid="0" skillid="40011" race="PC_ALL" skillpoint="1" dp="0" productid="188077827" quantity="1">
+        <component quantity="10" itemid="152080249"/>
+        <component quantity="30" itemid="186020070"/>
+    </recipe_template>
+    <recipe_template id="155205190" nameid="0" skillid="40011" race="PC_ALL" skillpoint="1" dp="0" productid="188077833" quantity="1">
+        <component quantity="10" itemid="152080250"/>
+        <component quantity="50" itemid="186020070"/>
+    </recipe_template>
+    <recipe_template id="155205191" nameid="0" skillid="40011" race="PC_ALL" skillpoint="1" dp="0" productid="188077839" quantity="1">
+        <component quantity="10" itemid="152080250"/>
+        <component quantity="50" itemid="186020070"/>
+    </recipe_template>
+    <recipe_template id="155205192" nameid="0" skillid="40011" race="PC_ALL" skillpoint="1" dp="0" productid="188077845" quantity="1">
+        <component quantity="10" itemid="152080248"/>
+        <component quantity="10" itemid="186020070"/>
+    </recipe_template>
+    <recipe_template id="155205193" nameid="0" skillid="40011" race="PC_ALL" skillpoint="1" dp="0" productid="188077846" quantity="1">
+        <component quantity="10" itemid="152080248"/>
+        <component quantity="10" itemid="186020070"/>
+    </recipe_template>
+    <recipe_template id="155205194" nameid="0" skillid="40011" race="PC_ALL" skillpoint="1" dp="0" productid="188077847" quantity="1">
+        <component quantity="10" itemid="152080249"/>
+        <component quantity="30" itemid="186020070"/>
+    </recipe_template>
+    <recipe_template id="155205195" nameid="0" skillid="40011" race="PC_ALL" skillpoint="1" dp="0" productid="188077848" quantity="1">
+        <component quantity="10" itemid="152080249"/>
+        <component quantity="30" itemid="186020070"/>
+    </recipe_template>
+    <recipe_template id="155205196" nameid="0" skillid="40011" race="PC_ALL" skillpoint="1" dp="0" productid="188077849" quantity="1">
+        <component quantity="10" itemid="152080250"/>
+        <component quantity="50" itemid="186020070"/>
+    </recipe_template>
+    <recipe_template id="155205197" nameid="0" skillid="40011" race="PC_ALL" skillpoint="1" dp="0" productid="188077850" quantity="1">
+        <component quantity="10" itemid="152080250"/>
+        <component quantity="50" itemid="186020070"/>
+    </recipe_template>
+    <recipe_template id="155205198" nameid="0" skillid="40011" race="PC_ALL" skillpoint="1" dp="0" productid="188077851" quantity="1">
+        <component quantity="10" itemid="152080250"/>
+        <component quantity="50" itemid="186020070"/>
+    </recipe_template>
+    <recipe_template id="155205199" nameid="0" skillid="40011" race="PC_ALL" skillpoint="1" dp="0" productid="188077852" quantity="1">
+        <component quantity="10" itemid="152080250"/>
+        <component quantity="50" itemid="186020070"/>
+    </recipe_template>
+    <recipe_template id="155205200" nameid="0" skillid="40011" race="PC_ALL" skillpoint="1" dp="0" productid="188077853" quantity="1">
+        <component quantity="10" itemid="152080250"/>
+        <component quantity="50" itemid="186020070"/>
+    </recipe_template>
+    <recipe_template id="155205201" nameid="0" skillid="40011" race="PC_ALL" skillpoint="1" dp="0" productid="188077854" quantity="1">
+        <component quantity="10" itemid="152080250"/>
+        <component quantity="50" itemid="186020070"/>
+    </recipe_template>
+    <recipe_template id="155205202" nameid="0" skillid="40011" race="PC_ALL" skillpoint="1" dp="0" productid="188077855" quantity="1">
+        <component quantity="10" itemid="152080250"/>
+        <component quantity="50" itemid="186020070"/>
+    </recipe_template>
+    <recipe_template id="155205203" nameid="0" skillid="40011" race="PC_ALL" skillpoint="1" dp="0" productid="188077856" quantity="1">
+        <component quantity="10" itemid="152080250"/>
+        <component quantity="50" itemid="186020070"/>
+    </recipe_template>
+    <recipe_template id="155205204" nameid="0" skillid="40011" race="PC_ALL" skillpoint="1" dp="0" productid="188605134" quantity="1">
+        <component quantity="1" itemid="152080251"/>
+        <component quantity="1" itemid="152080252"/>
+    </recipe_template>
+    <recipe_template id="155205205" nameid="0" skillid="40011" race="PC_ALL" skillpoint="1" dp="0" productid="188078036" quantity="1">
+        <component quantity="10" itemid="152080250"/>
+        <component quantity="50" itemid="186020070"/>
+    </recipe_template>
+    <recipe_template id="155205206" nameid="0" skillid="40011" race="PC_ALL" skillpoint="1" dp="0" productid="188078042" quantity="1">
+        <component quantity="10" itemid="152080250"/>
+        <component quantity="50" itemid="186020070"/>
+    </recipe_template>
+    <recipe_template id="155205207" nameid="0" skillid="40011" race="PC_ALL" skillpoint="1" dp="0" productid="188078048" quantity="1">
+        <component quantity="10" itemid="152080250"/>
+        <component quantity="50" itemid="186020070"/>
+    </recipe_template>
+    <recipe_template id="155205208" nameid="0" skillid="40011" race="PC_ALL" skillpoint="1" dp="0" productid="188078049" quantity="1">
+        <component quantity="100" itemid="152080250"/>
+    </recipe_template>
+    <recipe_template id="155205209" nameid="0" skillid="40011" race="PC_ALL" skillpoint="1" dp="0" productid="188078050" quantity="1">
+        <component quantity="100" itemid="152080249"/>
+    </recipe_template>
+    <recipe_template id="155205210" nameid="0" skillid="40011" race="PC_ALL" skillpoint="1" dp="0" productid="188078051" quantity="1">
+        <component quantity="100" itemid="152080248"/>
+    </recipe_template>
+    <recipe_template id="155205211" nameid="0" skillid="40011" race="PC_ALL" skillpoint="1" dp="0" productid="190095275" quantity="1">
+        <component quantity="1" itemid="152080253"/>
+        <component quantity="1" itemid="152080254"/>
+    </recipe_template>
+    <recipe_template id="155205212" nameid="0" skillid="40011" race="PC_ALL" skillpoint="1" dp="0" productid="188078077" quantity="1">
+        <component quantity="4" itemid="152080253"/>
+        <component quantity="20" itemid="166070000"/>
+        <component quantity="4" itemid="152080253"/>
+        <component quantity="20" itemid="166070001"/>
+        <component quantity="4" itemid="152080253"/>
+        <component quantity="20" itemid="166070002"/>
+    </recipe_template>
+    <recipe_template id="155205213" nameid="0" skillid="40001" race="PC_ALL" skillpoint="1" dp="0" productid="166027003" quantity="3">
+        <component quantity="4" itemid="152080219"/>
+    </recipe_template>
+    <recipe_template id="155205214" nameid="0" skillid="40011" race="PC_ALL" skillpoint="1" dp="0" productid="188078256" quantity="1">
+        <component quantity="50" itemid="186020250"/>
+        <component quantity="1" itemid="152080256"/>
+    </recipe_template>
+    <recipe_template id="155205218" nameid="0" skillid="40001" race="PC_ALL" skillpoint="1" dp="0" productid="166027000" quantity="1">
+        <component quantity="1" itemid="166027002"/>
+    </recipe_template>
+    <recipe_template id="155205219" nameid="0" skillid="40001" race="PC_ALL" skillpoint="1" dp="0" productid="166027003" quantity="1">
+        <component quantity="10" itemid="166027000"/>
+    </recipe_template>
+    <recipe_template id="155205220" nameid="0" skillid="40011" race="PC_ALL" skillpoint="1" dp="0" productid="164010259" quantity="1">
+        <component quantity="20" itemid="152003070"/>
+        <component quantity="20" itemid="152003071"/>
+    </recipe_template>
+    <recipe_template id="155205221" nameid="0" skillid="40011" race="PC_ALL" skillpoint="1" dp="0" productid="164010260" quantity="1">
+        <component quantity="20" itemid="152003070"/>
+        <component quantity="20" itemid="152003071"/>
+    </recipe_template>
+    <recipe_template id="155205222" nameid="0" skillid="40001" race="PC_ALL" skillpoint="1" dp="0" productid="190095285" quantity="1">
+        <component quantity="1" itemid="152080260"/>
+    </recipe_template>
+    <recipe_template id="155205223" nameid="0" skillid="40001" race="PC_ALL" skillpoint="1" dp="0" productid="190095286" quantity="1">
+        <component quantity="6" itemid="152080260"/>
+    </recipe_template>
+    <recipe_template id="155205224" nameid="0" skillid="40001" race="PC_ALL" skillpoint="1" dp="0" productid="190095287" quantity="1">
+        <component quantity="15" itemid="152080260"/>
+        <component quantity="3" itemid="190095287"/>
+    </recipe_template>
+    <recipe_template id="155205225" nameid="0" skillid="40001" race="PC_ALL" skillpoint="1" dp="0" productid="190095289" quantity="1">
+        <component quantity="40" itemid="152080260"/>
+        <component quantity="1" itemid="190095289"/>
+    </recipe_template>
+    <recipe_template id="155205226" nameid="0" skillid="40001" race="PC_ALL" skillpoint="1" dp="0" productid="188078373" quantity="1">
+        <component quantity="1" itemid="152080261"/>
+        <component quantity="10" itemid="186020070"/>
+    </recipe_template>
+    <recipe_template id="155205227" nameid="0" skillid="40001" race="PC_ALL" skillpoint="1" dp="0" productid="188078374" quantity="1">
+        <component quantity="1" itemid="152080261"/>
+        <component quantity="25" itemid="186020070"/>
+    </recipe_template>
+    <recipe_template id="155205228" nameid="0" skillid="40001" race="PC_ALL" skillpoint="1" dp="0" productid="188078375" quantity="1">
+        <component quantity="1" itemid="152080261"/>
+        <component quantity="50" itemid="186020070"/>
+    </recipe_template>
+    <recipe_template id="155205229" nameid="0" skillid="40011" race="PC_ALL" skillpoint="1" dp="0" productid="160020089" quantity="1">
+        <component quantity="3" itemid="152080262"/>
+        <component quantity="1" itemid="186020070"/>
+    </recipe_template>
+    <recipe_template id="155205230" nameid="0" skillid="40001" race="PC_ALL" skillpoint="1" dp="0" productid="188077915" quantity="1">
+        <component quantity="1" itemid="188120308"/>
+    </recipe_template>
+    <recipe_template id="155205231" nameid="0" skillid="40001" race="PC_ALL" skillpoint="1" dp="0" productid="190095303" quantity="1">
+        <component quantity="1" itemid="152080265"/>
+    </recipe_template>
+    <recipe_template id="155205232" nameid="0" skillid="40001" race="PC_ALL" skillpoint="1" dp="0" productid="188078510" quantity="1">
+        <component quantity="6" itemid="152080265"/>
+    </recipe_template>
+    <recipe_template id="155205233" nameid="0" skillid="40001" race="PC_ALL" skillpoint="1" dp="0" productid="188078511" quantity="1">
+        <component quantity="15" itemid="152080265"/>
+        <component quantity="3" itemid="190095307"/>
+    </recipe_template>
+    <recipe_template id="155205234" nameid="0" skillid="40001" race="PC_ALL" skillpoint="1" dp="0" productid="190095289" quantity="1">
+        <component quantity="40" itemid="152080265"/>
+        <component quantity="1" itemid="190095289"/>
+    </recipe_template>
+    <recipe_template id="155205235" nameid="0" skillid="40001" race="PC_ALL" skillpoint="1" dp="0" productid="190095314" quantity="1">
+        <component quantity="1" itemid="152080266"/>
+    </recipe_template>
+    <recipe_template id="155205236" nameid="0" skillid="40001" race="PC_ALL" skillpoint="1" dp="0" productid="188078607" quantity="1">
+        <component quantity="6" itemid="152080266"/>
+    </recipe_template>
+    <recipe_template id="155205237" nameid="0" skillid="40001" race="PC_ALL" skillpoint="1" dp="0" productid="188078608" quantity="1">
+        <component quantity="15" itemid="152080266"/>
+        <component quantity="3" itemid="190095316"/>
+    </recipe_template>
+    <recipe_template id="155205238" nameid="0" skillid="40001" race="PC_ALL" skillpoint="1" dp="0" productid="190095289" quantity="1">
+        <component quantity="40" itemid="152080266"/>
+        <component quantity="1" itemid="190095289"/>
+    </recipe_template>
+</recipe_templates>
