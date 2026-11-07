@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<spawns>
+    <!-- 8.4 auto-generated spawn for IDDragon_Twin (302880000) -->
+    <spawn_map map="302880000">
+        <spawn npc_id="831331" x="667.013" y="455.302" z="680.185" h="0" static="true">
+            
+        </spawn>
+        <!-- Obelisk -->
+        <spawn npc_id="700955" x="672.013" y="460.302" z="680.185" h="0" static="true"/>
+    </spawn_map>
+</spawns>

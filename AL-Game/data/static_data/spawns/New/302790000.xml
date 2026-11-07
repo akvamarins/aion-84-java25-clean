@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<spawns>
+    <!-- 8.4 auto-generated spawn for IDEvent_Legion_02 (302790000) -->
+    <spawn_map map="302790000">
+        <spawn npc_id="831331" x="185.910" y="385.140" z="500.000" h="0" static="true">
+            
+        </spawn>
+        <!-- Obelisk -->
+        <spawn npc_id="700955" x="190.910" y="390.140" z="500.000" h="0" static="true"/>
+    </spawn_map>
+</spawns>

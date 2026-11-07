@@ -13,3 +13,13 @@ AL-Commons/target/
 backups/
 geodata_tmp/
 logs/
+# backups / generated
+*.bak
+*.bak_direct
+*.bak_*
+client_data/
+client_data_bxml_converted/
+client_data_full/
+client_data_full_all/
+geodata_tmp/
+AL-Game/data/static_data/static_data.xml

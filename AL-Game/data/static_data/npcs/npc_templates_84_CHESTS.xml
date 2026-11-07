@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc_templates>
+    <npc_template npc_id="655269" level="1" name="IDF7_Weapon_S_Box" name_id="0" name_desc="IDF7_Weapon_S_Box" height="1.0" rank="NOVICE" rating="NORMAL" race="NONE" tribe="FIELD_OBJECT" type="CHEST" ai="chest" srange="0" arange="0" adelay="0" arate="0" hpgauge="1">
+        <stats maxHp="1000" maxXp="0" main_hand_attack="0" main_hand_accuracy="0" pdef="0" mresist="0" power="0" evasion="0" accuracy="0">
+            <speeds walk="0" run="0" run_fight="0"/>
+        </stats>
+        <bound_radius front="0.5" side="0.5" upper="0.5"/>
+    </npc_template>
+    <npc_template npc_id="662128" level="1" name="IDF8_Dragon_Altar_F_Boom_Box_01" name_id="0" name_desc="IDF8_Dragon_Altar_F_Boom_Box_01" height="1.0" rank="NOVICE" rating="NORMAL" race="NONE" tribe="FIELD_OBJECT" type="CHEST" ai="chest" srange="0" arange="0" adelay="0" arate="0" hpgauge="1">
+        <stats maxHp="1000" maxXp="0" main_hand_attack="0" main_hand_accuracy="0" pdef="0" mresist="0" power="0" evasion="0" accuracy="0">
+            <speeds walk="0" run="0" run_fight="0"/>
+        </stats>
+        <bound_radius front="0.5" side="0.5" upper="0.5"/>
+    </npc_template>
+    <npc_template npc_id="662141" level="1" name="IDF8_Dragon_Altar_E_F_Boom_Box_01" name_id="0" name_desc="IDF8_Dragon_Altar_E_F_Boom_Box_01" height="1.0" rank="NOVICE" rating="NORMAL" race="NONE" tribe="FIELD_OBJECT" type="CHEST" ai="chest" srange="0" arange="0" adelay="0" arate="0" hpgauge="1">
+        <stats maxHp="1000" maxXp="0" main_hand_attack="0" main_hand_accuracy="0" pdef="0" mresist="0" power="0" evasion="0" accuracy="0">
+            <speeds walk="0" run="0" run_fight="0"/>
+        </stats>
+        <bound_radius front="0.5" side="0.5" upper="0.5"/>
+    </npc_template>
+    <npc_template npc_id="703807" level="1" name="IDF7_Weapon_Unexpected_Treasure" name_id="0" name_desc="IDF7_Weapon_Unexpected_Treasure" height="1.0" rank="NOVICE" rating="NORMAL" race="NONE" tribe="FIELD_OBJECT" type="CHEST" ai="chest" srange="0" arange="0" adelay="0" arate="0" hpgauge="1">
+        <stats maxHp="1000" maxXp="0" main_hand_attack="0" main_hand_accuracy="0" pdef="0" mresist="0" power="0" evasion="0" accuracy="0">
+            <speeds walk="0" run="0" run_fight="0"/>
+        </stats>
+        <bound_radius front="0.5" side="0.5" upper="0.5"/>
+    </npc_template>
+    <npc_template npc_id="703808" level="1" name="IDF7_Weapon_H_Unexpected_Treasure" name_id="0" name_desc="IDF7_Weapon_H_Unexpected_Treasure" height="1.0" rank="NOVICE" rating="NORMAL" race="NONE" tribe="FIELD_OBJECT" type="CHEST" ai="chest" srange="0" arange="0" adelay="0" arate="0" hpgauge="1">
+        <stats maxHp="1000" maxXp="0" main_hand_attack="0" main_hand_accuracy="0" pdef="0" mresist="0" power="0" evasion="0" accuracy="0">
+            <speeds walk="0" run="0" run_fight="0"/>
+        </stats>
+        <bound_radius front="0.5" side="0.5" upper="0.5"/>
+    </npc_template>
+    <npc_template npc_id="703810" level="1" name="IDLDF8_Lab_E_Unexpected_Treasure" name_id="0" name_desc="IDLDF8_Lab_E_Unexpected_Treasure" height="1.0" rank="NOVICE" rating="NORMAL" race="NONE" tribe="FIELD_OBJECT" type="CHEST" ai="chest" srange="0" arange="0" adelay="0" arate="0" hpgauge="1">
+        <stats maxHp="1000" maxXp="0" main_hand_attack="0" main_hand_accuracy="0" pdef="0" mresist="0" power="0" evasion="0" accuracy="0">
+            <speeds walk="0" run="0" run_fight="0"/>
+        </stats>
+        <bound_radius front="0.5" side="0.5" upper="0.5"/>
+    </npc_template>
+    <npc_template npc_id="703811" level="1" name="IDLDF8_Lab_Unexpected_Treasure" name_id="0" name_desc="IDLDF8_Lab_Unexpected_Treasure" height="1.0" rank="NOVICE" rating="NORMAL" race="NONE" tribe="FIELD_OBJECT" type="CHEST" ai="chest" srange="0" arange="0" adelay="0" arate="0" hpgauge="1">
+        <stats maxHp="1000" maxXp="0" main_hand_attack="0" main_hand_accuracy="0" pdef="0" mresist="0" power="0" evasion="0" accuracy="0">
+            <speeds walk="0" run="0" run_fight="0"/>
+        </stats>
+        <bound_radius front="0.5" side="0.5" upper="0.5"/>
+    </npc_template>
+    <npc_template npc_id="731941" level="1" name="LDF8_FOBJ_Stella_Box01" name_id="0" name_desc="LDF8_FOBJ_Stella_Box01" height="1.0" rank="NOVICE" rating="NORMAL" race="NONE" tribe="FIELD_OBJECT" type="CHEST" ai="chest" srange="0" arange="0" adelay="0" arate="0" hpgauge="1">
+        <stats maxHp="1000" maxXp="0" main_hand_attack="0" main_hand_accuracy="0" pdef="0" mresist="0" power="0" evasion="0" accuracy="0">
+            <speeds walk="0" run="0" run_fight="0"/>
+        </stats>
+        <bound_radius front="0.5" side="0.5" upper="0.5"/>
+    </npc_template>
+    <npc_template npc_id="731942" level="1" name="LDF8_FOBJ_Stella_Box02" name_id="0" name_desc="LDF8_FOBJ_Stella_Box02" height="1.0" rank="NOVICE" rating="NORMAL" race="NONE" tribe="FIELD_OBJECT" type="CHEST" ai="chest" srange="0" arange="0" adelay="0" arate="0" hpgauge="1">
+        <stats maxHp="1000" maxXp="0" main_hand_attack="0" main_hand_accuracy="0" pdef="0" mresist="0" power="0" evasion="0" accuracy="0">
+            <speeds walk="0" run="0" run_fight="0"/>
+        </stats>
+        <bound_radius front="0.5" side="0.5" upper="0.5"/>
+    </npc_template>
+    <npc_template npc_id="731943" level="1" name="IDF8_Mission03_FOBJ_Stella_Box01" name_id="0" name_desc="IDF8_Mission03_FOBJ_Stella_Box01" height="1.0" rank="NOVICE" rating="NORMAL" race="NONE" tribe="FIELD_OBJECT" type="CHEST" ai="chest" srange="0" arange="0" adelay="0" arate="0" hpgauge="1">
+        <stats maxHp="1000" maxXp="0" main_hand_attack="0" main_hand_accuracy="0" pdef="0" mresist="0" power="0" evasion="0" accuracy="0">
+            <speeds walk="0" run="0" run_fight="0"/>
+        </stats>
+        <bound_radius front="0.5" side="0.5" upper="0.5"/>
+    </npc_template>
+    <npc_template npc_id="731944" level="1" name="IDF8_Mission03_FOBJ_Stella_Box02" name_id="0" name_desc="IDF8_Mission03_FOBJ_Stella_Box02" height="1.0" rank="NOVICE" rating="NORMAL" race="NONE" tribe="FIELD_OBJECT" type="CHEST" ai="chest" srange="0" arange="0" adelay="0" arate="0" hpgauge="1">
+        <stats maxHp="1000" maxXp="0" main_hand_attack="0" main_hand_accuracy="0" pdef="0" mresist="0" power="0" evasion="0" accuracy="0">
+            <speeds walk="0" run="0" run_fight="0"/>
+        </stats>
+        <bound_radius front="0.5" side="0.5" upper="0.5"/>
+    </npc_template>
+    <npc_template npc_id="731945" level="1" name="IDF8_Mission03_FOBJ_Stella_Box03" name_id="0" name_desc="IDF8_Mission03_FOBJ_Stella_Box03" height="1.0" rank="NOVICE" rating="NORMAL" race="NONE" tribe="FIELD_OBJECT" type="CHEST" ai="chest" srange="0" arange="0" adelay="0" arate="0" hpgauge="1">
+        <stats maxHp="1000" maxXp="0" main_hand_attack="0" main_hand_accuracy="0" pdef="0" mresist="0" power="0" evasion="0" accuracy="0">
+            <speeds walk="0" run="0" run_fight="0"/>
+        </stats>
+        <bound_radius front="0.5" side="0.5" upper="0.5"/>
+    </npc_template>
+    <npc_template npc_id="837975" level="1" name="IDLDF8_LAB_B2_Box" name_id="0" name_desc="IDLDF8_LAB_B2_Box" height="1.0" rank="NOVICE" rating="NORMAL" race="NONE" tribe="FIELD_OBJECT" type="CHEST" ai="chest" srange="0" arange="0" adelay="0" arate="0" hpgauge="1">
+        <stats maxHp="1000" maxXp="0" main_hand_attack="0" main_hand_accuracy="0" pdef="0" mresist="0" power="0" evasion="0" accuracy="0">
+            <speeds walk="0" run="0" run_fight="0"/>
+        </stats>
+        <bound_radius front="0.5" side="0.5" upper="0.5"/>
+    </npc_template>
+    <npc_template npc_id="837982" level="1" name="IDLDF8_LAB_B2_Box_02" name_id="0" name_desc="IDLDF8_LAB_B2_Box_02" height="1.0" rank="NOVICE" rating="NORMAL" race="NONE" tribe="FIELD_OBJECT" type="CHEST" ai="chest" srange="0" arange="0" adelay="0" arate="0" hpgauge="1">
+        <stats maxHp="1000" maxXp="0" main_hand_attack="0" main_hand_accuracy="0" pdef="0" mresist="0" power="0" evasion="0" accuracy="0">
+            <speeds walk="0" run="0" run_fight="0"/>
+        </stats>
+        <bound_radius front="0.5" side="0.5" upper="0.5"/>
+    </npc_template>
+    <npc_template npc_id="838050" level="1" name="IDLDF8_Lab_GetReward" name_id="0" name_desc="IDLDF8_Lab_GetReward" height="1.0" rank="NOVICE" rating="NORMAL" race="NONE" tribe="FIELD_OBJECT" type="CHEST" ai="chest" srange="0" arange="0" adelay="0" arate="0" hpgauge="1">
+        <stats maxHp="1000" maxXp="0" main_hand_attack="0" main_hand_accuracy="0" pdef="0" mresist="0" power="0" evasion="0" accuracy="0">
+            <speeds walk="0" run="0" run_fight="0"/>
+        </stats>
+        <bound_radius front="0.5" side="0.5" upper="0.5"/>
+    </npc_template>
+    <npc_template npc_id="838051" level="1" name="IDLDF8_Lab_GetReward_D" name_id="0" name_desc="IDLDF8_Lab_GetReward_D" height="1.0" rank="NOVICE" rating="NORMAL" race="NONE" tribe="FIELD_OBJECT" type="CHEST" ai="chest" srange="0" arange="0" adelay="0" arate="0" hpgauge="1">
+        <stats maxHp="1000" maxXp="0" main_hand_attack="0" main_hand_accuracy="0" pdef="0" mresist="0" power="0" evasion="0" accuracy="0">
+            <speeds walk="0" run="0" run_fight="0"/>
+        </stats>
+        <bound_radius front="0.5" side="0.5" upper="0.5"/>
+    </npc_template>
+    <npc_template npc_id="838054" level="1" name="IDLDF8_Lab_FOBJ_MatBox" name_id="0" name_desc="IDLDF8_Lab_FOBJ_MatBox" height="1.0" rank="NOVICE" rating="NORMAL" race="NONE" tribe="FIELD_OBJECT" type="CHEST" ai="chest" srange="0" arange="0" adelay="0" arate="0" hpgauge="1">
+        <stats maxHp="1000" maxXp="0" main_hand_attack="0" main_hand_accuracy="0" pdef="0" mresist="0" power="0" evasion="0" accuracy="0">
+            <speeds walk="0" run="0" run_fight="0"/>
+        </stats>
+        <bound_radius front="0.5" side="0.5" upper="0.5"/>
+    </npc_template>
+    <npc_template npc_id="838055" level="1" name="IDLDF8_Lab_FOBJ_EggBox" name_id="0" name_desc="IDLDF8_Lab_FOBJ_EggBox" height="1.0" rank="NOVICE" rating="NORMAL" race="NONE" tribe="FIELD_OBJECT" type="CHEST" ai="chest" srange="0" arange="0" adelay="0" arate="0" hpgauge="1">
+        <stats maxHp="1000" maxXp="0" main_hand_attack="0" main_hand_accuracy="0" pdef="0" mresist="0" power="0" evasion="0" accuracy="0">
+            <speeds walk="0" run="0" run_fight="0"/>
+        </stats>
+        <bound_radius front="0.5" side="0.5" upper="0.5"/>
+    </npc_template>
+    <npc_template npc_id="838056" level="1" name="IDLDF8_LAB_E_B2_Box" name_id="0" name_desc="IDLDF8_LAB_E_B2_Box" height="1.0" rank="NOVICE" rating="NORMAL" race="NONE" tribe="FIELD_OBJECT" type="CHEST" ai="chest" srange="0" arange="0" adelay="0" arate="0" hpgauge="1">
+        <stats maxHp="1000" maxXp="0" main_hand_attack="0" main_hand_accuracy="0" pdef="0" mresist="0" power="0" evasion="0" accuracy="0">
+            <speeds walk="0" run="0" run_fight="0"/>
+        </stats>
+        <bound_radius front="0.5" side="0.5" upper="0.5"/>
+    </npc_template>
+    <npc_template npc_id="838057" level="1" name="IDLDF8_LAB_E_B2_Box_02" name_id="0" name_desc="IDLDF8_LAB_E_B2_Box_02" height="1.0" rank="NOVICE" rating="NORMAL" race="NONE" tribe="FIELD_OBJECT" type="CHEST" ai="chest" srange="0" arange="0" adelay="0" arate="0" hpgauge="1">
+        <stats maxHp="1000" maxXp="0" main_hand_attack="0" main_hand_accuracy="0" pdef="0" mresist="0" power="0" evasion="0" accuracy="0">
+            <speeds walk="0" run="0" run_fight="0"/>
+        </stats>
+        <bound_radius front="0.5" side="0.5" upper="0.5"/>
+    </npc_template>
+    <npc_template npc_id="838232" level="1" name="IDF7_Weapon_H_TreasureBox" name_id="0" name_desc="IDF7_Weapon_H_TreasureBox" height="1.0" rank="NOVICE" rating="NORMAL" race="NONE" tribe="FIELD_OBJECT" type="CHEST" ai="chest" srange="0" arange="0" adelay="0" arate="0" hpgauge="1">
+        <stats maxHp="1000" maxXp="0" main_hand_attack="0" main_hand_accuracy="0" pdef="0" mresist="0" power="0" evasion="0" accuracy="0">
+            <speeds walk="0" run="0" run_fight="0"/>
+        </stats>
+        <bound_radius front="0.5" side="0.5" upper="0.5"/>
+    </npc_template>
+    <npc_template npc_id="838247" level="1" name="IDF7_Weapon_H_TreasureBox_02" name_id="0" name_desc="IDF7_Weapon_H_TreasureBox_02" height="1.0" rank="NOVICE" rating="NORMAL" race="NONE" tribe="FIELD_OBJECT" type="CHEST" ai="chest" srange="0" arange="0" adelay="0" arate="0" hpgauge="1">
+        <stats maxHp="1000" maxXp="0" main_hand_attack="0" main_hand_accuracy="0" pdef="0" mresist="0" power="0" evasion="0" accuracy="0">
+            <speeds walk="0" run="0" run_fight="0"/>
+        </stats>
+        <bound_radius front="0.5" side="0.5" upper="0.5"/>
+    </npc_template>
+    <npc_template npc_id="839264" level="1" name="IDF7_Weapon_H_TreasureBox_03" name_id="0" name_desc="IDF7_Weapon_H_TreasureBox_03" height="1.0" rank="NOVICE" rating="NORMAL" race="NONE" tribe="FIELD_OBJECT" type="CHEST" ai="chest" srange="0" arange="0" adelay="0" arate="0" hpgauge="1">
+        <stats maxHp="1000" maxXp="0" main_hand_attack="0" main_hand_accuracy="0" pdef="0" mresist="0" power="0" evasion="0" accuracy="0">
+            <speeds walk="0" run="0" run_fight="0"/>
+        </stats>
+        <bound_radius front="0.5" side="0.5" upper="0.5"/>
+    </npc_template>
+    <npc_template npc_id="839265" level="1" name="IDF7_Weapon_H_TreasureBox_04" name_id="0" name_desc="IDF7_Weapon_H_TreasureBox_04" height="1.0" rank="NOVICE" rating="NORMAL" race="NONE" tribe="FIELD_OBJECT" type="CHEST" ai="chest" srange="0" arange="0" adelay="0" arate="0" hpgauge="1">
+        <stats maxHp="1000" maxXp="0" main_hand_attack="0" main_hand_accuracy="0" pdef="0" mresist="0" power="0" evasion="0" accuracy="0">
+            <speeds walk="0" run="0" run_fight="0"/>
+        </stats>
+        <bound_radius front="0.5" side="0.5" upper="0.5"/>
+    </npc_template>
+    <npc_template npc_id="840188" level="1" name="IDF7_Weapon_H_PC_TreasureBox" name_id="0" name_desc="IDF7_Weapon_H_PC_TreasureBox" height="1.0" rank="NOVICE" rating="NORMAL" race="NONE" tribe="FIELD_OBJECT" type="CHEST" ai="chest" srange="0" arange="0" adelay="0" arate="0" hpgauge="1">
+        <stats maxHp="1000" maxXp="0" main_hand_attack="0" main_hand_accuracy="0" pdef="0" mresist="0" power="0" evasion="0" accuracy="0">
+            <speeds walk="0" run="0" run_fight="0"/>
+        </stats>
+        <bound_radius front="0.5" side="0.5" upper="0.5"/>
+    </npc_template>
+</npc_templates>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<spawns>
+    <!-- 8.4 auto-generated spawn for IDEternity_War (302350000) -->
+    <spawn_map map="302350000">
+        <spawn npc_id="831331" x="759.537" y="712.183" z="329.236" h="0" static="true">
+            
+        </spawn>
+        <!-- Obelisk -->
+        <spawn npc_id="700955" x="764.537" y="717.183" z="329.236" h="0" static="true"/>
+    </spawn_map>
+</spawns>

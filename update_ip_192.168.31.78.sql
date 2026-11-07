@@ -1,0 +1,4 @@
+SET FOREIGN_KEY_CHECKS=0;
+UPDATE gameservers SET mask='192.168.31.78', password='123456' WHERE id=1;
+SELECT * FROM gameservers;
+SET FOREIGN_KEY_CHECKS=1;

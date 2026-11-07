@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<spawns>
+    <!-- 8.4 auto-generated spawn for IDDungeon_Run (302770000) -->
+    <spawn_map map="302770000">
+        <spawn npc_id="831331" x="491.476" y="1050.628" z="355.371" h="0" static="true">
+            
+        </spawn>
+        <!-- Obelisk -->
+        <spawn npc_id="700955" x="496.476" y="1055.628" z="355.371" h="0" static="true"/>
+    </spawn_map>
+</spawns>

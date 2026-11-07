@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<spawns>
+    <!-- 8.4 auto-generated spawn for Prometun Hard (302630000) -->
+    <spawn_map map="302630000">
+        <spawn npc_id="831331" x="923.018" y="898.570" z="684.357" h="0" static="true">
+            
+        </spawn>
+        <!-- Obelisk -->
+        <spawn npc_id="700955" x="505.000" y="505.000" z="500.000" h="0" static="true"/>
+    </spawn_map>
+</spawns>

@@ -1,0 +1,1611 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc_templates>
+    <npc_template npc_id="663194" level="80" name="Ae" name_id="0" name_desc="IDAphsar_Stella_Fi_80_Ae" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663195" level="80" name="Ae" name_id="0" name_desc="IDAphsar_Stella_Gu_80_Ae" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663196" level="80" name="Ae" name_id="0" name_desc="IDAphsar_Stella_Ri_80_Ae" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663206" level="80" name="Ae" name_id="0" name_desc="IDAphsar_Vri_Confuse_El_SN_NmdM_80_Ae" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663215" level="85" name="BOSS" name_id="0" name_desc="IDAphsar_BOSS" height="1.2" rank="BOSS" rating="HERO" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="150000000" maxXp="15000" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663228" level="85" name="BOSS" name_id="0" name_desc="IDAphsar_type1_BOSS" height="1.2" rank="BOSS" rating="HERO" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="150000000" maxXp="15000" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663233" level="85" name="BOSS1" name_id="0" name_desc="IDAphsar_BOSS1" height="1.2" rank="BOSS" rating="HERO" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="150000000" maxXp="15000" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663244" level="85" name="BOSS" name_id="0" name_desc="IDAphsar_type3_BOSS" height="1.2" rank="BOSS" rating="HERO" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="150000000" maxXp="15000" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663249" level="85" name="BOSS" name_id="0" name_desc="IDAphsar_type4_BOSS" height="1.2" rank="BOSS" rating="HERO" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="150000000" maxXp="15000" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663288" level="80" name="An" name_id="0" name_desc="IDAphsar_Q_Evileye_80_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663469" level="85" name="Ah" name_id="0" name_desc="LDF9_Castel_Aphsar_Undead_Boss_85_Ah" height="1.2" rank="NOVICE" rating="NORMAL" race="UNDEAD" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="150000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663470" level="85" name="Ah" name_id="0" name_desc="LDF9_Castel_Aphsar_Undead_Fi_85_Ah" height="1.2" rank="NOVICE" rating="NORMAL" race="UNDEAD" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663471" level="85" name="Ah" name_id="0" name_desc="LDF9_Castel_Aphsar_Undead_Ra_85_Ah" height="1.2" rank="NOVICE" rating="NORMAL" race="UNDEAD" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663472" level="85" name="Ah" name_id="0" name_desc="LDF9_Castel_Aphsar_Undead_As_85_Ah" height="1.2" rank="NOVICE" rating="NORMAL" race="UNDEAD" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663473" level="85" name="An" name_id="0" name_desc="LDF9_Stella_Spot_Shugo_Gunner_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663474" level="85" name="An" name_id="0" name_desc="LDF9_Stella_Spot_Deva_Fighter_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663475" level="85" name="Named" name_id="0" name_desc="LDF9_Aphsar_DragonRider_Chief_85_Named" height="1.2" rank="BOSS" rating="HERO" race="DRAGON" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="150000000" maxXp="15000" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663476" level="85" name="Named" name_id="0" name_desc="LDF9_Aphsar_MageF_Shita_85_Named" height="1.2" rank="BOSS" rating="HERO" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="150000000" maxXp="15000" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663477" level="85" name="An" name_id="0" name_desc="LDF9_Aphsar_Drake_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="DRAGON" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663478" level="85" name="An" name_id="0" name_desc="LDF9_Aphsar_DrakeDR_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="DRAGON" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663479" level="85" name="An" name_id="0" name_desc="LDF9_Aphsar_LizardBreeder_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663480" level="85" name="An" name_id="0" name_desc="LDF9_Aphsar_LizardFiArmor_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663481" level="85" name="An" name_id="0" name_desc="LDF9_Aphsar_FanaticRa_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663482" level="85" name="An" name_id="0" name_desc="LDF9_Aphsar_FanaticCh_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663483" level="85" name="An" name_id="0" name_desc="LDF9_Aphsar_FanaticWi_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663484" level="85" name="An" name_id="0" name_desc="LDF9_Aphsar_FanaticFi_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663485" level="85" name="An" name_id="0" name_desc="LDF9_Aphsar_Direbeast_Fanatic_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663486" level="85" name="An" name_id="0" name_desc="LDF9_Zone_12_Aphsar_FanaticRa_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663487" level="85" name="An" name_id="0" name_desc="LDF9_Zone_12_Aphsar_FanaticCh_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663488" level="85" name="An" name_id="0" name_desc="LDF9_Zone_12_Aphsar_FanaticWi_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663489" level="85" name="An" name_id="0" name_desc="LDF9_Zone_12_Aphsar_FanaticFi_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663490" level="85" name="An" name_id="0" name_desc="LDF9_Zone_12_Aphsar_Direbeast_Fanatic_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663491" level="85" name="An" name_id="0" name_desc="LDF9_Zone_13_Aphsar_FanaticRa_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663492" level="85" name="An" name_id="0" name_desc="LDF9_Zone_13_Aphsar_FanaticCh_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663493" level="85" name="An" name_id="0" name_desc="LDF9_Zone_13_Aphsar_FanaticWi_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663494" level="85" name="An" name_id="0" name_desc="LDF9_Zone_13_Aphsar_FanaticFi_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663495" level="85" name="An" name_id="0" name_desc="LDF9_Zone_13_Aphsar_Direbeast_Fanatic_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663496" level="85" name="An" name_id="0" name_desc="LDF9_Zone_14_Aphsar_Drake_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="DRAGON" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663497" level="85" name="An" name_id="0" name_desc="LDF9_Zone_14_Aphsar_DrakeDR_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="DRAGON" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663498" level="85" name="An" name_id="0" name_desc="LDF9_Zone_14_Aphsar_LizardBreeder_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663499" level="85" name="An" name_id="0" name_desc="LDF9_Zone_14_Aphsar_LizardFiArmor_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663500" level="85" name="An" name_id="0" name_desc="LDF9_Zone_15_Aphsar_Drake_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="DRAGON" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663501" level="85" name="An" name_id="0" name_desc="LDF9_Zone_15_Aphsar_DrakeDR_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="DRAGON" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663502" level="85" name="An" name_id="0" name_desc="LDF9_Zone_15_Aphsar_LizardBreeder_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663503" level="85" name="An" name_id="0" name_desc="LDF9_Zone_15_Aphsar_LizardFiArmor_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663504" level="85" name="An" name_id="0" name_desc="LDF9_Zone_12_Named_Aphsar_FanaticFi_85_An" height="1.2" rank="BOSS" rating="HERO" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="150000000" maxXp="15000" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663505" level="85" name="An" name_id="0" name_desc="LDF9_Zone_13_Named_Aphsar_FanaticCh_85_An" height="1.2" rank="BOSS" rating="HERO" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="150000000" maxXp="15000" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663506" level="85" name="An" name_id="0" name_desc="LDF9_Zone_14_Named_Aphsar_LizardBreeder_85_An" height="1.2" rank="BOSS" rating="HERO" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="150000000" maxXp="15000" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663507" level="85" name="An" name_id="0" name_desc="LDF9_Zone_15_Named_Aphsar_LizardFiArmor_85_An" height="1.2" rank="BOSS" rating="HERO" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="150000000" maxXp="15000" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663696" level="85" name="An" name_id="0" name_desc="LDF9_Zone_01_ZaifRe_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="MAGICALMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663697" level="85" name="An" name_id="0" name_desc="LDF9_Zone_01_Zaif_Lion_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="MAGICALMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663698" level="85" name="An" name_id="0" name_desc="LDF9_Zone_01_Daru_DR_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="MAGICALMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663699" level="85" name="An" name_id="0" name_desc="LDF9_Zone_01_Daru_Dr_N_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="MAGICALMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663700" level="85" name="An" name_id="0" name_desc="LDF9_Zone_01_Harpy_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="MAGICALMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663701" level="85" name="Ae" name_id="0" name_desc="LDF9_Zone_01_named_Zaif_85_Ae" height="1.2" rank="NOVICE" rating="NORMAL" race="MAGICALMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663702" level="85" name="An" name_id="0" name_desc="LDF9_Zone_02_Rhinoce_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="MAGICALMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663703" level="85" name="An" name_id="0" name_desc="LDF9_Zone_02_Rhinoce_Horn_Stone_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="MAGICALMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663704" level="85" name="An" name_id="0" name_desc="LDF9_Zone_02_Sheluk_Worm_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="MAGICALMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663705" level="85" name="An" name_id="0" name_desc="LDF9_Zone_02_Sheluk_Zombie_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="UNDEAD" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663706" level="85" name="An" name_id="0" name_desc="LDF9_Zone_02_Bookie_Fairy_Crack_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663707" level="85" name="An" name_id="0" name_desc="LDF9_Zone_02_Bookie_Stone_Crack_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663708" level="85" name="An" name_id="0" name_desc="LDF9_Zone_02_Named_Rhinoce_85_An" height="1.2" rank="BOSS" rating="HERO" race="MAGICALMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="150000000" maxXp="15000" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663709" level="85" name="An" name_id="0" name_desc="LDF9_Zone_03_Gorgonre2_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="MAGICALMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663710" level="85" name="An" name_id="0" name_desc="LDF9_Zone_03_Gorgon_Grassland_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="MAGICALMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663711" level="85" name="An" name_id="0" name_desc="LDF9_Zone_03_Fungy_Crack_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="MAGICALMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663712" level="85" name="An" name_id="0" name_desc="LDF9_Zone_03_Fungy_Crack_N_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="MAGICALMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663713" level="85" name="An" name_id="0" name_desc="LDF9_Zone_03_Griffon_Crack_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="MAGICALMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663714" level="85" name="An" name_id="0" name_desc="LDF9_Zone_03_GriffonHigh_IDEternity_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="MAGICALMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663715" level="85" name="An" name_id="0" name_desc="LDF9_Zone_03_Named_Gorgon_85_An" height="1.2" rank="BOSS" rating="HERO" race="MAGICALMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="150000000" maxXp="15000" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663716" level="85" name="An" name_id="0" name_desc="LDF9_Zone_04_kuillus_statue_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663717" level="85" name="An" name_id="0" name_desc="LDF9_Zone_04_kuillus_White_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663718" level="85" name="An" name_id="0" name_desc="LDF9_Zone_04_Driton_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663719" level="85" name="An" name_id="0" name_desc="LDF9_Zone_04_Driton_Red_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663720" level="85" name="An" name_id="0" name_desc="LDF9_Zone_04_Xipeto_Stone_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663721" level="85" name="An" name_id="0" name_desc="LDF9_Zone_04_Named_kuillus_White_85_An" height="1.2" rank="BOSS" rating="HERO" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="150000000" maxXp="15000" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663722" level="85" name="An" name_id="0" name_desc="LDF9_Zone_05_Shellizard_undead_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663723" level="85" name="An" name_id="0" name_desc="LDF9_Zone_05_Shellizard_raksha_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663724" level="85" name="An" name_id="0" name_desc="LDF9_Zone_05_spaky_butterfly_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663725" level="85" name="An" name_id="0" name_desc="LDF9_Zone_05_Spaky_Butterfly_Black_N_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663726" level="85" name="An" name_id="0" name_desc="LDF9_Zone_05_Souledstone_Rock_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663727" level="85" name="An" name_id="0" name_desc="LDF9_Zone_05_Souledstone_Gravity_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663728" level="85" name="An" name_id="0" name_desc="LDF9_Zone_05_Named_Stonegolem_85_An" height="1.2" rank="BOSS" rating="HERO" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="150000000" maxXp="15000" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663729" level="85" name="An" name_id="0" name_desc="LDF9_Zone_06_Varanus_StoneRe_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663730" level="85" name="An" name_id="0" name_desc="LDF9_Zone_06_Varanus_Stone_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663731" level="85" name="An" name_id="0" name_desc="LDF9_Zone_06_Elementalearth2Re_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="ELEMENTAL" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663732" level="85" name="An" name_id="0" name_desc="LDF9_Zone_06_Elementalearth2Re_N_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="ELEMENTAL" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663733" level="85" name="An" name_id="0" name_desc="LDF9_Zone_06_ElementalWater2_plants_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="ELEMENTAL" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663734" level="85" name="An" name_id="0" name_desc="LDF9_Zone_06_elementalwater4_ED_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663735" level="85" name="An" name_id="0" name_desc="LDF9_Zone_06_Octaside_Red_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663736" level="85" name="An" name_id="0" name_desc="LDF9_Zone_06_Octaside_Hypha_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663737" level="85" name="An" name_id="0" name_desc="LDF9_Zone_06_Fellial_CactusRe_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663738" level="85" name="An" name_id="0" name_desc="LDF9_Zone_06_Named_Elementalearth_85_An" height="1.2" rank="BOSS" rating="HERO" race="ELEMENTAL" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="150000000" maxXp="15000" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663739" level="85" name="An" name_id="0" name_desc="LDF9_Zone_06_Named_Octaside_85_An" height="1.2" rank="BOSS" rating="HERO" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="150000000" maxXp="15000" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663740" level="85" name="An" name_id="0" name_desc="LDF9_Zone_07_Spakle_Brown_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663741" level="85" name="An" name_id="0" name_desc="LDF9_Zone_07_Spakle_Beetle_N_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663742" level="85" name="An" name_id="0" name_desc="LDF9_Zone_07_Fox_Light_N_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="MAGICALMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663743" level="85" name="An" name_id="0" name_desc="LDF9_Zone_07_Fox_Night_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="MAGICALMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663744" level="85" name="An" name_id="0" name_desc="LDF9_Zone_07_dionaea_red_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663745" level="85" name="An" name_id="0" name_desc="LDF9_Zone_07_Dionaea_White_N_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663746" level="85" name="An" name_id="0" name_desc="LDF9_Zone_07_Named_Fox_Night_85_An" height="1.2" rank="BOSS" rating="HERO" race="MAGICALMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="150000000" maxXp="15000" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663747" level="85" name="An" name_id="0" name_desc="LDF9_Zone_08_Rottentree_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663748" level="85" name="An" name_id="0" name_desc="LDF9_Zone_08_Rottentree_BurnRe_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663749" level="85" name="An" name_id="0" name_desc="LDF9_Zone_08_Agrint_Agrint_Gi170_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663750" level="85" name="An" name_id="0" name_desc="LDF9_Zone_08_kalnif_Hyena_Horn_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663751" level="85" name="An" name_id="0" name_desc="LDF9_Zone_08_kalnif_Horn_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663752" level="85" name="An" name_id="0" name_desc="LDF9_Zone_08_Gargoyle_Dark_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663753" level="85" name="An" name_id="0" name_desc="LDF9_Zone_08_GargoyleRe_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663754" level="85" name="An" name_id="0" name_desc="LDF9_Zone_08_Gargoyle_undead_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663755" level="85" name="An" name_id="0" name_desc="LDF9_Zone_08_Named_Rottentree_85_An" height="1.2" rank="BOSS" rating="HERO" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="150000000" maxXp="15000" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663756" level="85" name="An" name_id="0" name_desc="LDF9_Zone_08_Named_Kalnif_85_An" height="1.2" rank="BOSS" rating="HERO" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="150000000" maxXp="15000" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663757" level="85" name="An" name_id="0" name_desc="LDF9_Zone_09_Bat_Dolphin_Drana_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663758" level="85" name="An" name_id="0" name_desc="LDF9_Zone_09_Bat_Devil_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663759" level="85" name="An" name_id="0" name_desc="LDF9_Zone_09_DisplacerbeastRE_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663760" level="85" name="An" name_id="0" name_desc="LDF9_Zone_09_LobsterRe_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663761" level="85" name="An" name_id="0" name_desc="LDF9_Zone_09_Lobster_Dirty_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663763" level="85" name="An" name_id="0" name_desc="LDF9_Zone_09_Named_Bat_Devil_85_An" height="1.2" rank="BOSS" rating="HERO" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="150000000" maxXp="15000" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663764" level="85" name="An" name_id="0" name_desc="LDF9_Zone_09_Named_Tesinon_85_An" height="1.2" rank="BOSS" rating="HERO" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="150000000" maxXp="15000" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663765" level="85" name="An" name_id="0" name_desc="LDF9_Zone_10_WaterWormRe_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="MAGICALMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663766" level="85" name="An" name_id="0" name_desc="LDF9_Zone_10_HippolizardRe2_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663767" level="85" name="An" name_id="0" name_desc="LDF9_Zone_10_Elementallight_m_Water_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="ELEMENTAL" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663768" level="85" name="An" name_id="0" name_desc="LDF9_Zone_10_Ettin_Naked_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663769" level="85" name="An" name_id="0" name_desc="LDF9_Zone_10_Ettin_Naked_N_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663770" level="85" name="An" name_id="0" name_desc="LDF9_Zone_10_Vampire_Tree_Acid_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663771" level="85" name="An" name_id="0" name_desc="LDF9_Zone_10_Vampire_Tree_N_Gi180_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663772" level="85" name="An" name_id="0" name_desc="LDF9_Zone_10_Named_Hippolizardre_85_An" height="1.2" rank="BOSS" rating="HERO" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="150000000" maxXp="15000" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663773" level="85" name="An" name_id="0" name_desc="LDF9_Zone_10_Named_Elementallight_85_An" height="1.2" rank="BOSS" rating="HERO" race="ELEMENTAL" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="150000000" maxXp="15000" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663774" level="85" name="An" name_id="0" name_desc="LDF9_Zone_11_Sam_violet_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663775" level="85" name="An" name_id="0" name_desc="LDF9_Zone_11_SAM_Gold_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663776" level="85" name="An" name_id="0" name_desc="LDF9_Zone_11_MagicHands_Ancien_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663777" level="85" name="An" name_id="0" name_desc="LDF9_Zone_11_MagicHands_Light_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663778" level="85" name="An" name_id="0" name_desc="LDF9_Zone_11_Unicorn_Eagle_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663779" level="85" name="An" name_id="0" name_desc="LDF9_Zone_11_Unicorn_Phoenix_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663780" level="85" name="An" name_id="0" name_desc="LDF9_Zone_11_Maidengolem_Yellow_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663781" level="85" name="An" name_id="0" name_desc="LDF9_Zone_11_maidengolemre_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663782" level="85" name="An" name_id="0" name_desc="LDF9_Zone_11_Named_Unicorn_Phoenix_85_An" height="1.2" rank="BOSS" rating="HERO" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="150000000" maxXp="15000" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663783" level="85" name="An" name_id="0" name_desc="LDF9_Zone_11_Named_Maidengolem_85_An" height="1.2" rank="BOSS" rating="HERO" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="150000000" maxXp="15000" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663784" level="85" name="An" name_id="0" name_desc="LDF9_Zone_12_Starturtle_Horn_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663785" level="85" name="An" name_id="0" name_desc="LDF9_Zone_12_starturtle_Rock_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663786" level="85" name="An" name_id="0" name_desc="LDF9_Zone_12_mudthorn_salt_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663787" level="85" name="An" name_id="0" name_desc="LDF9_Zone_12_Khimerian_Dyn_PD_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663788" level="85" name="An" name_id="0" name_desc="LDF9_Zone_12_Khimerian_High_Dyn_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663789" level="85" name="An" name_id="0" name_desc="LDF9_Zone_12_NagaFighter_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663790" level="85" name="An" name_id="0" name_desc="LDF9_Zone_12_NagaWarrior_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663791" level="85" name="An" name_id="0" name_desc="LDF9_Zone_12_NagaCleric_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663792" level="85" name="An" name_id="0" name_desc="LDF9_Zone_12_Nagamage_firebone_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663793" level="85" name="Ae" name_id="0" name_desc="LDF9_Zone_12_Named_starturtle_Rock_85_Ae" height="1.2" rank="BOSS" rating="HERO" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="150000000" maxXp="15000" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663794" level="85" name="Ae" name_id="0" name_desc="LDF9_Zone_12_Named_NagaFighter_85_Ae" height="1.2" rank="BOSS" rating="HERO" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="150000000" maxXp="15000" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663795" level="85" name="Ae" name_id="0" name_desc="LDF9_Zone_12_Named_Khimerian_85_Ae" height="1.2" rank="BOSS" rating="HERO" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="150000000" maxXp="15000" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663796" level="85" name="An" name_id="0" name_desc="LDF9_Zone_13_guardian_light_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663797" level="85" name="An" name_id="0" name_desc="LDF9_Zone_13_guardian_dark_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663798" level="85" name="An" name_id="0" name_desc="LDF9_Zone_13_MimicRe3_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663799" level="85" name="An" name_id="0" name_desc="LDF9_Zone_13_Shadowstalker_Sand_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663800" level="85" name="An" name_id="0" name_desc="LDF9_Zone_13_Shadowstalker_Sand_N_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663801" level="85" name="An" name_id="0" name_desc="LDF9_Zone_13_NagaFighter_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663802" level="85" name="An" name_id="0" name_desc="LDF9_Zone_13_NagaWarrior_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663803" level="85" name="An" name_id="0" name_desc="LDF9_Zone_13_NagaCleric_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663804" level="85" name="An" name_id="0" name_desc="LDF9_Zone_13_Nagamage_firebone_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663805" level="85" name="An" name_id="0" name_desc="LDF9_Zone_13_AphsarFighter_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663806" level="85" name="An" name_id="0" name_desc="LDF9_Zone_13_AphsarRanger_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663807" level="85" name="An" name_id="0" name_desc="LDF9_Zone_13_AphsarAssassin_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663810" level="85" name="Ae" name_id="0" name_desc="LDF9_Zone_13_Named_Shadowstalker_85_Ae" height="1.2" rank="BOSS" rating="HERO" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="150000000" maxXp="15000" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663811" level="85" name="Ae" name_id="0" name_desc="LDF9_Zone_13_Named_AphsarFighter_85_Ae" height="1.2" rank="BOSS" rating="HERO" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="150000000" maxXp="15000" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663812" level="85" name="Ae" name_id="0" name_desc="LDF9_Zone_13_Named_guardian_dark_85_Ae" height="1.2" rank="BOSS" rating="HERO" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="150000000" maxXp="15000" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663813" level="85" name="An" name_id="0" name_desc="LDF9_Zone_14_Tog_Desert_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663814" level="85" name="An" name_id="0" name_desc="LDF9_Zone_14_Tog_Desert_Undead_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="UNDEAD" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663815" level="85" name="An" name_id="0" name_desc="LDF9_Zone_14_Cyclops_Crack_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663816" level="85" name="An" name_id="0" name_desc="LDF9_Zone_14_Cyclops_Acid_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663817" level="85" name="An" name_id="0" name_desc="LDF9_Zone_14_Cyclops_Crack_Green_N_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663818" level="85" name="An" name_id="0" name_desc="LDF9_Zone_14_MimicRe2_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663819" level="85" name="An" name_id="0" name_desc="LDF9_Zone_14_LizardmanAssassin_Red_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663820" level="85" name="An" name_id="0" name_desc="LDF9_Zone_14_LizardmanFighter_Red_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663821" level="85" name="An" name_id="0" name_desc="LDF9_Zone_14_LizardmanFighter_Named_85_An" height="1.2" rank="BOSS" rating="HERO" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="150000000" maxXp="15000" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663822" level="85" name="An" name_id="0" name_desc="LDF9_Zone_14_LizardmanPriest_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663823" level="85" name="An" name_id="0" name_desc="LDF9_Zone_14_LizardmanPriestRe_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663824" level="85" name="An" name_id="0" name_desc="LDF9_Zone_14_AphsarFighter_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663825" level="85" name="An" name_id="0" name_desc="LDF9_Zone_14_AphsarRanger_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663826" level="85" name="An" name_id="0" name_desc="LDF9_Zone_14_AphsarAssassin_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663827" level="85" name="An" name_id="0" name_desc="LDF9_Zone_14_ShugoAphsar_Gunner_mask_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663828" level="85" name="An" name_id="0" name_desc="LDF9_Zone_14_LMNPC_aphsar01_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663829" level="85" name="Ae" name_id="0" name_desc="LDF9_Zone_14_Named_AphsarAssassin_85_Ae" height="1.2" rank="BOSS" rating="HERO" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="150000000" maxXp="15000" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663830" level="85" name="Ae" name_id="0" name_desc="LDF9_Zone_14_Named_Tog_Desert_Undead_85_Ae" height="1.2" rank="BOSS" rating="HERO" race="UNDEAD" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="150000000" maxXp="15000" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663831" level="85" name="Ae" name_id="0" name_desc="LDF9_Zone_14_Named_Cyclops_Crack_85_Ae" height="1.2" rank="BOSS" rating="HERO" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="150000000" maxXp="15000" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663832" level="85" name="An" name_id="0" name_desc="LDF9_Zone_15_Mosbear_Lava_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663833" level="85" name="An" name_id="0" name_desc="LDF9_Zone_15_Mosbear_Lava_N_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663834" level="85" name="An" name_id="0" name_desc="LDF9_Zone_15_condor_Crack_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663835" level="85" name="An" name_id="0" name_desc="LDF9_Zone_15_scorpion_rough_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663836" level="85" name="An" name_id="0" name_desc="LDF9_Zone_15_Scorpion_Green_N_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663837" level="85" name="An" name_id="0" name_desc="LDF9_Zone_15_LizardmanAssassin_Red_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663838" level="85" name="An" name_id="0" name_desc="LDF9_Zone_15_LizardmanFighter_Red_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663839" level="85" name="An" name_id="0" name_desc="LDF9_Zone_15_LizardmanFighter_Named_85_An" height="1.2" rank="BOSS" rating="HERO" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="150000000" maxXp="15000" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663840" level="85" name="An" name_id="0" name_desc="LDF9_Zone_15_LizardmanPriest_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663841" level="85" name="An" name_id="0" name_desc="LDF9_Zone_15_LizardmanPriestRe_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663842" level="85" name="Ae" name_id="0" name_desc="LDF9_Zone_15_Named_LizardmanFighter_85_Ae" height="1.2" rank="BOSS" rating="HERO" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="150000000" maxXp="15000" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663843" level="85" name="Ae" name_id="0" name_desc="LDF9_Zone_15_Named_Condor_crow_85_Ae" height="1.2" rank="BOSS" rating="HERO" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="150000000" maxXp="15000" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663844" level="85" name="Ae" name_id="0" name_desc="LDF9_Zone_15_Named_Scorpion_85_Ae" height="1.2" rank="BOSS" rating="HERO" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="150000000" maxXp="15000" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663940" level="85" name="An" name_id="0" name_desc="LDF9_Zone_02_Occupation_Rhinoce_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="MAGICALMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663941" level="85" name="An" name_id="0" name_desc="LDF9_Zone_02_Occupation_Bookie_Stone_Crack_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663942" level="85" name="An" name_id="0" name_desc="LDF9_Zone_03_Occupation_Fungy_Crack_N_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="MAGICALMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663943" level="85" name="An" name_id="0" name_desc="LDF9_Zone_03_Occupation_Griffon_Crack_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="MAGICALMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663944" level="85" name="An" name_id="0" name_desc="LDF9_Zone_04_Occupation_Driton_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663945" level="85" name="An" name_id="0" name_desc="LDF9_Zone_04_Occupation_Xipeto_Stone_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663946" level="85" name="An" name_id="0" name_desc="LDF9_Zone_05_Occupation_Spaky_Butterfly_Black_N_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663947" level="85" name="An" name_id="0" name_desc="LDF9_Zone_05_Occupation_Shellizard_raksha_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663948" level="85" name="An" name_id="0" name_desc="LDF9_Zone_06_Occupation_Varanus_StoneRe_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663949" level="85" name="An" name_id="0" name_desc="LDF9_Zone_06_Occupation_Elementalearth2Re_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="ELEMENTAL" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663950" level="85" name="An" name_id="0" name_desc="LDF9_Zone_07_Occupation_Spakle_Brown_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663951" level="85" name="An" name_id="0" name_desc="LDF9_Zone_07_Occupation_Fox_Light_N_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="MAGICALMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663952" level="85" name="An" name_id="0" name_desc="LDF9_Zone_08_Occupation_Rottentree_BurnRe_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663953" level="85" name="An" name_id="0" name_desc="LDF9_Zone_08_Occupation_kalnif_Horn_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663954" level="85" name="An" name_id="0" name_desc="LDF9_Zone_09_Occupation_Bat_Dolphin_Drana_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663955" level="85" name="An" name_id="0" name_desc="LDF9_Zone_09_Occupation_LobsterRe_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663956" level="85" name="An" name_id="0" name_desc="LDF9_Zone_10_Occupation_HippolizardRe2_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663957" level="85" name="An" name_id="0" name_desc="LDF9_Zone_10_Occupation_Elementallight_m_Water_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="ELEMENTAL" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663958" level="85" name="An" name_id="0" name_desc="LDF9_Zone_11_Occupation_Sam_violet_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="663959" level="85" name="An" name_id="0" name_desc="LDF9_Zone_11_Occupation_MagicHands_Ancien_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="664023" level="85" name="An" name_id="0" name_desc="LDF9_BaitSpawn_Named_RottenWood_Aranya_85_An" height="1.2" rank="BOSS" rating="HERO" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="150000000" maxXp="15000" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="664024" level="85" name="An" name_id="0" name_desc="LDF9_BaitSpawn_Named_DemonHead_Luke_85_An" height="1.2" rank="BOSS" rating="HERO" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="150000000" maxXp="15000" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="664026" level="85" name="An" name_id="0" name_desc="LDF9_BaitSpawn_Named_PoisonThorn_Langt_85_An" height="1.2" rank="BOSS" rating="HERO" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="150000000" maxXp="15000" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="664027" level="85" name="Ah" name_id="0" name_desc="LDF9_BaitSpawn_Named_RedAfterimage_Iluzma_85_Ah" height="1.2" rank="BOSS" rating="HERO" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="150000000" maxXp="15000" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="664028" level="85" name="Ah" name_id="0" name_desc="LDF9_BaitSpawn_Named_RockGrind_Cozety_85_Ah" height="1.2" rank="BOSS" rating="HERO" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="150000000" maxXp="15000" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="664029" level="85" name="Ah" name_id="0" name_desc="LDF9_BaitSpawn_Named_RoughRock_Ouros_85_Ah" height="1.2" rank="BOSS" rating="HERO" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="150000000" maxXp="15000" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="664038" level="85" name="An" name_id="0" name_desc="LDF9_Stella_UnderCoverD_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="664039" level="85" name="An" name_id="0" name_desc="LDF9_Stella_UnderCoverL_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="842987" level="85" name="Q79215" name_id="0" name_desc="LDF9_Recon01_LGuard_Ra_85_Ae_Q79215" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="842988" level="85" name="Q69215" name_id="0" name_desc="LDF9_Recon01_DGuard_Ra_85_Ae_Q69215" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="842989" level="85" name="1" name_id="0" name_desc="LDF9_Recon01_LGuard_Griffon_85_N_1" height="1.2" rank="NOVICE" rating="NORMAL" race="MAGICALMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="842990" level="85" name="1" name_id="0" name_desc="LDF9_Recon01_DGuard_Zaif_85_N_1" height="1.2" rank="NOVICE" rating="NORMAL" race="MAGICALMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="842991" level="85" name="1" name_id="0" name_desc="LDF9_Recon01_Evileye_85_N_1" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="859002" level="80" name="Ah" name_id="0" name_desc="Bidaphsar_boss_80_Ah" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="859014" level="80" name="Ae" name_id="0" name_desc="BIDAphsar_Stella_Ri_80_Ae" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="859019" level="85" name="BOSS" name_id="0" name_desc="BIDAphsar_type1_BOSS" height="1.2" rank="BOSS" rating="HERO" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="150000000" maxXp="15000" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="859056" level="85" name="BOSS1" name_id="0" name_desc="BIDAphsar_type1_BOSS1" height="1.2" rank="BOSS" rating="HERO" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="150000000" maxXp="15000" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="859057" level="85" name="BOSS2" name_id="0" name_desc="BIDAphsar_type1_BOSS2" height="1.2" rank="BOSS" rating="HERO" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="150000000" maxXp="15000" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="859058" level="85" name="BOSS3" name_id="0" name_desc="BIDAphsar_type1_BOSS3" height="1.2" rank="BOSS" rating="HERO" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="150000000" maxXp="15000" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="859066" level="85" name="85" name_id="0" name_desc="BIDAphsar_worldraid_BOSS_85" height="1.2" rank="BOSS" rating="HERO" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="150000000" maxXp="15000" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="859082" level="85" name="BOSS" name_id="0" name_desc="BIDAphsar_N_BOSS" height="1.2" rank="BOSS" rating="HERO" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="150000000" maxXp="15000" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="859215" level="85" name="An" name_id="0" name_desc="BLDF9_Raid_Aphsar_FanaticRa_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="859216" level="85" name="An" name_id="0" name_desc="BLDF9_Raid_Aphsar_FanaticCh_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="859217" level="85" name="An" name_id="0" name_desc="BLDF9_Raid_Aphsar_FanaticWi_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="859218" level="85" name="An" name_id="0" name_desc="BLDF9_Raid_Aphsar_FanaticFi_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="859219" level="85" name="An" name_id="0" name_desc="BLDF9_Raid_Aphsar_Direbeast_Fanatic_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="859220" level="85" name="An" name_id="0" name_desc="BLDF9_Raid_Aphsar_Drake_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="DRAGON" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="859221" level="85" name="An" name_id="0" name_desc="BLDF9_Raid_Aphsar_DrakeDR_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="DRAGON" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="859222" level="85" name="An" name_id="0" name_desc="BLDF9_Raid_Aphsar_LizardBreeder_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="859223" level="85" name="An" name_id="0" name_desc="BLDF9_Raid_Aphsar_LizardFiArmor_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="859228" level="85" name="Named" name_id="0" name_desc="BLDF9_Raid_Aphsar_DragonRider_Chief_85_Named" height="1.2" rank="BOSS" rating="HERO" race="DRAGON" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="150000000" maxXp="15000" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="859229" level="85" name="Named" name_id="0" name_desc="BLDF9_Raid_Aphsar_MageF_Shita_85_Named" height="1.2" rank="BOSS" rating="HERO" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="150000000" maxXp="15000" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="859230" level="85" name="An" name_id="0" name_desc="BLDF9_Raid_NagaFighter_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="859231" level="85" name="An" name_id="0" name_desc="BLDF9_Raid_NagaWarrior_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="859232" level="85" name="An" name_id="0" name_desc="BLDF9_Raid_NagaCleric_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="859233" level="85" name="An" name_id="0" name_desc="BLDF9_Raid_Nagamage_firebone_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="859234" level="85" name="An" name_id="0" name_desc="BLDF9_Raid_LizardmanAssassin_Red_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="859235" level="85" name="An" name_id="0" name_desc="BLDF9_Raid_LizardmanFighter_Red_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="859236" level="85" name="An" name_id="0" name_desc="BLDF9_Raid_LizardmanFighter_Named_85_An" height="1.2" rank="BOSS" rating="HERO" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="150000000" maxXp="15000" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="859237" level="85" name="An" name_id="0" name_desc="BLDF9_Raid_LizardmanPriest_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="859238" level="85" name="An" name_id="0" name_desc="BLDF9_Raid_LizardmanPriestRe_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="859240" level="85" name="An" name_id="0" name_desc="BLDF9_Raid_Dguard_Aphsar_FanaticRa_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="859241" level="85" name="An" name_id="0" name_desc="BLDF9_Raid_Dguard_Aphsar_FanaticCh_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="859242" level="85" name="An" name_id="0" name_desc="BLDF9_Raid_Dguard_Aphsar_FanaticWi_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="859243" level="85" name="An" name_id="0" name_desc="BLDF9_Raid_Dguard_Aphsar_FanaticFi_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="859244" level="85" name="An" name_id="0" name_desc="BLDF9_Raid_Dguard_Aphsar_Direbeast_Fanatic_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="859245" level="85" name="An" name_id="0" name_desc="BLDF9_Raid_Dguard_Aphsar_Drake_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="DRAGON" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="859246" level="85" name="An" name_id="0" name_desc="BLDF9_Raid_Dguard_Aphsar_DrakeDR_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="DRAGON" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="859247" level="85" name="An" name_id="0" name_desc="BLDF9_Raid_Dguard_Aphsar_LizardBreeder_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="859248" level="85" name="An" name_id="0" name_desc="BLDF9_Raid_Dguard_Aphsar_LizardFiArmor_85_An" height="1.2" rank="NOVICE" rating="NORMAL" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="25000000" maxXp="3500" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="859250" level="85" name="02" name_id="0" name_desc="BLDF9_Raid_Aphsar_DragonRider_Chief_85_Named_02" height="1.2" rank="BOSS" rating="HERO" race="DRAGON" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="150000000" maxXp="15000" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="859251" level="85" name="02" name_id="0" name_desc="BLDF9_Raid_Aphsar_MageF_Shita_85_Named_02" height="1.2" rank="BOSS" rating="HERO" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="150000000" maxXp="15000" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+    <npc_template npc_id="859285" level="85" name="BOSS" name_id="0" name_desc="BIDDungeon_Run_N_BOSS" height="1.2" rank="BOSS" rating="HERO" race="LIVEMONSTER" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="50" arange="3" adelay="1995" arate="1000" hpgauge="27" floatcorpse="true">
+        <stats maxHp="150000000" maxXp="15000" main_hand_attack="1200" main_hand_accuracy="1500" pdef="1200" mresist="1200" power="100" evasion="800" accuracy="500">
+            <speeds walk="1.5" run="4.0" run_fight="4.5"/>
+        </stats>
+        <bound_radius front="1.0" side="1.0" upper="1.5"/>
+    </npc_template>
+</npc_templates>

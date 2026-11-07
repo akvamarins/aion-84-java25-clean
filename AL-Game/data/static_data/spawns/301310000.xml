@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<spawns>
+    <!-- 8.4 auto-generated spawn for IDLDF5_Fortress_Re (301310000) -->
+    <spawn_map map="301310000">
+        <spawn npc_id="831331" x="264.506" y="259.063" z="89.653" h="0" static="true">
+            
+        </spawn>
+        <!-- Obelisk -->
+        <spawn npc_id="700955" x="269.506" y="264.063" z="89.653" h="0" static="true"/>
+    </spawn_map>
+</spawns>

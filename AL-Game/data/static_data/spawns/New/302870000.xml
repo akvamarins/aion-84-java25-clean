@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<spawns>
+    <!-- 8.4 auto-generated spawn for IDdokkaebi (302870000) -->
+    <spawn_map map="302870000">
+        <spawn npc_id="831331" x="451.334" y="472.406" z="339.964" h="0" static="true">
+            
+        </spawn>
+        <!-- Obelisk -->
+        <spawn npc_id="700955" x="456.334" y="477.406" z="339.964" h="0" static="true"/>
+    </spawn_map>
+</spawns>

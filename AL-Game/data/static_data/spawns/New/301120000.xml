@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<spawns>
+    <!-- 8.4 auto-generated spawn for IDKamar (301120000) -->
+    <spawn_map map="301120000">
+        <spawn npc_id="831331" x="1377.776" y="1624.731" z="500.000" h="0" static="true">
+            
+        </spawn>
+        <!-- Obelisk -->
+        <spawn npc_id="700955" x="1382.776" y="1629.731" z="500.000" h="0" static="true"/>
+    </spawn_map>
+</spawns>
