@@ -18,10 +18,15 @@ package com.aionemu.gameserver.network;
 
 import java.nio.ByteBuffer;
 
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
+
 /**
  * @author cura
  */
 public class EncryptionKeyPair {
+
+	private static final Logger log = LoggerFactory.getLogger(EncryptionKeyPair.class);
 
 	/**
 	 * keys index to access SERVER encryption key
@@ -35,6 +40,8 @@ public class EncryptionKeyPair {
 	 * @see EncryptionKeyPair.keys
 	 */
 	private static final int CLIENT = 1;
+	private static final int CLIENT_PACKET_HEADER_SIZE = 5;
+	private static final int SERVER_FRAME_AND_PACKET_HEADER_SIZE = 7;
 	/**
 	 * Static xor key
 	 */
@@ -42,7 +49,7 @@ public class EncryptionKeyPair {
 	/**
 	 * Second byte of client packet must be equal to this
 	 */
-	private final static byte staticClientPacketCode = 0x75; // 7D 4.3 | 4.5 | 4.6 | 4.7 | 4.8 | 4.9
+	private final static byte staticClientPacketCode = 0x75;
 	/**
 	 * Base key used to generate client/server keys
 	 */
@@ -102,7 +109,61 @@ public class EncryptionKeyPair {
 	 * Check if packet was correctly decoded, also check if packet was correctly coded by aion client
 	 */
 	private final boolean validateClientPacket(ByteBuffer buf) {
-		return buf.getShort(0) == ~buf.getShort(3) && buf.get(2) == staticClientPacketCode;
+		if (buf.remaining() < CLIENT_PACKET_HEADER_SIZE || buf.get(2) != staticClientPacketCode) {
+			return false;
+		}
+
+		int opcode = buf.getShort(0) & 0xffff;
+		int checksum = buf.getShort(3) & 0xffff;
+		return ((opcode + buf.remaining()) & 0xffff) == ((~checksum) & 0xffff);
+	}
+
+	/**
+	 * Recover the low two client-key bytes for the observed 8.4 handshake variants.
+	 * The checksum determines the opcode; only known connection-stage opcodes are accepted.
+	 */
+	private boolean recoverHandshakeKey(ByteBuffer buf, byte[] data, int arrayIndex, byte[] clientPacketKey) {
+		final int size = buf.remaining();
+		if (size < CLIENT_PACKET_HEADER_SIZE || buf.get(2) != staticClientPacketCode) {
+			return false;
+		}
+
+		int checksum = buf.getShort(3) & 0xffff;
+		int opcode = (((~checksum) & 0xffff) - size) & 0xffff;
+		if (opcode != 0x00C0 && opcode != 0x00DB && opcode != 0x00CE && opcode != 0x0158 && opcode != 0x0180) {
+			return false;
+		}
+
+		int delta0 = (data[arrayIndex] & 0xff) ^ (opcode & 0xff);
+		int delta1 = (data[arrayIndex + 1] & 0xff) ^ ((opcode >> 8) & 0xff);
+		for (int i = 0; i < size; i++) {
+			if ((i & 7) == 0) {
+				data[arrayIndex + i] ^= (byte) delta0;
+			}
+			else if ((i & 7) == 1) {
+				data[arrayIndex + i] ^= (byte) delta1;
+			}
+		}
+		clientPacketKey[0] ^= (byte) delta0;
+		clientPacketKey[1] ^= (byte) delta1;
+		if (validateClientPacket(buf)) {
+			log.info("Recovered 8.4 client key bytes for opcode 0x{} (byte deltas {}, {})",
+					Integer.toHexString(opcode), delta0, delta1);
+			return true;
+		}
+
+		// Undo unsuccessful recovery so the caller retains the original failed decrypt state.
+		for (int i = 0; i < size; i++) {
+			if ((i & 7) == 0) {
+				data[arrayIndex + i] ^= (byte) delta0;
+			}
+			else if ((i & 7) == 1) {
+				data[arrayIndex + i] ^= (byte) delta1;
+			}
+		}
+		clientPacketKey[0] ^= (byte) delta0;
+		clientPacketKey[1] ^= (byte) delta1;
+		return false;
 	}
 
 	/**
@@ -118,7 +179,8 @@ public class EncryptionKeyPair {
 		/**
 		 * index to byte that should be decrypted now
 		 */
-		int arrayIndex = buf.arrayOffset() + buf.position();
+		final int packetIndex = buf.arrayOffset() + buf.position();
+		int arrayIndex = packetIndex;
 
 		/**
 		 * prev encrypted byte
@@ -139,17 +201,22 @@ public class EncryptionKeyPair {
 			prev = curr;
 		}
 
-		/**
-		 * oldKey value as long
-		 */
-		long oldKey = (((long) clientPacketKey[0] & 0xff) << 0) | (((long) clientPacketKey[1] & 0xff) << 8) | (((long) clientPacketKey[2] & 0xff) << 16) | (((long) clientPacketKey[3] & 0xff) << 24) | (((long) clientPacketKey[4] & 0xff) << 32) | (((long) clientPacketKey[5] & 0xff) << 40) | (((long) clientPacketKey[6] & 0xff) << 48) | (((long) clientPacketKey[7] & 0xff) << 56);
-
-		/**
-		 * change key
-		 */
-		oldKey += size;
-
+		boolean recovered = false;
+		if (!validateClientPacket(buf)) {
+			recovered = recoverHandshakeKey(buf, data, packetIndex, clientPacketKey);
+		}
 		if (validateClientPacket(buf)) {
+			long oldKey = (((long) clientPacketKey[0] & 0xff) << 0) | (((long) clientPacketKey[1] & 0xff) << 8) | (((long) clientPacketKey[2] & 0xff) << 16) | (((long) clientPacketKey[3] & 0xff) << 24) | (((long) clientPacketKey[4] & 0xff) << 32) | (((long) clientPacketKey[5] & 0xff) << 40) | (((long) clientPacketKey[6] & 0xff) << 48) | (((long) clientPacketKey[7] & 0xff) << 56);
+
+			int clientOpcode = buf.getShort(0) & 0xffff;
+			int keyAdvance = size - CLIENT_PACKET_HEADER_SIZE;
+			// Captures show two 8.4 variants: normal C0 advances +67; recovered
+			// alternate initial key advances +65 before the next client packet.
+			if (clientOpcode == 0x00C0 && size == 22) {
+				keyAdvance = recovered ? 65 : 67;
+			}
+			oldKey += keyAdvance;
+
 			/**
 			 * set key new value
 			 */
@@ -205,7 +272,7 @@ public class EncryptionKeyPair {
 		/**
 		 * change key
 		 */
-		oldKey += size;
+		oldKey += size - SERVER_FRAME_AND_PACKET_HEADER_SIZE;
 
 		/**
 		 * set key new value

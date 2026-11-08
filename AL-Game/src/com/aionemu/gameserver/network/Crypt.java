@@ -66,7 +66,7 @@ public class Crypt {
 		/**
 		 * false key that will be sent to aion client in SM_KEY packet
 		 */
-		return (key ^ 0x7FBFB105) + 0x5D575405; // 8.4 candidate 2
+		return (key ^ 0xCD92E4DF) + 0x3FF2CCCF;
 	}
 
 	/**

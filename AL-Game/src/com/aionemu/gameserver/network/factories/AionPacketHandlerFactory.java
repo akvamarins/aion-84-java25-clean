@@ -44,8 +44,8 @@ public class AionPacketHandlerFactory {
 
 		handler = new AionPacketHandler();
 		
-		addPacket(new CM_VERSION_CHECK(0xD6, State.CONNECTED)); // 7.5 EU
-		addPacket(new CM_TIME_CHECK(0xE4, State.CONNECTED, State.AUTHED, State.IN_GAME)); // 7.5 EU
+		addPacket(new CM_VERSION_CHECK(0xC0, State.CONNECTED)); // 8.4 client packet (captured)
+		addPacket(new CM_TIME_CHECK(0xDB, State.CONNECTED, State.AUTHED, State.IN_GAME)); // 8.4 capture: 4-byte client time value
 		addPacket(new CM_L2AUTH_LOGIN_CHECK(0x158, State.CONNECTED)); // 7.5 EU
 		addPacket(new CM_MAC_ADDRESS(0x180, State.CONNECTED, State.AUTHED, State.IN_GAME)); // 7.5 EU
 		addPacket(new CM_CHARACTER_LIST(0x159, State.AUTHED)); // 7.5 EU
@@ -99,7 +99,7 @@ public class AionPacketHandlerFactory {
 		addPacket(new CM_QUESTIONNAIRE(0x164, State.IN_GAME)); // 7.5 EU
 		addPacket(new CM_ATTACK(0xF6, State.IN_GAME)); // 7.5 EU
 		addPacket(new CM_PET(0xD8, State.IN_GAME)); // 7.5 EU
-		addPacket(new CM_PET_EMOTE(0xDB, State.IN_GAME)); // 7.5 EU
+		// 0xDB is CM_TIME_CHECK on the captured 8.4 client; do not register the legacy 7.5 pet-emote opcode here.
 		addPacket(new CM_CHALLENGE_LIST(0x1BF, State.IN_GAME)); // 7.5 EU
 
 		// ********************(FRIEND LIST)*********************
