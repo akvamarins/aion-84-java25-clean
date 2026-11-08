@@ -76,6 +76,7 @@ public class _72655HarunsNotice extends QuestHandler {
 			}
 		}
 		else if (qs.getStatus() == QuestStatus.START) {
+			int var = qs.getQuestVarById(0);
 			switch (targetId) {
 				case 836634: {
 					switch (dialog) {

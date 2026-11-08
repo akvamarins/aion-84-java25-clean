@@ -78,6 +78,7 @@ public class _72507ClearingUpTheRuinsFromTheDayOfTheStorm extends QuestHandler {
 			}
 		}
 		else if (qs.getStatus() == QuestStatus.START) {
+			int var = qs.getQuestVarById(0);
 			switch (targetId) {
 				case 703568: {
 					switch (dialog) {

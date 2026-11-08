@@ -78,6 +78,7 @@ public class _72540EreshkigalLegionSupplies extends QuestHandler {
 			}
 		}
 		else if (qs.getStatus() == QuestStatus.START) {
+			int var = qs.getQuestVarById(0);
 			switch (targetId) {
 				case 703571: {
 					switch (dialog) {

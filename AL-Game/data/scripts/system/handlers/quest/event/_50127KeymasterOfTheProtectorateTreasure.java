@@ -76,6 +76,7 @@ public class _50127KeymasterOfTheProtectorateTreasure extends QuestHandler {
 			}
 		}
 		else if (qs.getStatus() == QuestStatus.START) {
+			int var = qs.getQuestVarById(0);
 			switch (targetId) {
 				case 205958: {
 					switch (dialog) {

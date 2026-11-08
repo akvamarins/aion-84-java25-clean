@@ -76,6 +76,7 @@ public class _50136EventAttackOnTheHighRankingShugoBandits extends QuestHandler 
 			}
 		}
 		else if (qs.getStatus() == QuestStatus.START) {
+			int var = qs.getQuestVarById(0);
 			switch (targetId) {
 				case 835820: {
 					switch (dialog) {

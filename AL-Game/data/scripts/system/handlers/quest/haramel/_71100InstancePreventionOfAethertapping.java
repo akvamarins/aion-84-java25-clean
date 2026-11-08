@@ -62,6 +62,7 @@ public class _71100InstancePreventionOfAethertapping extends QuestHandler {
 		}
 
 		if (qs.getStatus() == QuestStatus.START) {
+			int var = qs.getQuestVarById(0);
 			switch (targetId) {
 				case 700950: {
 					switch (dialog) {

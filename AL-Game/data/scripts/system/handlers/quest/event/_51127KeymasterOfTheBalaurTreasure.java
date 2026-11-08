@@ -76,6 +76,7 @@ public class _51127KeymasterOfTheBalaurTreasure extends QuestHandler {
 			}
 		}
 		else if (qs.getStatus() == QuestStatus.START) {
+			int var = qs.getQuestVarById(0);
 			switch (targetId) {
 				case 205960: {
 					switch (dialog) {

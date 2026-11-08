@@ -76,16 +76,26 @@ public class _62634PeskyNeutiruk extends QuestHandler {
 			}
 		}
 		else if (qs.getStatus() == QuestStatus.START) {
+			int var = qs.getQuestVarById(0);
 			switch (targetId) {
 				case 836547: {
 					switch (dialog) {
 						case QUEST_SELECT: {
+							if (var == 1) {
+								return sendQuestDialog(env, 1352);
+							}
 							return sendQuestDialog(env, 1011);
+						}
+						case SELECT_QUEST_REWARD: {
+							if (var == 1) {
+								return sendQuestEndDialog(env);
+							}
+							return false;
 						}
 						case FINISH_DIALOG: {
 							return sendQuestSelectionDialog(env);
 						}
-						default: 
+						default:
 							break;
 					}
 					break;
@@ -97,8 +107,7 @@ public class _62634PeskyNeutiruk extends QuestHandler {
 
 		return false;
 	}
-	/*
-	@Override
+		@Override
 	public boolean onKillEvent(QuestEnv env) {
 		Player player = env.getPlayer();
 		QuestState qs = player.getQuestStateList().getQuestState(questId);
@@ -118,5 +127,4 @@ public class _62634PeskyNeutiruk extends QuestHandler {
 		}
 		return false;
 	}
-	*/
 }

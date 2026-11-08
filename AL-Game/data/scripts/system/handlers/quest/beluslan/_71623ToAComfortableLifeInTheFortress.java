@@ -76,6 +76,7 @@ public class _71623ToAComfortableLifeInTheFortress extends QuestHandler {
 			}
 		}
 		else if (qs.getStatus() == QuestStatus.START) {
+			int var = qs.getQuestVarById(0);
 			switch (targetId) {
 				case 204725: {
 					switch (dialog) {

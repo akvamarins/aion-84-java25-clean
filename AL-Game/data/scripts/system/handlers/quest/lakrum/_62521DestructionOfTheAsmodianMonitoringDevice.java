@@ -78,6 +78,7 @@ public class _62521DestructionOfTheAsmodianMonitoringDevice extends QuestHandler
 			}
 		}
 		else if (qs.getStatus() == QuestStatus.START) {
+			int var = qs.getQuestVarById(0);
 			switch (targetId) {
 				case 703564: {
 					switch (dialog) {

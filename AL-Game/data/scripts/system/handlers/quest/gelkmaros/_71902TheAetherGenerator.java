@@ -80,6 +80,7 @@ public class _71902TheAetherGenerator extends QuestHandler {
 			}
 		}
 		else if (qs.getStatus() == QuestStatus.START) {
+			int var = qs.getQuestVarById(0);
 			switch (targetId) {
 				case 799250: {
 					switch (dialog) {

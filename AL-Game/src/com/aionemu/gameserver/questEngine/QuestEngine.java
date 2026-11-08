@@ -1046,11 +1046,12 @@ public class QuestEngine implements GameEngine {
 	}
 
 	public void addQuestHandler(QuestHandler questHandler) {
-		questHandler.register();
 		int questId = questHandler.getQuestId();
 		if (questHandlers.containsKey(questId)) {
-			log.warn("[QuestEngine] Duplicate quest: " + questId);
+			log.warn("[QuestEngine] Duplicate quest: " + questId + " - keeping first, skipping " + questHandler.getClass().getSimpleName());
+			return;
 		}
+		questHandler.register();
 		questHandlers.put(questId, questHandler);
 	}
 

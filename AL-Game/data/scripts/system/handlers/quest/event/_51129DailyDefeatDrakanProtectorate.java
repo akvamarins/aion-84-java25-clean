@@ -76,6 +76,7 @@ public class _51129DailyDefeatDrakanProtectorate extends QuestHandler {
 			}
 		}
 		else if (qs.getStatus() == QuestStatus.START) {
+			int var = qs.getQuestVarById(0);
 			switch (targetId) {
 				case 205960: {
 					switch (dialog) {

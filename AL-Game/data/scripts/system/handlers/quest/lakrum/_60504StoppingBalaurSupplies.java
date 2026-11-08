@@ -117,6 +117,15 @@ public class _60504StoppingBalaurSupplies extends QuestHandler {
 			}
 		}
 
+		if (qs.getStatus() == QuestStatus.REWARD) {
+			if (targetId == 836550) {
+				if (dialog == DialogAction.QUEST_SELECT) {
+					return sendQuestDialog(env, 5);
+				} else {
+					return sendQuestEndDialog(env);
+				}
+			}
+		}
 		return false;
 	}
 	/*

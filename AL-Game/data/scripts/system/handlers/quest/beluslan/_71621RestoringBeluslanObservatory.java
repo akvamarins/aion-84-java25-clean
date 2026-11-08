@@ -80,6 +80,7 @@ public class _71621RestoringBeluslanObservatory extends QuestHandler {
 			}
 		}
 		else if (qs.getStatus() == QuestStatus.START) {
+			int var = qs.getQuestVarById(0);
 			switch (targetId) {
 				case 700290: {
 					switch (dialog) {

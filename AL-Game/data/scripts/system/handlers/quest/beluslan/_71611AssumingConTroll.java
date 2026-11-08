@@ -78,6 +78,7 @@ public class _71611AssumingConTroll extends QuestHandler {
 			}
 		}
 		else if (qs.getStatus() == QuestStatus.START) {
+			int var = qs.getQuestVarById(0);
 			switch (targetId) {
 				case 700333: {
 					switch (dialog) {

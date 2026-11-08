@@ -64,6 +64,7 @@ public class _70303DranaTheBalaurRawMaterial extends QuestHandler {
 		}
 
 		if (qs.getStatus() == QuestStatus.START) {
+			int var = qs.getQuestVarById(0);
 			switch (targetId) {
 				case 799323: {
 					switch (dialog) {

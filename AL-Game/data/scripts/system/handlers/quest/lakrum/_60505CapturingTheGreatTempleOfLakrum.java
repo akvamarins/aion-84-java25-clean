@@ -65,6 +65,7 @@ public class _60505CapturingTheGreatTempleOfLakrum extends QuestHandler {
 		}
 
 		if (qs.getStatus() == QuestStatus.START) {
+			int var = qs.getQuestVarById(0);
 			switch (targetId) {
 				case 836552: {
 					switch (dialog) {

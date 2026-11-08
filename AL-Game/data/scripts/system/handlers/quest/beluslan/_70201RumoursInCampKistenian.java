@@ -66,6 +66,7 @@ public class _70201RumoursInCampKistenian extends QuestHandler {
 		}
 
 		if (qs.getStatus() == QuestStatus.START) {
+			int var = qs.getQuestVarById(0);
 			switch (targetId) {
 				case 806823: {
 					switch (dialog) {

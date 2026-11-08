@@ -71,11 +71,15 @@ public class _72590SorrimsEnchantmentStone1 extends QuestHandler {
 			}
 		}
 		else if (qs.getStatus() == QuestStatus.START) {
+			int var = qs.getQuestVarById(0);
 			switch (targetId) {
 				case 836556: {
 					switch (dialog) {
 						case QUEST_SELECT: {
-							return sendQuestDialog(env, 1011);
+							return sendQuestDialog(env, 1352);
+						}
+						case SELECT_QUEST_REWARD: {
+							return sendQuestEndDialog(env);
 						}
 						case FINISH_DIALOG: {
 							return sendQuestSelectionDialog(env);

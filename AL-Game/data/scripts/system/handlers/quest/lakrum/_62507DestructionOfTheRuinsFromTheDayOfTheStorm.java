@@ -78,6 +78,7 @@ public class _62507DestructionOfTheRuinsFromTheDayOfTheStorm extends QuestHandle
 			}
 		}
 		else if (qs.getStatus() == QuestStatus.START) {
+			int var = qs.getQuestVarById(0);
 			switch (targetId) {
 				case 703563: {
 					switch (dialog) {

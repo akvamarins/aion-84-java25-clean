@@ -76,6 +76,7 @@ public class _71605AlquimiaResearchCentre extends QuestHandler {
 			}
 		}
 		else if (qs.getStatus() == QuestStatus.START) {
+			int var = qs.getQuestVarById(0);
 			switch (targetId) {
 				case 806823: {
 					switch (dialog) {

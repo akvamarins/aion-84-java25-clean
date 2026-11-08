@@ -76,6 +76,7 @@ public class _71910TenaciousBalaur extends QuestHandler {
 			}
 		}
 		else if (qs.getStatus() == QuestStatus.START) {
+			int var = qs.getQuestVarById(0);
 			switch (targetId) {
 				case 799283: {
 					switch (dialog) {

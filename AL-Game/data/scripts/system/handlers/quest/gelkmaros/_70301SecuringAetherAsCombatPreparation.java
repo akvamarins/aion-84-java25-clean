@@ -64,6 +64,7 @@ public class _70301SecuringAetherAsCombatPreparation extends QuestHandler {
 		}
 
 		if (qs.getStatus() == QuestStatus.START) {
+			int var = qs.getQuestVarById(0);
 			switch (targetId) {
 				case 799364: {
 					switch (dialog) {

@@ -99,6 +99,7 @@ public class _60101TheOngoingSearchForOdium extends QuestHandler {
         }
 
         if (qs.getStatus() == QuestStatus.START) {
+			int var = qs.getQuestVarById(0);
             switch (targetId) {
                 case 798600: {
                     switch (dialog) {

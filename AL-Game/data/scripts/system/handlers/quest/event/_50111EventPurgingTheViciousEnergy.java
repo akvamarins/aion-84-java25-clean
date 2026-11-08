@@ -76,6 +76,7 @@ public class _50111EventPurgingTheViciousEnergy extends QuestHandler {
 			}
 		}
 		else if (qs.getStatus() == QuestStatus.START) {
+			int var = qs.getQuestVarById(0);
 			switch (targetId) {
 				case 836130: {
 					switch (dialog) {

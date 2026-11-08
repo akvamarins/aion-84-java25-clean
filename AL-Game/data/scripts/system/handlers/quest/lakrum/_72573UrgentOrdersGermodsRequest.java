@@ -75,7 +75,10 @@ public class _72573UrgentOrdersGermodsRequest extends QuestHandler {
 				case 836605: {
 					switch (dialog) {
 						case QUEST_SELECT: {
-							return sendQuestDialog(env, 1011);
+							return sendQuestDialog(env, 1352);
+						}
+						case SELECT_QUEST_REWARD: {
+							return sendQuestEndDialog(env);
 						}
 						case FINISH_DIALOG: {
 							return sendQuestSelectionDialog(env);

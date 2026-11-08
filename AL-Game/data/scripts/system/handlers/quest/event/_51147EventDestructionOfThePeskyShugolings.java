@@ -76,6 +76,7 @@ public class _51147EventDestructionOfThePeskyShugolings extends QuestHandler {
 			}
 		}
 		else if (qs.getStatus() == QuestStatus.START) {
+			int var = qs.getQuestVarById(0);
 			switch (targetId) {
 				case 837032: {
 					switch (dialog) {

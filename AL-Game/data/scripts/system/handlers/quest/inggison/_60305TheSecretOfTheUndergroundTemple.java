@@ -65,6 +65,7 @@ public class _60305TheSecretOfTheUndergroundTemple extends QuestHandler {
 		}
 
 		if (qs.getStatus() == QuestStatus.START) {
+			int var = qs.getQuestVarById(0);
 			switch (targetId) {
 				case 799029: {
 					switch (dialog) {
