@@ -1,42 +1,42 @@
 # SaYberAioN 8.6
 
-Сервер Aion на базе AionLightning и AionGerman-Core. Сборка рассчитана на Windows x64, Java 25 и MariaDB. Для игры нужен совместимый клиент Aion 8.6.
+An Aion server based on AionLightning and AionGerman-Core. The build targets Windows x64, Java 25, and MariaDB. To play, use a compatible Aion 8.6 client.
 
-## Запуск
+## Setup
 
-1. Установи MariaDB и [восстанови свежую базу](DB/RESTORE.md). Зарегистрируй GameServer и настрой параметры подключения до сборки.
-2. Установи переносимые инструменты из корня репозитория.
+1. Install MariaDB and [restore the database](DB/RESTORE.md). Register the GameServer and configure the database connections before building.
+2. Install the portable build tools from the repository root.
 
    ```bat
    powershell.exe -NoProfile -ExecutionPolicy Bypass -File tools\install_portable_tools.ps1
    ```
 
-3. Собери сервер командой `build.bat`. Готовые службы и скрипты запуска появятся в `build/dist`.
-4. Запусти `START_ALL_SERVERS.bat`. Индивидуальные скрипты `START_LOGIN_SERVER.bat`, `START_CHAT_SERVER.bat` и `START_GAME_SERVER.bat` запускают отдельные службы.
+3. Run `build.bat`. The server files and launch scripts appear in `build/dist`.
+4. Run `START_ALL_SERVERS.bat`. To start individual services, use `START_LOGIN_SERVER.bat`, `START_CHAT_SERVER.bat`, or `START_GAME_SERVER.bat`.
 
-Установщик проверяет контрольные суммы архивов и размещает JDK и Maven в `portable-tools/jdk25` и `portable-tools/maven`. [Eclipse Temurin](https://adoptium.net/temurin/releases/?version=25) · [Apache Maven 3.9.9](https://archive.apache.org/dist/maven/maven-3/3.9.9/binaries/)
+The installer verifies archive checksums and extracts the JDK and Maven to `portable-tools/jdk25` and `portable-tools/maven`. [Eclipse Temurin](https://adoptium.net/temurin/releases/?version=25) · [Apache Maven 3.9.9](https://archive.apache.org/dist/maven/maven-3/3.9.9/binaries/)
 
-## Обновления Aion 8.6
+## Aion 8.6 changes
 
-| Область | Изменения |
+| Area | Changes |
 | --- | --- |
-| Вход и выбор персонажа | Обновлены протокол подключения, список серверов, переход из лобби и подтверждение загрузки мира клиентом. |
-| Начальная цепочка элийцев | Исправлены запуск и обновления заданий Поэты от `Pernos' Call` до `Haramel's Secret`, включая диалог с Acting Royer и обновление квестовых меток. |
-| Elim in Danger | Метка Grey Worg зависит от этапа `Thin Flute of Elim`. Устранена повторная выдача квестового предмета. Сундук Дамину выбирает награду с учётом класса и расы. |
-| Инвентарь и экипировка | Исправлены загрузка и обновление предметов, имена в подсказках, отображение оружия, данные внешности, камней и характеристик экипировки. |
-| Бой и умения | Убрано ошибочное усиление атаки от объекта ускорения в Поэте. Исправлено сохранение этого эффекта после выхода. Применение урона согласовано с таймингом анимации умения. |
-| Питомцы, миньоны и предметы | Исправлены обновление состояния питомцев и миньонов, обработка предметов призыва и связанные шаблоны. |
-| Телепорты | Пакеты перехода передают ID карты клиента. При смене карты панель умений восстанавливается после подтверждения загрузки. Выход из Харамеля возвращает элийцев в Поэту, асмодиан в Исхальген. |
-| База данных | В репозитории есть новый дамп схем обеих баз для чистой установки. Миграции внешности персонажа и рейтинга сохранены для обновления существующей базы. |
+| Login and character selection | Updated the connection protocol, server list, lobby-to-world transition, and handling of the client's map-load confirmation. |
+| Elyos starting campaign | Fixed quest activation and progress updates in Poeta from `Pernos' Call` through `Haramel's Secret`, including Acting Royer's dialogue and quest markers. |
+| Elim in Danger | Grey Worg markers follow the `Thin Flute of Elim` objective. The quest item is awarded only once. Daminu's chest selects rewards eligible for the character's class and race. |
+| Inventory and equipment | Fixed item loading and updates, tooltip names, weapon display, and data for appearance, socketed stones, and equipment stats. |
+| Combat and skills | Removed an unintended attack bonus applied by a movement-speed object in Poeta and fixed the bonus persisting after logout. Skill damage now follows the timing of the skill animation. |
+| Pets, minions, and items | Fixed pet and minion state updates, the handling of summoning items, and related templates. |
+| Teleports | Teleport packets carry the client's map ID. After a map change, the quickbar is restored once the client confirms loading. Exiting Haramel returns Elyos to Poeta and Asmodians to Ishalgen. |
+| Database | A fresh schema dump for both databases is available for clean installs. Character appearance and ranking migrations are included for upgrades of existing databases. |
 
-## Почему отключён Вертерон
+## Why Verteron is disabled
 
-В проверенном клиенте Aion 8.6 карта Вертерона `210030000` помечена `Deleted=TRUE` в `WorldId.xml`. При попытке загрузить её клиент оставался на экране лобби. Сервер блокирует телепорты и дороги туда, отключает обычный спавн на карте и переносит персонажей из старых сохранений в доступную точку привязки или стартовую зону.
+The tested Aion 8.6 client marks Verteron (`210030000`) as `Deleted=TRUE` in `WorldId.xml`. Attempts to load it left the client on the lobby screen. The server blocks teleports and roads into Verteron, skips its regular spawns, and moves characters from old saves to a usable bind point or their starting area.
 
-Старые 128 квестовых записей Вертерона сохранены. У 124 из них клиент задаёт минимальный уровень 999, остальные четыре относятся к событиям. Основная цепочка элийцев идёт из Поэты через Харамель обратно в Поэту на `Last Test`, затем в Санктум на `Daeva Certification`.
+The server retains 128 legacy Verteron quest records. The client sets the minimum level to 999 for 124 of them. The other four are event quests. The main Elyos campaign goes from Poeta through Haramel, back to Poeta for `Last Test`, and then to Sanctum for `Daeva Certification`.
 
-## Проверка
+## Verification
 
-Проверены сборка сервера, импорт дампа MariaDB, формат пакета телепорта, блокировка входа в Вертерон и доступность карт основной цепочки на сервере. Полное прохождение цепочки в клиенте и все сценарии с питомцами и миньонами требуют отдельной проверки.
+Verified the server build, MariaDB import, teleport packet format, Verteron entry restrictions, and server-side availability of the main campaign maps. A full campaign playthrough and complete coverage of pet and minion interactions remain to be tested in the client.
 
-[Лицензия](LICENSE)
+[License](LICENSE)

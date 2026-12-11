@@ -1,20 +1,20 @@
-# Восстановление MariaDB
+# Restore MariaDB
 
-[Дамп от 11 декабря 2026](aion86-mariadb-clean-2026-12-11.sql) создан из актуальной рабочей схемы MariaDB 10.11.7. Он включает 108 таблиц в базах `al_server_gs` и `al_server_ls`. Импорт создаёт чистую базу для нового сервера. Игровые аккаунты, персонажи, пароли и локальные данные в публичный дамп не входят.
+The [December 11, 2026 dump](aion86-mariadb-clean-2026-12-11.sql) comes from the current MariaDB 10.11.7 schema. It contains 108 table definitions across `al_server_gs` and `al_server_ls` for a clean server installation. The public dump contains schema definitions only.
 
-## Импорт
+## Import
 
-Запусти импорт из корня репозитория в `cmd.exe` от имени пользователя MariaDB с правом создавать базы. Используй отдельный экземпляр MariaDB или базы без таблиц.
+From the repository root, run the following command in `cmd.exe` as a MariaDB user with permission to create databases. Use a separate MariaDB instance or empty schemas.
 
 ```bat
 mariadb -u root -p < DB\aion86-mariadb-clean-2026-12-11.sql
 ```
 
-Если `mariadb.exe` отсутствует в `PATH`, укажи его полный путь. Дамп останавливается при конфликте имён таблиц и не удаляет существующие таблицы.
+If `mariadb.exe` is outside `PATH`, use its full path. The import stops on a table-name conflict and preserves existing tables.
 
-## Настройка подключения
+## Configure connections
 
-Создай пользователя MariaDB с собственным паролем и зарегистрируй игровой сервер. В примере замени оба значения `REPLACE_…`.
+Create a MariaDB user with your own password and register the GameServer. Replace both `REPLACE_…` values in this example.
 
 ```sql
 CREATE USER 'aion_app'@'localhost' IDENTIFIED BY 'REPLACE_DB_PASSWORD';
@@ -25,9 +25,9 @@ INSERT INTO al_server_ls.gameservers (id, mask, password)
 VALUES (1, '127.0.0.1', 'REPLACE_GS_PASSWORD');
 ```
 
-- Укажи свои `database.user` и `database.password` в `AL-Game/config/network/database.properties` и `AL-Login/config/network/database.properties`.
-- В `AL-Game/config/network/network.properties` оставь `gameserver.network.login.gsid = 1` и укажи значение из `gameservers.password` в `gameserver.network.login.password`. LoginServer и GameServer по умолчанию связываются через локальный интерфейс.
-- Для игры из локальной сети укажи доступный клиенту адрес GameServer в `AL-Game/config/network/ipconfig.xml`.
-- После настройки запусти `build.bat` и `START_ALL_SERVERS.bat`. При включённом `loginserver.accounts.autocreate` новый игровой аккаунт создаётся при первом входе.
+- Set `database.user` and `database.password` in both `AL-Game/config/network/database.properties` and `AL-Login/config/network/database.properties`.
+- In `AL-Game/config/network/network.properties`, keep `gameserver.network.login.gsid = 1` and set `gameserver.network.login.password` to the value in `gameservers.password`. LoginServer and GameServer connect over the loopback interface by default.
+- For LAN play, set a GameServer address reachable by the client in `AL-Game/config/network/ipconfig.xml`.
+- After configuration, run `build.bat` and `START_ALL_SERVERS.bat`. If `loginserver.accounts.autocreate` is enabled, the server creates an account on its first login.
 
-К дампу не требуется применять SQL-миграции старых сборок. Переименование полей внешности и таблицы рейтинга уже включены в схему.
+The dump already includes the character appearance field changes and ranking tables. Apply older SQL migrations only when upgrading a separate existing database.
