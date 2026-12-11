@@ -20,6 +20,10 @@ package com.aionemu.loginserver.network.aion.serverpackets;
 
 import java.util.Collection;
 import java.util.Map;
+import java.util.Arrays;
+
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 
 import com.aionemu.loginserver.GameServerInfo;
 import com.aionemu.loginserver.GameServerTable;
@@ -32,6 +36,8 @@ import com.aionemu.loginserver.network.aion.LoginConnection;
  * @modified cura
  */
 public class SM_SERVER_LIST extends AionServerPacket {
+
+    private static final Logger log = LoggerFactory.getLogger(SM_SERVER_LIST.class);
 
     public SM_SERVER_LIST() {
         super(0x04);
@@ -56,7 +62,10 @@ public class SM_SERVER_LIST extends AionServerPacket {
             }
 
             writeC(gsi.getId());// server id
-            writeB(gsi.getIPAddressForPlayer(con.getIP())); // server IP
+            byte[] address = gsi.getIPAddressForPlayer(con.getIP());
+            log.info("[LOGIN-TRACE] Server list entry id={} address={} port={} online={}",
+                gsi.getId(), Arrays.toString(address), gsi.getPort(), gsi.isOnline());
+            writeB(address); // server IP
             writeD(gsi.getPort());// port
             writeC(0x00); // age limit
             writeC(0x01);// pvp=1

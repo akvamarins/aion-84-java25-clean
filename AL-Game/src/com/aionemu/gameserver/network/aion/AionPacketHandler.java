@@ -17,7 +17,9 @@
 package com.aionemu.gameserver.network.aion;
 
 import java.nio.ByteBuffer;
+import java.util.ArrayList;
 import java.util.HashMap;
+import java.util.List;
 import java.util.Map;
 
 import org.slf4j.Logger;
@@ -41,7 +43,7 @@ public class AionPacketHandler {
 	 * logger for this class
 	 */
 	private static final Logger log = LoggerFactory.getLogger(AionPacketHandler.class);
-	private Map<Integer, AionClientPacket> packetsPrototypes = new HashMap<Integer, AionClientPacket>();
+	private Map<Integer, List<AionClientPacket>> packetsPrototypes = new HashMap<Integer, List<AionClientPacket>>();
 
 	/**
 	 * Reads one packet from given ByteBuffer
@@ -60,11 +62,24 @@ public class AionPacketHandler {
 	}
 
 	public void addPacketPrototype(AionClientPacket packetPrototype) {
-		packetsPrototypes.put(packetPrototype.getOpcode(), packetPrototype);
+		packetsPrototypes.computeIfAbsent(packetPrototype.getOpcode(), opcode -> new ArrayList<>()).add(packetPrototype);
 	}
 
 	private AionClientPacket getPacket(State state, int id, ByteBuffer buf, AionConnection con) {
-		AionClientPacket prototype = packetsPrototypes.get(id);
+		List<AionClientPacket> candidates = packetsPrototypes.get(id);
+		AionClientPacket prototype = null;
+		if (candidates != null) {
+			for (AionClientPacket candidate : candidates) {
+				if (candidate.isValidState(state)) {
+					prototype = candidate;
+					break;
+				}
+			}
+			// Preserve the legacy invalid-state log when no registered state matches.
+			if (prototype == null && !candidates.isEmpty()) {
+				prototype = candidates.get(0);
+			}
+		}
 
 		if (prototype == null) {
 			unknownPacket(state, id, buf);
@@ -150,7 +165,21 @@ public class AionPacketHandler {
 	 */
 	private void unknownPacket(State state, int id, ByteBuffer data) {
 		if (NetworkConfig.DISPLAY_UNKNOWNPACKETS) {
-			log.warn(String.format("Unknown packet received from Aion client: 0x%04X, state=%s %n%s", id, state.toString(), Util.toHex(data)));
+			ByteBuffer payload = data.asReadOnlyBuffer();
+			StringBuilder hex = new StringBuilder(payload.remaining() * 3);
+			int loggedBytes = 0;
+			while (payload.hasRemaining() && loggedBytes < 2048) {
+				if (hex.length() > 0) {
+					hex.append(' ');
+				}
+				hex.append(String.format("%02X", payload.get() & 0xFF));
+				loggedBytes++;
+			}
+			if (payload.hasRemaining()) {
+				hex.append(" ...");
+			}
+			log.warn("Unknown packet received from Aion client: opcode=0x{}, state={}, payloadLength={}, payload=[{}]",
+				String.format("%04X", id), state, data.remaining(), hex);
 		}
 	}
 }

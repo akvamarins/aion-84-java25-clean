@@ -52,9 +52,9 @@ public class _60003TheStrengthToBecomeAGuardian extends QuestHandler {
 	public boolean onEnterWorldEvent(QuestEnv env) {
 		Player player = env.getPlayer();
 		QuestState qs = player.getQuestStateList().getQuestState(questId);
-		if (qs == null) {
+		if (qs == null || qs.getStatus() == QuestStatus.NONE) {
 			env.setQuestId(questId);
-			QuestService.startQuest(env);
+			startQuestAndRefreshList(env);
 		}
 		return false;
 	}
@@ -135,6 +135,6 @@ public class _60003TheStrengthToBecomeAGuardian extends QuestHandler {
 
 	@Override
 	public boolean onLvlUpEvent(QuestEnv env) {
-		return defaultOnLvlUpEvent(env);
+		return startUnlockedQuestAndRefreshList(env);
 	}
 }

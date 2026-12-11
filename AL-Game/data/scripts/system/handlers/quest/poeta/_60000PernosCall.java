@@ -17,6 +17,29 @@ public class _60000PernosCall extends QuestHandler {
         qe.registerOnLevelUp(questId);
         qe.registerOnEnterWorld(questId);
     }
+
+    @Override
+    public boolean onEnterWorldEvent(QuestEnv env) {
+        Player player = env.getPlayer();
+        QuestState qs = player.getQuestStateList().getQuestState(questId);
+        if (qs == null || qs.getStatus() == QuestStatus.NONE) {
+            env.setQuestId(questId);
+            return startQuestAndRefreshList(env);
+        }
+        return false;
+    }
+
+    @Override
+    public boolean onLvlUpEvent(QuestEnv env) {
+        Player player = env.getPlayer();
+        QuestState qs = player.getQuestStateList().getQuestState(questId);
+        if (qs == null || qs.getStatus() == QuestStatus.NONE) {
+            env.setQuestId(questId);
+            return startQuestAndRefreshList(env);
+        }
+        return startUnlockedQuestAndRefreshList(env);
+    }
+
     @Override
     public boolean onDialogEvent(QuestEnv env) {
         Player player = env.getPlayer();

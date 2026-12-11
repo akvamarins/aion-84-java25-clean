@@ -43,7 +43,8 @@ public class CM_PING extends AionClientPacket {
 	 */
 	@Override
 	protected void readImpl() {
-		readH(); // unk
+		// The 8.4 x64 client sends an empty keepalive (opcode 0x0188). Older
+		// clients include this unused two-byte field, so neither form needs parsing.
 	}
 
 	/**

@@ -477,6 +477,12 @@ public final class PlayerEnterWorldService {
 			// SM_MOTION
 			client.sendPacket(new SM_MOTION(player.getMotions().getMotions().values()));
 
+			// The client can report map-ready (0x015C) immediately after this packet.
+			// Register the player and send the map bootstrap before the client can
+			// report that its world load is ready.
+			World.getInstance().preSpawn(player);
+			client.sendPacket(new SM_PLAYER_SPAWN(player));
+
 			// SM_ENTER_WORLD_CHECK
 			client.sendPacket(new SM_ENTER_WORLD_CHECK());
 
@@ -531,14 +537,10 @@ public final class PlayerEnterWorldService {
 
 			// some Inits ...
 			// Without player spawn initialization can't access to his mapRegion for chk below
-			World.getInstance().preSpawn(player);
 			player.getController().validateLoginZone();
 			VortexService.getInstance().validateLoginZone(player);
 			KiskService.getInstance().onLogin(player);
 			playerLoggedIn(player);
-
-			// SM_PLAYER_SPAWN
-			client.sendPacket(new SM_PLAYER_SPAWN(player));
 
 			// SM_TOWNS_LIST
 			TownService.getInstance().onEnterWorld(player);

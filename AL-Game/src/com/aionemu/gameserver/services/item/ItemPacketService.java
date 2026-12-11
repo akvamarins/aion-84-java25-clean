@@ -16,21 +16,24 @@
  */
 package com.aionemu.gameserver.services.item;
 
-import java.util.Collections;
+import java.util.ArrayList;
+import java.util.List;
 
 import com.aionemu.gameserver.model.gameobjects.Item;
 import com.aionemu.gameserver.model.gameobjects.player.Player;
+import com.aionemu.gameserver.model.items.storage.Storage;
 import com.aionemu.gameserver.model.items.storage.StorageType;
 import com.aionemu.gameserver.network.aion.serverpackets.SM_CUBE_UPDATE;
 import com.aionemu.gameserver.network.aion.serverpackets.SM_DELETE_ITEM;
 import com.aionemu.gameserver.network.aion.serverpackets.SM_DELETE_WAREHOUSE_ITEM;
-import com.aionemu.gameserver.network.aion.serverpackets.SM_INVENTORY_ADD_ITEM;
+import com.aionemu.gameserver.network.aion.serverpackets.SM_INVENTORY_INFO;
 import com.aionemu.gameserver.network.aion.serverpackets.SM_INVENTORY_UPDATE_ITEM;
 import com.aionemu.gameserver.network.aion.serverpackets.SM_LEGION_EDIT;
 import com.aionemu.gameserver.network.aion.serverpackets.SM_WAREHOUSE_ADD_ITEM;
 import com.aionemu.gameserver.network.aion.serverpackets.SM_WAREHOUSE_UPDATE_ITEM;
 import com.aionemu.gameserver.questEngine.model.QuestStatus;
 import com.aionemu.gameserver.utils.PacketSendUtility;
+import com.aionemu.gameserver.utils.collections.ListSplitter;
 
 /**
  * @author ATracer
@@ -233,7 +236,10 @@ public class ItemPacketService {
 	public static final void sendStorageUpdatePacket(Player player, StorageType storageType, Item item, ItemAddType addType) {
 		switch (storageType) {
 			case CUBE:
-				PacketSendUtility.sendPacket(player, new SM_INVENTORY_ADD_ITEM(Collections.singletonList(item), player, addType));
+				// SM_INVENTORY_ADD_ITEM has no verified opcode in the active 8.6 profile.
+				// Re-send the same full inventory snapshot used at login so new items are
+				// visible without relying on an unverified packet mapping.
+				sendInventorySnapshot(player);
 				break;
 			case LEGION_WAREHOUSE:
 				if (item.getItemTemplate().isKinah()) {
@@ -244,5 +250,26 @@ public class ItemPacketService {
 				PacketSendUtility.sendPacket(player, new SM_WAREHOUSE_ADD_ITEM(item, storageType.getId(), player, addType));
 		}
 		PacketSendUtility.sendPacket(player, SM_CUBE_UPDATE.cubeSize(storageType, player));
+	}
+
+	private static void sendInventorySnapshot(Player player) {
+		int cubeExpands = player.getCubeExpands();
+		Storage inventory = player.getInventory();
+		if (inventory.getKinah() == 0) {
+			inventory.increaseKinah(0);
+		}
+
+		List<Item> allItems = new ArrayList<Item>();
+		allItems.add(inventory.getKinahItem());
+		allItems.addAll(player.getEquipment().getEquippedItems());
+		allItems.addAll(inventory.getItems());
+
+		boolean isFirst = true;
+		ListSplitter<Item> splitter = new ListSplitter<Item>(allItems, 10);
+		while (!splitter.isLast()) {
+			PacketSendUtility.sendPacket(player, new SM_INVENTORY_INFO(isFirst, splitter.getNext(), cubeExpands, false, player));
+			isFirst = false;
+		}
+		PacketSendUtility.sendPacket(player, new SM_INVENTORY_INFO(false, new ArrayList<Item>(0), cubeExpands, false, player));
 	}
 }

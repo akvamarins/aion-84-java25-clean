@@ -53,6 +53,8 @@ public class LoginConnection extends AConnection {
      * Logger for this class.
      */
     private static final Logger log = LoggerFactory.getLogger(LoginConnection.class);
+    private static final boolean PACKET_TRACE_ENABLED = Boolean.getBoolean("aion.login.packetTrace");
+    private static final int MAX_PACKET_TRACE_PER_DIRECTION = 16;
     /**
      * PacketProcessor for executing packets.
      */
@@ -65,6 +67,8 @@ public class LoginConnection extends AConnection {
      * Unique Session Id of this connection
      */
     private int sessionId = hashCode();
+    private int tracedClientPackets;
+    private int tracedServerPackets;
     /**
      * Account object for this connection. if state = AUTHED_LOGIN account cant
      * be null.
@@ -132,9 +136,21 @@ public class LoginConnection extends AConnection {
      */
     @Override
     protected final boolean processData(ByteBuffer data) {
+        if (PACKET_TRACE_ENABLED && tracedClientPackets < MAX_PACKET_TRACE_PER_DIRECTION) {
+            int packetNumber = ++tracedClientPackets;
+            log.info("[LOGIN-PCAP] C2S conn={} raw={} peer={} bytes={} hex={}", sessionId,
+                packetNumber, getIP(), data.remaining(), toHex(data));
+        }
+
         if (!decrypt(data)) {
+            log.warn("[LOGIN-TRACE] Decryption failed for {} ({} bytes)", getIP(), data.remaining());
             return false;
         }
+
+        int packetSize = data.remaining();
+        int packetOpcode = data.get(data.position()) & 0xff;
+        log.info("[LOGIN-TRACE] CM from {} state={} opcode=0x{} size={} bytes", getIP(), state,
+            String.format("%02X", packetOpcode), packetSize);
 
         AionClientPacket pck = AionPacketHandlerFactory.handle(data, this);
 
@@ -166,8 +182,26 @@ public class LoginConnection extends AConnection {
 
         packet.setBuf(data);
         packet.write(this);
+        log.info("[LOGIN-TRACE] SM {} prepared for {} ({} bytes)", packet.getClass().getSimpleName(), getIP(), data.limit());
+        if (PACKET_TRACE_ENABLED && tracedServerPackets < MAX_PACKET_TRACE_PER_DIRECTION) {
+            int packetNumber = ++tracedServerPackets;
+            log.info("[LOGIN-PCAP] S2C conn={} wire={} name={} peer={} bytes={} hex={}", sessionId,
+                packetNumber, packet.getClass().getSimpleName(), getIP(), data.limit(), toHex(data));
+        }
 
         return true;
+    }
+
+    private static String toHex(ByteBuffer data) {
+        ByteBuffer copy = data.duplicate();
+        StringBuilder hex = new StringBuilder(copy.remaining() * 3);
+        while (copy.hasRemaining()) {
+            if (hex.length() > 0) {
+                hex.append(' ');
+            }
+            hex.append(String.format("%02X", copy.get() & 0xFF));
+        }
+        return hex.toString();
     }
 
     /**
@@ -187,6 +221,9 @@ public class LoginConnection extends AConnection {
      */
     @Override
     protected final void onDisconnect() {
+        if (PACKET_TRACE_ENABLED) {
+            log.info("[LOGIN-TRACE] Disconnected peer={} state={} joinedGs={}", getIP(), state, joinedGs);
+        }
         /**
          * Remove account only if not joined GameServer yet.
          */

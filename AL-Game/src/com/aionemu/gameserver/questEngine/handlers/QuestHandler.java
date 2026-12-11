@@ -43,7 +43,7 @@ import com.aionemu.gameserver.network.aion.serverpackets.SM_EMOTION;
 import com.aionemu.gameserver.network.aion.serverpackets.SM_ITEM_USAGE_ANIMATION;
 import com.aionemu.gameserver.network.aion.serverpackets.SM_NPC_INFO;
 import com.aionemu.gameserver.network.aion.serverpackets.SM_PLAY_MOVIE;
-import com.aionemu.gameserver.network.aion.serverpackets.SM_QUEST_ACTION;
+import com.aionemu.gameserver.network.aion.serverpackets.SM_QUEST_LIST;
 import com.aionemu.gameserver.network.aion.serverpackets.SM_SYSTEM_MESSAGE;
 import com.aionemu.gameserver.questEngine.QuestEngine;
 import com.aionemu.gameserver.questEngine.model.QuestEnv;
@@ -57,6 +57,8 @@ import com.aionemu.gameserver.services.item.ItemService;
 import com.aionemu.gameserver.utils.PacketSendUtility;
 import com.aionemu.gameserver.utils.ThreadPoolManager;
 import com.aionemu.gameserver.world.zone.ZoneName;
+
+import javolution.util.FastList;
 
 /**
  * @author MrPoke
@@ -124,6 +126,40 @@ public abstract class QuestHandler extends AbstractQuestHandler implements Const
 	 */
 	public synchronized void updateQuestStatus(QuestEnv env) {
 		sendUpdatePacket(env);
+	}
+
+	/**
+	 * Start an automatically offered quest and refresh the client's active quest list.
+	 * Used by world-entry quest hooks where the client may not process SM_QUEST_ACTION.
+	 */
+	protected boolean startQuestAndRefreshList(QuestEnv env) {
+		if (!QuestService.startQuest(env)) {
+			return false;
+		}
+
+		refreshQuestList(env.getPlayer());
+		return true;
+	}
+
+	/**
+	 * Start newly unlocked missions after a quest completion and refresh the client's quest journal.
+	 */
+	protected boolean startUnlockedQuestAndRefreshList(QuestEnv env) {
+		boolean started = defaultOnLvlUpEvent(env);
+		if (started) {
+			refreshQuestList(env.getPlayer());
+		}
+		return started;
+	}
+
+	private void refreshQuestList(Player player) {
+		FastList<QuestState> questList = FastList.newInstance();
+		for (QuestState state : player.getQuestStateList().getAllQuestState()) {
+			if (state.getStatus() != QuestStatus.COMPLETE && state.getStatus() != QuestStatus.NONE) {
+				questList.add(state);
+			}
+		}
+		PacketSendUtility.sendPacket(player, new SM_QUEST_LIST(questList));
 	}
 
 	public void changeQuestStep(QuestEnv env, int step, int nextStep, boolean reward) {
@@ -1194,11 +1230,11 @@ public abstract class QuestHandler extends AbstractQuestHandler implements Const
 	private void sendUpdatePacket(QuestEnv env) {
 		Player player = env.getPlayer();
 		QuestState qs = player.getQuestStateList().getQuestState(questId);
-		PacketSendUtility.sendPacket(player, new SM_QUEST_ACTION(questId, qs.getStatus(), qs.getQuestVars().getQuestVars()));
-		if (qs.getStatus() == QuestStatus.COMPLETE || qs.getStatus() == QuestStatus.REWARD) {
-			player.getController().updateZone();
-			player.getController().updateNearbyQuests();
-		}
+		// SM_QUEST_ACTION has no verified server opcode in the current 8.6 profile.
+		// Send the mapped full quest list and refresh nearby quest markers instead.
+		refreshQuestList(player);
+		player.getController().updateZone();
+		player.getController().updateNearbyQuests();
 	}
 
 	private void sendDialogPacket(QuestEnv env, int dialogId) {

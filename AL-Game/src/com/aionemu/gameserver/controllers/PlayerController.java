@@ -149,7 +149,9 @@ public class PlayerController extends CreatureController<Player> {
 	private Logger log = LoggerFactory.getLogger(PlayerController.class);
 	private boolean isInShutdownProgress;
 	private long lastAttackMilis = 0;
+	private volatile Creature autoAttackTarget;
 	private long lastAttackedMilis = 0;
+	private int aion84AttackNo = 0;
 	private int stance = 0;
 	@SuppressWarnings("unused")
 	private Listener mListener;
@@ -238,6 +240,11 @@ public class PlayerController extends CreatureController<Player> {
 	}
 
 	public void updateNearbyQuests() {
+		if (getOwner().getPosition().getMapRegion() == null) {
+			log.warn("Skipping nearby-quest refresh while map region is unavailable for player {} (map={}, x={}, y={}, z={}, spawned={})",
+				getOwner().getName(), getOwner().getWorldId(), getOwner().getX(), getOwner().getY(), getOwner().getZ(), getOwner().isSpawned());
+			return;
+		}
 		HashMap<Integer, Integer> nearbyQuestList = new HashMap<>();
 		for (int questId : getOwner().getPosition().getMapRegion().getParent().getQuestIds()) {
 			int diff = 0;
@@ -383,6 +390,7 @@ public class PlayerController extends CreatureController<Player> {
 	}
 
 	public void onDie(@Nonnull Creature lastAttacker, boolean showPacket) {
+		stopAutoAttack(autoAttackTarget);
 		Player player = this.getOwner();
 		player.getController().cancelCurrentSkill();
 		player.setRebirthRevive(getOwner().haveSelfRezEffect());
@@ -539,8 +547,19 @@ public class PlayerController extends CreatureController<Player> {
 			return;
 		}
 
-		// Normal attack is already limited client side (ex. Press C and attacker approaches target) but need a check server side too also for Z axis issue
-		if (!MathUtil.isInAttackRange(getOwner(), target, (gameStats.getAttackRange().getCurrent() / 1000) + 1)) {
+		float attackRange = (gameStats.getAttackRange().getCurrent() / 1000f) + 1f;
+		if (autoAttackTarget == target) {
+			float collisionRange = getOwner().getObjectTemplate().getBoundRadius().getCollision()
+				+ target.getObjectTemplate().getBoundRadius().getCollision();
+			float allowedDistance = attackRange + collisionRange;
+			if (getOwner().getWorldId() != target.getWorldId() || getOwner().getInstanceId() != target.getInstanceId()
+				|| MathUtil.getDistance(getOwner(), target) > allowedDistance) {
+				moveToAttackRange(target, allowedDistance);
+				return;
+			}
+			getOwner().getMoveController().stopForcedMovement();
+		}
+		else if (!MathUtil.isInAttackRange(getOwner(), target, attackRange)) {
 			return;
 		}
 
@@ -563,11 +582,99 @@ public class PlayerController extends CreatureController<Player> {
 		}
 		lastAttackMilis = milis;
 
+		// The observed 8.6 quickbar attack request (0x02F7) only carries a slot
+		// byte, so it has no attack number or timing to echo. Game.dll's 0x36
+		// parser consumes both fields and interprets time in milliseconds.
+		if (attackNo == 0 && time == 0) {
+			attackNo = nextAion84AttackNo();
+			time = attackSpeed;
+			log.info("Synthesized 8.6 attack animation fields for {}: attackNo={}, timeMs={}", getOwner().getName(), attackNo, time);
+		}
+
 		/**
 		 * notify attack observers
 		 */
 		super.attackTarget(target, attackNo, time, type);
 
+	}
+
+	private synchronized int nextAion84AttackNo() {
+		aion84AttackNo = aion84AttackNo % 15 + 1;
+		return aion84AttackNo;
+	}
+
+	private void moveToAttackRange(Creature target, float allowedDistance) {
+		Player player = getOwner();
+		double dx = target.getX() - player.getX();
+		double dy = target.getY() - player.getY();
+		double horizontalDistance = Math.sqrt(dx * dx + dy * dy);
+		if (horizontalDistance < 0.01d) {
+			return;
+		}
+
+		float stopDistance = Math.max(0.25f, allowedDistance - 0.2f);
+		double travelDistance = Math.max(0d, horizontalDistance - stopDistance);
+		float destinationX = (float) (player.getX() + dx / horizontalDistance * travelDistance);
+		float destinationY = (float) (player.getY() + dy / horizontalDistance * travelDistance);
+		player.getMoveController().setNewDirection(destinationX, destinationY, target.getZ());
+		player.getMoveController().startForcedMovingToDestination();
+	}
+
+	/** Starts the 8.6 client's continuous basic-attack action. */
+	public synchronized void startAutoAttack(final Creature target) {
+		if (target == null || target.getLifeStats().isAlreadyDead() || !target.isSpawned()
+			|| getOwner().getLifeStats().isAlreadyDead()) {
+			return;
+		}
+		if (!RestrictionsManager.canAttack(getOwner(), target)) {
+			stopAutoAttack(autoAttackTarget);
+			return;
+		}
+
+		if (autoAttackTarget == target && hasScheduledTask(TaskId.AUTO_ATTACK)) {
+			return;
+		}
+
+		cancelTask(TaskId.AUTO_ATTACK);
+		autoAttackTarget = target;
+		Player player = getOwner();
+		if (!player.isAttackMode() || !player.isInState(CreatureState.WEAPON_EQUIPPED)) {
+			player.setAttackMode(true);
+			player.setState(CreatureState.WEAPON_EQUIPPED);
+			PacketSendUtility.broadcastPacket(player, new SM_EMOTION(player, EmotionType.START_EMOTE2, 0, target.getObjectId()), true);
+			PacketSendUtility.broadcastPacket(player, new SM_EMOTION(player, EmotionType.ATTACKMODE2, 0, target.getObjectId()), true);
+		}
+		attackTarget(target, 0, 0, 0);
+
+		int attackSpeed = Math.max(250, getOwner().getGameStats().getAttackSpeed().getCurrent());
+		addTask(TaskId.AUTO_ATTACK, ThreadPoolManager.getInstance().scheduleAtFixedRate(new Runnable() {
+			@Override
+			public void run() {
+				Player player = getOwner();
+				if (autoAttackTarget != target || player.getTarget() != target || !player.isSpawned()
+					|| player.getLifeStats().isAlreadyDead() || !target.isSpawned() || target.getLifeStats().isAlreadyDead()) {
+					stopAutoAttack(target);
+					return;
+				}
+				attackTarget(target, 0, 0, 0);
+			}
+		}, attackSpeed, attackSpeed));
+	}
+
+	private synchronized void stopAutoAttack(Creature target) {
+		if (autoAttackTarget == target) {
+			autoAttackTarget = null;
+			cancelTask(TaskId.AUTO_ATTACK);
+			Player player = getOwner();
+			player.getMoveController().stopForcedMovement();
+			if (player.isAttackMode() || player.isInState(CreatureState.WEAPON_EQUIPPED)) {
+				player.setAttackMode(false);
+				player.unsetState(CreatureState.WEAPON_EQUIPPED);
+				PacketSendUtility.broadcastPacket(player, new SM_EMOTION(player, EmotionType.START_EMOTE2, 0, 0), true);
+				PacketSendUtility.broadcastPacket(player, new SM_EMOTION(player, EmotionType.NEUTRALMODE2, 0, 0), true);
+				log.info("Stopped 8.6 auto-attack and returned {} to neutral mode", player.getName());
+			}
+		}
 	}
 
 	@Override

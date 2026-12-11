@@ -376,6 +376,7 @@ public class Player extends Creature {
 		super(plCommonData.getPlayerObjId(), controller, null, plCommonData, plCommonData.getPosition());
 		this.daoVars = DAOManager.getDAO(PlayerVarsDAO.class);
 		this.playerCommonData = plCommonData;
+		this.bonusTime = plCommonData.getBonusTime();
 		this.playerAppearance = appereance;
 		this.playerAccount = account;
 

@@ -20,6 +20,9 @@ package com.aionemu.loginserver.network.aion.clientpackets;
 
 import java.nio.ByteBuffer;
 
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
+
 import com.aionemu.loginserver.GameServerInfo;
 import com.aionemu.loginserver.GameServerTable;
 import com.aionemu.loginserver.network.aion.AionAuthResponse;
@@ -34,6 +37,8 @@ import com.aionemu.loginserver.network.aion.serverpackets.SM_PLAY_OK;
  * @author -Nemesiss-
  */
 public class CM_PLAY extends AionClientPacket {
+
+    private static final Logger log = LoggerFactory.getLogger(CM_PLAY.class);
 
     /**
      * accountId is part of session key - its used for security purposes
@@ -69,9 +74,13 @@ public class CM_PLAY extends AionClientPacket {
     protected void runImpl() {
         LoginConnection con = getConnection();
         SessionKey key = con.getSessionKey();
-        if (key.checkLogin(accountId, loginOk)) {
-            GameServerInfo gsi = GameServerTable.getGameServerInfo(servId);
+        boolean validSession = key != null && key.checkLogin(accountId, loginOk);
+        GameServerInfo gsi = GameServerTable.getGameServerInfo(servId);
+        log.info("[LOGIN-TRACE] CM_PLAY from {} serverId={} sessionValid={} serverRegistered={} serverOnline={} serverFull={}",
+            con.getIP(), servId, validSession, gsi != null, gsi != null && gsi.isOnline(), gsi != null && gsi.isFull());
+        if (validSession) {
             if (gsi == null || !gsi.isOnline()) {
+                log.warn("[LOGIN-TRACE] CM_PLAY rejected as SERVER_DOWN for serverId={}", servId);
                 con.sendPacket(new SM_PLAY_FAIL(AionAuthResponse.SERVER_DOWN));
             } // else if(serv gm only)
             // con.sendPacket(new SM_PLAY_FAIL(AionAuthResponse.GM_ONLY));
@@ -79,9 +88,11 @@ public class CM_PLAY extends AionClientPacket {
                 con.sendPacket(new SM_PLAY_FAIL(AionAuthResponse.SERVER_FULL));
             } else {
                 con.setJoinedGs();
+                log.info("[LOGIN-TRACE] CM_PLAY accepted; sending SM_PLAY_OK for serverId={}", servId);
                 sendPacket(new SM_PLAY_OK(key, servId));
             }
         } else {
+            log.warn("[LOGIN-TRACE] CM_PLAY rejected: invalid session data");
             con.close(new SM_LOGIN_FAIL(AionAuthResponse.SYSTEM_ERROR), false);
         }
     }

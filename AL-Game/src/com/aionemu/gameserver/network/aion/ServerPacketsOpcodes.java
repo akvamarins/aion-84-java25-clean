@@ -350,7 +350,7 @@ public class ServerPacketsOpcodes {
 		addPacketOpcode(SM_RANK_LIST.class, 0x159, idSet); // 7.5 EU TODO
 		addPacketOpcode(SM_MY_DOCUMENTATION.class, 0x15A, idSet); // 7.5 EU TODO
 		addPacketOpcode(SM_UNK_12B.class, 0x12B, idSet); // 7.5 EU TODO
-		addPacketOpcode(SM_UNK_16A.class, 0x16A, idSet); // 7.5 EU TODO
+		addPacketOpcode(SM_SERVER_SETTING.class, 0x16A, idSet); // 8.4 Archsoft
 		addPacketOpcode(SM_UNK_165.class, 0x165, idSet); // 7.5 EU TODO after/before Title_Info
 		addPacketOpcode(SM_SKILL_ANIMATION.class, 0x150, idSet); // 7.5 EU
 		//addPacketOpcode(SM_UNK_15E.class, 0x15E, idSet); // 5.4 TODO

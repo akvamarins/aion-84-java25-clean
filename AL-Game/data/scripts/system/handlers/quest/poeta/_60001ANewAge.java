@@ -40,6 +40,7 @@ public class _60001ANewAge extends QuestHandler {
 		qe.registerQuestNpc(790001).addOnTalkEvent(questId); // Pernos
 		qe.registerQuestNpc(820134).addOnTalkEvent(questId); // Guide to Rare Poisons
 		qe.registerQuestNpc(820135).addOnTalkEvent(questId); // Day of the Storm
+		qe.registerOnMovieEndQuest(3, questId); // Guide to Rare Poisons movie
 		qe.registerOnLevelUp(questId);
 		qe.registerOnEnterWorld(questId);
 	}
@@ -48,9 +49,9 @@ public class _60001ANewAge extends QuestHandler {
 	public boolean onEnterWorldEvent(QuestEnv env) {
 		Player player = env.getPlayer();
 		QuestState qs = player.getQuestStateList().getQuestState(questId);
-		if (qs == null) {
+		if (qs == null || qs.getStatus() == QuestStatus.NONE) {
 			env.setQuestId(questId);
-			QuestService.startQuest(env);
+			startQuestAndRefreshList(env);
 		}
 		return false;
 	}
@@ -81,6 +82,11 @@ public class _60001ANewAge extends QuestHandler {
 					break;
 				}
 			} else if (targetId == 820134) {
+				if (action == DialogAction.USE_OBJECT) {
+					// The first book's movie-end packet advances this step. Do not replay it
+					// after the movie has already moved the quest to the second book.
+					return qs.getQuestVarById(0) == 1 ? sendQuestDialog(env, 1352) : closeDialogWindow(env);
+				}
 				switch (action) {
 				case QUEST_SELECT:
 					return sendQuestDialog(env, 1352);
@@ -98,6 +104,10 @@ public class _60001ANewAge extends QuestHandler {
 					break;
 				}
 			} else if (targetId == 820135) {
+				if (action == DialogAction.USE_OBJECT) {
+					// The second book becomes available after reading the first one.
+					return qs.getQuestVarById(0) >= 2 ? sendQuestDialog(env, 1693) : closeDialogWindow(env);
+				}
 				switch (action) {
 				case QUEST_SELECT:
 					return sendQuestDialog(env, 1693);
@@ -139,7 +149,24 @@ public class _60001ANewAge extends QuestHandler {
 	}
 
 	@Override
+	public boolean onMovieEndEvent(QuestEnv env, int movieId) {
+		if (movieId != 3 || env.getTargetId() != 820134) {
+			return false;
+		}
+
+		Player player = env.getPlayer();
+		QuestState qs = player.getQuestStateList().getQuestState(questId);
+		if (qs == null || qs.getStatus() != QuestStatus.START || qs.getQuestVarById(0) != 1) {
+			return false;
+		}
+
+		qs.setQuestVar(2);
+		updateQuestStatus(env);
+		return true;
+	}
+
+	@Override
 	public boolean onLvlUpEvent(QuestEnv env) {
-		return defaultOnLvlUpEvent(env);
+		return startUnlockedQuestAndRefreshList(env);
 	}
 }

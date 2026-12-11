@@ -35,11 +35,11 @@ import com.aionemu.gameserver.configs.main.SecurityConfig;
 import com.aionemu.gameserver.configs.network.NetworkConfig;
 import com.aionemu.gameserver.model.account.Account;
 import com.aionemu.gameserver.model.gameobjects.player.Player;
-import com.aionemu.gameserver.network.Crypt;
+import com.aionemu.gameserver.network.Aion84Crypt;
 import com.aionemu.gameserver.network.PacketFloodFilter;
 import com.aionemu.gameserver.network.PacketLoggerService;
 import com.aionemu.gameserver.network.aion.serverpackets.SM_KEY;
-import com.aionemu.gameserver.network.factories.AionPacketHandlerFactory;
+import com.aionemu.gameserver.network.factories.Aion84PacketHandlerFactory;
 import com.aionemu.gameserver.network.loginserver.LoginServer;
 import com.aionemu.gameserver.network.loginserver.serverpackets.SM_MAC;
 import com.aionemu.gameserver.services.player.PlayerLeaveWorldService;
@@ -69,6 +69,42 @@ public class AionConnection extends AConnection {
 	private int memory;
 	private int winEncode;
 	private String traceroute;
+	private boolean handshakeClientPacketCaptured;
+	private int handshakeClientPacketsLogged;
+	private int handshakeServerPacketsCaptured;
+
+	private static String toHex(ByteBuffer buffer) {
+		ByteBuffer copy = buffer.asReadOnlyBuffer();
+		StringBuilder hex = new StringBuilder(copy.remaining() * 3);
+		while (copy.hasRemaining()) {
+			hex.append(String.format("%02X", copy.get() & 0xff));
+			if (copy.hasRemaining()) {
+				hex.append(' ');
+			}
+		}
+		return hex.toString();
+	}
+
+	private static String toHexLimited(ByteBuffer buffer, int maxBytes) {
+		ByteBuffer copy = buffer.asReadOnlyBuffer();
+		StringBuilder hex = new StringBuilder(Math.min(copy.remaining(), maxBytes) * 3);
+		int loggedBytes = 0;
+		while (copy.hasRemaining() && loggedBytes < maxBytes) {
+			if (hex.length() > 0) {
+				hex.append(' ');
+			}
+			hex.append(String.format("%02X", copy.get() & 0xff));
+			loggedBytes++;
+		}
+		if (copy.hasRemaining()) {
+			hex.append(" ...");
+		}
+		return hex.toString();
+	}
+
+	private static int readUnsignedShortLittleEndian(ByteBuffer buffer, int index) {
+		return (buffer.get(index) & 0xFF) | ((buffer.get(index + 1) & 0xFF) << 8);
+	}
 
 	public int getCountryCode() {
 		if (getIP().equals("109.87.238.83")) {
@@ -163,7 +199,7 @@ public class AionConnection extends AConnection {
 	/**
 	 * Crypt that will encrypt/decrypt packets.
 	 */
-	private final Crypt crypt = new Crypt();
+	private final Aion84Crypt crypt = new Aion84Crypt();
 	/**
 	 * active Player that owner of this connection is playing [entered game]
 	 */
@@ -195,7 +231,7 @@ public class AionConnection extends AConnection {
 	public AionConnection(SocketChannel sc, Dispatcher d) throws IOException {
 		super(sc, d, 8192 * 4, 8192 * 4);
 
-		AionPacketHandlerFactory aionPacketHandlerFactory = AionPacketHandlerFactory.getInstance();
+		Aion84PacketHandlerFactory aionPacketHandlerFactory = Aion84PacketHandlerFactory.getInstance();
 		this.aionPacketHandler = aionPacketHandlerFactory.getPacketHandler();
 
 		state = State.CONNECTED;
@@ -238,9 +274,22 @@ public class AionConnection extends AConnection {
 	 */
 	@Override
 	protected final boolean processData(ByteBuffer data) {
+		boolean traceHandshakePacket = state != State.IN_GAME && handshakeClientPacketsLogged < 6;
+		int handshakePacketNumber = 0;
+		if (traceHandshakePacket) {
+			handshakePacketNumber = ++handshakeClientPacketsLogged;
+			log.info("[HANDSHAKE-PCAP] CM->GS raw #{} from {} state={} ({} bytes): {}", handshakePacketNumber,
+				getIP(), state, data.remaining(), toHex(data));
+		}
+		if (!handshakeClientPacketCaptured && state == State.CONNECTED) {
+			handshakeClientPacketCaptured = true;
+		}
 		try {
 			if (!crypt.decrypt(data)) {
 				nbInvalidPackets++;
+				if (traceHandshakePacket) {
+					log.warn("[HANDSHAKE-PCAP] CM->GS decrypt failed for raw packet #{} from {}", handshakePacketNumber, getIP());
+				}
 				log.info("[" + nbInvalidPackets + "/" + MAX_INVALID_PACKETS + "] Decrypt fail, client packet passed...");
 				if (nbInvalidPackets >= MAX_INVALID_PACKETS) {
 					log.warn("Decrypt fail!");
@@ -252,6 +301,53 @@ public class AionConnection extends AConnection {
 		catch (Exception ex) {
 			log.error("Exception caught during decrypt!" + ex.getMessage());
 			return false;
+		}
+		if (traceHandshakePacket) {
+			int opcode = data.getShort(data.position()) & 0xffff;
+			if (opcode == 0x013A) {
+				log.info("[HANDSHAKE-PCAP] CM->GS decrypted #{} opcode=0x{} from {} state={} ({} bytes): <network/device identifiers redacted>", handshakePacketNumber,
+					String.format("%04X", opcode), getIP(), state, data.remaining());
+			}
+			else if (opcode == 0x013B) {
+				log.info("[HANDSHAKE-PCAP] CM->GS decrypted #{} opcode=0x{} from {} state={} ({} bytes): <authentication/session fields redacted>", handshakePacketNumber,
+					String.format("%04X", opcode), getIP(), state, data.remaining());
+			}
+			else {
+				log.info("[HANDSHAKE-PCAP] CM->GS decrypted #{} opcode=0x{} from {} state={} ({} bytes): {}", handshakePacketNumber,
+					String.format("%04X", opcode), getIP(), state, data.remaining(), toHex(data));
+			}
+		}
+		if (state == State.AUTHED && NetworkConfig.DISPLAY_UNKNOWNPACKETS && data.remaining() >= 5) {
+			ByteBuffer packet = data.asReadOnlyBuffer();
+			int packetStart = packet.position();
+			int opcode = readUnsignedShortLittleEndian(packet, packetStart);
+			packet.position(packetStart + 5);
+			if (opcode == 0x013A) {
+				log.info("[AION84-TRACE] CM->GS opcode=0x{} peer={} state={} payloadLength={}: <network/device identifiers redacted>",
+					String.format("%04X", opcode), getIP(), state, packet.remaining());
+			}
+			else {
+				log.info("[AION84-TRACE] CM->GS opcode=0x{} peer={} state={} payloadLength={} payload=[{}]",
+					String.format("%04X", opcode), getIP(), state, packet.remaining(), toHexLimited(packet, 2048));
+			}
+		}
+		if (state == State.IN_GAME && Boolean.getBoolean("aion84.traceInGamePackets") && data.remaining() >= 5) {
+			ByteBuffer packet = data.asReadOnlyBuffer();
+			int packetStart = packet.position();
+			int opcode = readUnsignedShortLittleEndian(packet, packetStart);
+			packet.position(packetStart + 5);
+			String payload;
+			if (opcode == 0x013A || opcode == 0x013B) {
+				payload = "<sensitive client fields redacted>";
+			}
+			else if (opcode == 0x0162) {
+				payload = toHexLimited(packet, 4) + " <client MAC redacted>";
+			}
+			else {
+				payload = toHexLimited(packet, 8192);
+			}
+			log.info("[AION84-TRACE] CM->GS opcode=0x{} peer={} state={} payloadLength={} payload=[{}]",
+				String.format("%04X", opcode), getIP(), state, packet.remaining(), payload);
 		}
 
 		if (data.remaining() < 5) {// op + static code + op == 5 bytes
@@ -317,8 +413,17 @@ public class AionConnection extends AConnection {
 			}
 			AionServerPacket packet = sendMsgQueue.removeFirst();
 			PacketLoggerService.getInstance().logPacketSM(packet.getPacketName());
+			if (packet.getPacketName().equals("SM_MAY_LOGIN_INTO_GAME") || packet.getPacketName().equals("SM_QUIT_RESPONSE")) {
+				log.info("[AION84-PROTOCOL] GS->CM {} (logical opcode 0x{}) to {} in state {}",
+					packet.getPacketName(), String.format("%04X", packet.getOpcode()), getIP(), state);
+			}
 			try {
 				packet.write(this, data);
+				if (handshakeServerPacketsCaptured < 16) {
+					handshakeServerPacketsCaptured++;
+					log.info("[HANDSHAKE-PCAP] GS->CM {} wire packet #{} to {} ({} bytes): {}", packet.getPacketName(),
+						handshakeServerPacketsCaptured, getIP(), data.remaining(), toHex(data));
+				}
 				return true;
 			}
 			finally {
@@ -343,6 +448,9 @@ public class AionConnection extends AConnection {
 	 */
 	@Override
 	protected final void onDisconnect() {
+		if (!handshakeClientPacketCaptured && state == State.CONNECTED) {
+			log.info("[HANDSHAKE-PCAP] CM closed before first packet from {}", getIP());
+		}
 		/**
 		 * Client starts authentication procedure
 		 */
@@ -383,6 +491,9 @@ public class AionConnection extends AConnection {
 	 */
 	public final void sendPacket(AionServerPacket bp) {
 		synchronized (guard) {
+			if (bp.getOpcode() < 0) {
+				return;
+			}
 			/**
 			 * Connection is already closed or waiting for last (close packet) to be sent
 			 */
@@ -402,6 +513,10 @@ public class AionConnection extends AConnection {
 	 */
 	public final void close(AionServerPacket closePacket, boolean forced) {
 		synchronized (guard) {
+			if (closePacket.getOpcode() < 0) {
+				closeNow();
+				return;
+			}
 			if (isWriteDisabled()) {
 				return;
 			}

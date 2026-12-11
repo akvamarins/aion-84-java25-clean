@@ -22,6 +22,9 @@ import java.sql.Timestamp;
 import java.util.HashMap;
 import java.util.Map;
 
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
+
 import com.aionemu.commons.database.dao.DAOManager;
 import com.aionemu.commons.utils.NetworkUtils;
 import com.aionemu.loginserver.GameServerInfo;
@@ -51,6 +54,8 @@ import com.aionemu.loginserver.utils.AccountUtils;
  * @author SoulKeeper
  */
 public class AccountController {
+
+	private static final Logger log = LoggerFactory.getLogger(AccountController.class);
 
     /**
      * Map with accounts that are active on LoginServer or joined GameServer and
@@ -85,6 +90,14 @@ public class AccountController {
      */
     public static synchronized void checkAuth(SessionKey key, GsConnection gsConnection) {
         LoginConnection con = accountsOnLS.get(key.accountId);
+		SessionKey expected = con == null ? null : con.getSessionKey();
+		if (expected != null) {
+			log.info("[AUTH-DIAG] account={} exactMatch={} rxD0(login={},play1={},play2={}) rxD1(login={},play1={},play2={}) rxD3(login={},play1={},play2={})",
+				key.accountId, expected.checkSessionKey(key),
+				expected.loginOk == key.playOk2, expected.playOk1 == key.playOk2, expected.playOk2 == key.playOk2,
+				expected.loginOk == key.playOk1, expected.playOk1 == key.playOk1, expected.playOk2 == key.playOk1,
+				expected.loginOk == key.loginOk, expected.playOk1 == key.loginOk, expected.playOk2 == key.loginOk);
+		}
 
         if (con != null && con.getSessionKey().checkSessionKey(key)) {
             /**
@@ -111,6 +124,11 @@ public class AccountController {
              */
             gsConnection.sendPacket(new SM_ACCOUNT_AUTH_RESPONSE(key.accountId, true, acc.getName(), acc.getAccessLevel(), acc.getMembership(), toll, luna, acc.getReturn()));
         } else {
+            if (con != null) {
+                accountsOnLS.remove(key.accountId);
+                log.warn("[AUTH-DIAG] Releasing stale login session after failed GameServer auth for account {}", key.accountId);
+                con.closeNow();
+            }
             gsConnection.sendPacket(new SM_ACCOUNT_AUTH_RESPONSE(key.accountId, false, null, (byte) 0, (byte) 0, 0, 0, (byte)0));
         }
     }
