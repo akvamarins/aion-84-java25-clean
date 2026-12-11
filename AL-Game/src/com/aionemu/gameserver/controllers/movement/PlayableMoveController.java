@@ -31,6 +31,7 @@ import com.aionemu.gameserver.world.World;
 public abstract class PlayableMoveController<T extends Creature> extends CreatureMoveController<T> {
 
 	private boolean sendMovePacket = true;
+	private boolean forcedMovement;
 	private int movementHeading = -1;
 	public float vehicleX;
 	public float vehicleY;
@@ -59,6 +60,38 @@ public abstract class PlayableMoveController<T extends Creature> extends Creatur
 		}
 	}
 
+	/** Starts a server-directed movement for actions such as auto-approaching an attack target. */
+	public void startForcedMovingToDestination() {
+		updateLastMove();
+		if (!owner.canPerformMove()) {
+			return;
+		}
+
+		forcedMovement = true;
+		movementMask = MovementMask.NPC_STARTMOVE;
+		started.set(true);
+		owner.getMoveController().setInMove(true);
+		sendForcedMovePacket();
+		PlayerMoveTaskManager.getInstance().addPlayer(owner);
+	}
+
+	/** Ends only movement started by the server-directed approach helper. */
+	public void stopForcedMovement() {
+		if (!forcedMovement) {
+			return;
+		}
+
+		forcedMovement = false;
+		started.set(false);
+		PlayerMoveTaskManager.getInstance().removePlayer(owner);
+		targetDestX = owner.getX();
+		targetDestY = owner.getY();
+		targetDestZ = owner.getZ();
+		movementMask = MovementMask.IMMEDIATE;
+		owner.getMoveController().setInMove(false);
+		PacketSendUtility.broadcastPacketAndReceive(owner, new SM_MOVE(owner));
+	}
+
 	private final boolean isControlled() {
 		return owner.getEffectController().isUnderFear();
 	}
@@ -78,7 +111,7 @@ public abstract class PlayableMoveController<T extends Creature> extends Creatur
 			return;
 		}
 
-		if (sendMovePacket && isControlled()) {
+		if (sendMovePacket && (isControlled() || forcedMovement)) {
 			sendForcedMovePacket();
 		}
 
@@ -90,7 +123,10 @@ public abstract class PlayableMoveController<T extends Creature> extends Creatur
 		float futureDistPassed = currentSpeed * (System.currentTimeMillis() - lastMoveUpdate) / 1000f;
 		float dist = (float) MathUtil.getDistance(x, y, z, targetDestX, targetDestY, targetDestZ);
 
-		if (dist == 0) {
+		if (dist <= 0.05f) {
+			if (forcedMovement) {
+				stopForcedMovement();
+			}
 			return;
 		}
 

@@ -116,11 +116,18 @@ public abstract class AionClientPacket extends BaseClientPacket<AionConnection> 
 	 */
 	public final boolean isValid() {
 		State state = getConnection().getState();
-		boolean valid = validStates.contains(state);
+		boolean valid = isValidState(state);
 
 		if (!valid) {
 			log.info(this + " wont be processed cuz its valid state don't match current connection state: " + state);
 		}
 		return valid;
+	}
+
+	/**
+	 * Checks whether this packet prototype is registered for the given connection state.
+	 */
+	public final boolean isValidState(State state) {
+		return validStates.contains(state);
 	}
 }

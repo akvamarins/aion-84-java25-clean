@@ -135,6 +135,9 @@ public abstract class Storage implements IStorage {
 		long leftCount = item.increaseItemCount(count);
 		ItemPacketService.sendItemPacket(actor, storageType, item, updateType);
 		setPersistentState(PersistentState.UPDATE_REQUIRED);
+		if (storageType == StorageType.CUBE && leftCount < count) {
+			QuestEngine.getInstance().onItemGet(new QuestEnv(null, actor, 0, 0), item.getItemTemplate().getTemplateId());
+		}
 		return leftCount;
 	}
 

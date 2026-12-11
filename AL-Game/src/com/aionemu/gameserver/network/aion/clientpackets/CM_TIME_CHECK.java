@@ -55,6 +55,9 @@ public class CM_TIME_CHECK extends AionClientPacket {
 	 */
 	@Override
 	protected void runImpl() {
+		if (Boolean.getBoolean("aion84.handshake.suppressTimeResponse")) {
+			return;
+		}
 		AionConnection client = getConnection();
 //		int timeNow = (int) (System.nanoTime() / 1000000);
 //		int diff = timeNow - nanoTime;

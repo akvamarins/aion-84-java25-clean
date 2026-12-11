@@ -43,6 +43,7 @@ public abstract class Dispatcher extends Thread {
 	 * Logger for Dispatcher
 	 */
 	private static final Logger log = LoggerFactory.getLogger(Dispatcher.class);
+	private static final boolean PACKET_TRACE_ENABLED = Boolean.getBoolean("aion.login.packetTrace");
 
 	/**
 	 * Selector thats selecting ready keys.
@@ -268,6 +269,9 @@ public abstract class Dispatcher extends Thread {
 			try {
 				numWrite = socketChannel.write(wb);
 			} catch (IOException e) {
+				if (PACKET_TRACE_ENABLED)
+					log.warn("[NET-WRITE-FAILED] connection={} peer={} remaining={} limit={}",
+						con.getClass().getSimpleName(), con.getIP(), wb.remaining(), wb.limit(), e);
 				closeConnectionImpl(con);
 				return;
 			}
@@ -280,6 +284,7 @@ public abstract class Dispatcher extends Thread {
 			/** Again not all data was send */
 			if (wb.hasRemaining())
 				return;
+			traceWriteComplete(con, wb);
 		}
 
 		while (true) {
@@ -295,6 +300,9 @@ public abstract class Dispatcher extends Thread {
 			try {
 				numWrite = socketChannel.write(wb);
 			} catch (IOException e) {
+				if (PACKET_TRACE_ENABLED)
+					log.warn("[NET-WRITE-FAILED] connection={} peer={} remaining={} limit={}",
+						con.getClass().getSimpleName(), con.getIP(), wb.remaining(), wb.limit(), e);
 				closeConnectionImpl(con);
 				return;
 			}
@@ -307,6 +315,7 @@ public abstract class Dispatcher extends Thread {
 			/** not all data was send */
 			if (wb.hasRemaining())
 				return;
+			traceWriteComplete(con, wb);
 		}
 
 		/**
@@ -328,6 +337,12 @@ public abstract class Dispatcher extends Thread {
 		 */
 		if (con.isPendingClose())
 			closeConnectionImpl(con);
+	}
+
+	private static void traceWriteComplete(AConnection con, ByteBuffer buffer) {
+		if (PACKET_TRACE_ENABLED)
+			log.info("[NET-WRITE-COMPLETE] connection={} peer={} bytes={}",
+				con.getClass().getSimpleName(), con.getIP(), buffer.limit());
 	}
 
 	/**

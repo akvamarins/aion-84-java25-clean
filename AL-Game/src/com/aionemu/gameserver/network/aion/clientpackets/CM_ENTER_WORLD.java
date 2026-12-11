@@ -16,6 +16,9 @@
  */
 package com.aionemu.gameserver.network.aion.clientpackets;
 
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
+
 import com.aionemu.gameserver.network.aion.AionClientPacket;
 import com.aionemu.gameserver.network.aion.AionConnection;
 import com.aionemu.gameserver.network.aion.AionConnection.State;
@@ -27,6 +30,8 @@ import com.aionemu.gameserver.services.player.PlayerEnterWorldService;
  * @author -Nemesiss-, Avol
  */
 public class CM_ENTER_WORLD extends AionClientPacket {
+
+	private static final Logger log = LoggerFactory.getLogger(CM_ENTER_WORLD.class);
 
 	/**
 	 * Object Id of player that is entering world
@@ -48,6 +53,16 @@ public class CM_ENTER_WORLD extends AionClientPacket {
 	@Override
 	protected void readImpl() {
 		objectId = readD();
+		if (getConnection().getAccount().getPlayerAccountData(objectId) == null && getRemainingBytes() >= 4) {
+			int secondaryField = readD();
+			if (getConnection().getAccount().getPlayerAccountData(secondaryField) != null) {
+				log.info("[AION84-PROTOCOL] CM_ENTER_WORLD selected character id from the second 32-bit field");
+				objectId = secondaryField;
+			}
+			else {
+				log.warn("CM_ENTER_WORLD contains no character id belonging to the authenticated account");
+			}
+		}
 	}
 
 	/**

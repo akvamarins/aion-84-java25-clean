@@ -19,13 +19,18 @@ package com.aionemu.gameserver.network.aion.clientpackets;
 import com.aionemu.gameserver.network.aion.AionClientPacket;
 import com.aionemu.gameserver.network.aion.AionConnection.State;
 import com.aionemu.gameserver.network.aion.serverpackets.SM_AFTER_TIME_CHECK;
-import com.aionemu.gameserver.network.aion.serverpackets.SM_UNK_16A;
+import com.aionemu.gameserver.network.aion.serverpackets.SM_SERVER_SETTING;
 import com.aionemu.gameserver.network.aion.serverpackets.SM_VERSION_CHECK;
+
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 
 /**
  * @author -Nemesiss-
  */
 public class CM_VERSION_CHECK extends AionClientPacket {
+
+	private static final Logger log = LoggerFactory.getLogger(CM_VERSION_CHECK.class);
 
 	/**
 	 * Aion Client version
@@ -67,8 +72,18 @@ public class CM_VERSION_CHECK extends AionClientPacket {
 	 */
 	@Override
 	protected void runImpl() {
+		log.info("[HANDSHAKE-PCAP] CM_VERSION_CHECK version={} subversion={} windowsEncoding={} windowsVersion={} windowsSubVersion={}",
+			version, subversion, windowsEncoding, windowsVersion, windowsSubVersion);
 		sendPacket(new SM_VERSION_CHECK(version));
+		if (Boolean.getBoolean("aion84.handshake.versionOnly")) {
+			log.info("[HANDSHAKE-PCAP] Diagnostic mode: sent only SM_VERSION_CHECK");
+			return;
+		}
 		sendPacket(new SM_AFTER_TIME_CHECK());
-		sendPacket(new SM_UNK_16A()); // TODO
+		if (Boolean.getBoolean("aion84.handshake.versionTimeOnly")) {
+			log.info("[HANDSHAKE-PCAP] Diagnostic mode: sent SM_VERSION_CHECK and SM_AFTER_TIME_CHECK only");
+			return;
+		}
+		sendPacket(new SM_SERVER_SETTING());
 	}
 }

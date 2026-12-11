@@ -72,6 +72,7 @@ import com.aionemu.gameserver.network.aion.serverpackets.SM_SYSTEM_MESSAGE;
 import com.aionemu.gameserver.network.aion.serverpackets.SM_TELEPORT_LOC;
 import com.aionemu.gameserver.network.aion.serverpackets.SM_TELEPORT_MAP;
 import com.aionemu.gameserver.network.aion.serverpackets.SM_TRANSFORM;
+import com.aionemu.gameserver.network.aion.serverpackets.SM_UI_SETTINGS;
 import com.aionemu.gameserver.questEngine.model.QuestState;
 import com.aionemu.gameserver.questEngine.model.QuestStatus;
 import com.aionemu.gameserver.services.DisputeLandService;
@@ -479,6 +480,24 @@ public class TeleportService2 {
 		}
 		sendWorldSwitchMessage(player, currentWorldId, worldId, isInstance);
 		AchievementService.getInstance().onUpdateAchievementAction(player, worldId, 1, AchievementActionType.ENTER_WORLD);
+		resendQuickbarSettings(player);
+	}
+
+	private static void resendQuickbarSettings(Player player) {
+		if (player.getPlayerSettings() == null) {
+			return;
+		}
+		byte[] shortcuts = player.getPlayerSettings().getShortcuts();
+		if (shortcuts == null) {
+			log.debug("No saved quickbar settings to restore after teleport for player {}", player.getName());
+			return;
+		}
+		if (shortcuts.length > 0x1C00) {
+			log.warn("Skipping oversized quickbar settings after teleport for player {}: {} bytes", player.getName(), shortcuts.length);
+			return;
+		}
+		PacketSendUtility.sendPacket(player, new SM_UI_SETTINGS(shortcuts, 1));
+		log.info("Restored {} bytes of quickbar settings after teleport for player {}", shortcuts.length, player.getName());
 	}
 
 	public static RobotInfo getRobotInfo(Player player) {

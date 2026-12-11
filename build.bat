@@ -1,25 +1,45 @@
 @echo off
 setlocal
-set "JAVA_HOME=C:\Program Files\Eclipse Adoptium\jdk-17.0.11.9-hotspot"
-set "MVN=C:\Users\viktors\maven\bin\mvn.cmd"
+set "NO_PAUSE=0"
+for %%A in (%*) do if /I "%%~A"=="nopause" set "NO_PAUSE=1"
+set "JAVA_HOME=%~dp0portable-tools\jdk25"
+set "MVN=%~dp0portable-tools\maven\bin\mvn.cmd"
 set "PATH=%JAVA_HOME%\bin;%PATH%"
-cd /d %~dp0
+cd /d "%~dp0"
 
-echo === 1. Cleaning ===
-rmdir /s /q build 2>nul
-
-echo === 2. Maven Build ===
-call %MVN% clean install -DskipTests
-if errorlevel 1 (
-  echo BUILD FAILED
-  pause
-  exit /b
+if not exist "%JAVA_HOME%\bin\javac.exe" (
+  echo ERROR: JDK 25 was not found at "%JAVA_HOME%"
+  if "%NO_PAUSE%"=="0" pause
+  exit /b 1
 )
 
+echo === Java selected for Maven ===
+"%JAVA_HOME%\bin\java.exe" -version
+call "%MVN%" -version
+if errorlevel 1 (
+  echo ERROR: Maven could not start with JDK 25.
+  if "%NO_PAUSE%"=="0" pause
+  exit /b 1
+)
+
+echo === 1. Cleaning ===
+rmdir /s /q build\dist 2>nul
+
+echo === 2. Maven Build ===
+call "%MVN%" clean install -DskipTests
+if errorlevel 1 goto maven_build_failed
+
 echo === 2b. Copy dependencies - ЭТО ФИКСИТ lib ===
-call %MVN% dependency:copy-dependencies -DoutputDirectory=%cd%\AL-Login\target\lib -pl AL-Login -am -DskipTests -DincludeScope=runtime
-call %MVN% dependency:copy-dependencies -DoutputDirectory=%cd%\AL-Game\target\lib -pl AL-Game -am -DskipTests -DincludeScope=runtime
-call %MVN% dependency:copy-dependencies -DoutputDirectory=%cd%\AL-Chat\target\lib -pl AL-Chat -am -DskipTests -DincludeScope=runtime
+call "%MVN%" dependency:copy-dependencies "-DoutputDirectory=%cd%\AL-Login\target\lib" -pl AL-Login -am -DskipTests -DincludeScope=runtime
+if errorlevel 1 goto dependency_copy_failed
+call "%MVN%" dependency:copy-dependencies "-DoutputDirectory=%cd%\AL-Game\target\lib" -pl AL-Game -am -DskipTests -DincludeScope=runtime
+if errorlevel 1 goto dependency_copy_failed
+
+echo === 2c. Build standalone Chat module ===
+call "%MVN%" -f "%~dp0AL-Chat\pom.xml" clean package -DskipTests
+if errorlevel 1 goto maven_build_failed
+call "%MVN%" -f "%~dp0AL-Chat\pom.xml" dependency:copy-dependencies "-DoutputDirectory=%cd%\AL-Chat\target\lib" -DskipTests -DincludeScope=runtime
+if errorlevel 1 goto dependency_copy_failed
 
 echo === 3. Creating build/dist ===
 mkdir build\dist\AL-Game\lib 2>nul
@@ -54,23 +74,51 @@ if exist config xcopy /s /y /i config\* build\dist\AL-Game\config\ 2>nul
 if exist data xcopy /s /y /i data\* build\dist\AL-Game\data\ 2>nul
 
 echo @echo off> build\dist\start-login.bat
-echo cd /d %%~dp0\AL-Login>> build\dist\start-login.bat
-echo "%JAVA_HOME%\bin\java" -Xms256m -Xmx512m -cp "AL-Login-8.0-SNAPSHOT.jar;lib/*" com.aionemu.loginserver.LoginServer>> build\dist\start-login.bat
+echo cd /d "%%~dp0AL-Login">> build\dist\start-login.bat
+echo "%%~dp0..\..\portable-tools\jdk25\bin\java.exe" -Xms512m -Xmx1024m --add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.base/java.lang.reflect=ALL-UNNAMED --add-opens=java.base/java.io=ALL-UNNAMED --add-opens=java.base/java.net=ALL-UNNAMED --add-opens=java.base/java.nio=ALL-UNNAMED --add-opens=java.base/java.security=ALL-UNNAMED --add-opens=java.base/java.sql=ALL-UNNAMED -cp "AL-Login-8.0-SNAPSHOT.jar;lib/*" com.aionemu.loginserver.LoginServer>> build\dist\start-login.bat
 echo pause>> build\dist\start-login.bat
 
 echo @echo off> build\dist\start-game.bat
-echo cd /d %%~dp0\AL-Game>> build\dist\start-game.bat
-echo "%JAVA_HOME%\bin\java" -Xms1024m -Xmx2048m -XX:+UseG1GC -cp "AL-Game-8.0-SNAPSHOT.jar;lib/*" com.aionemu.gameserver.GameServer>> build\dist\start-game.bat
+echo setlocal>> build\dist\start-game.bat
+echo cd /d "%%~dp0AL-Game">> build\dist\start-game.bat
+echo :launch>> build\dist\start-game.bat
+echo "%%~dp0..\..\portable-tools\jdk25\bin\java.exe" -Xms2048m -Xmx6144m -XX:+UseG1GC -XX:+UseStringDeduplication --add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.base/java.lang.reflect=ALL-UNNAMED --add-opens=java.base/java.io=ALL-UNNAMED --add-opens=java.base/java.math=ALL-UNNAMED --add-opens=java.base/java.text=ALL-UNNAMED --add-opens=java.base/java.net=ALL-UNNAMED --add-opens=java.base/java.nio=ALL-UNNAMED --add-opens=java.base/sun.nio.ch=ALL-UNNAMED --add-opens=java.base/jdk.internal.misc=ALL-UNNAMED --add-opens=java.base/java.security=ALL-UNNAMED --add-opens=java.base/jdk.internal.reflect=ALL-UNNAMED --add-opens=java.base/java.util.concurrent=ALL-UNNAMED --add-opens=java.sql/java.sql=ALL-UNNAMED -Djdk.xml.maxElementDepth=1000 -Djdk.xml.totalEntitySizeLimit=0 -Djdk.xml.maxGeneralEntitySizeLimit=0 -Dfile.encoding=UTF-8 -Daion84.traceInGamePackets=true -cp "AL-Game-8.0-SNAPSHOT.jar;lib/*" com.aionemu.gameserver.GameServer>> build\dist\start-game.bat
+echo set "GS_EXIT=%%ERRORLEVEL%%">> build\dist\start-game.bat
+echo if "%%GS_EXIT%%"=="2" goto relaunch>> build\dist\start-game.bat
+echo echo GameServer exited with code %%GS_EXIT%%.>> build\dist\start-game.bat
 echo pause>> build\dist\start-game.bat
+echo exit /b %%GS_EXIT%%>> build\dist\start-game.bat
+echo :relaunch>> build\dist\start-game.bat
+echo echo GameServer requested restart. Relaunching in 5 seconds...>> build\dist\start-game.bat
+echo timeout /t 5 /nobreak ^>nul>> build\dist\start-game.bat
+echo goto launch>> build\dist\start-game.bat
+
+echo @echo off> build\dist\start-chat.bat
+echo cd /d "%%~dp0AL-Chat">> build\dist\start-chat.bat
+echo "%%~dp0..\..\portable-tools\jdk25\bin\java.exe" -Xms256m -Xmx1024m --add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.base/java.lang.reflect=ALL-UNNAMED --add-opens=java.base/java.io=ALL-UNNAMED --add-opens=java.base/java.net=ALL-UNNAMED --add-opens=java.base/java.nio=ALL-UNNAMED --add-opens=java.base/java.security=ALL-UNNAMED -cp "AL-Chat-8.0-SNAPSHOT.jar;lib/*" com.aionemu.chatserver.ChatServer>> build\dist\start-chat.bat
+echo pause>> build\dist\start-chat.bat
 
 echo @echo off> build\dist\start-all.bat
-echo start "Login" cmd /k call start-login.bat>> build\dist\start-all.bat
-echo timeout /t 5>> build\dist\start-all.bat
-echo start "Game" cmd /k call start-game.bat>> build\dist\start-all.bat
+echo start "Login" cmd /k call "%%~dp0start-login.bat">> build\dist\start-all.bat
+echo timeout /t 5 /nobreak ^>nul>> build\dist\start-all.bat
+echo start "Chat" cmd /k call "%%~dp0start-chat.bat">> build\dist\start-all.bat
+echo timeout /t 3 /nobreak ^>nul>> build\dist\start-all.bat
+echo start "Game" cmd /k call "%%~dp0start-game.bat">> build\dist\start-all.bat
 
 echo.
 echo === DONE ===
 dir build\dist\AL-Login\lib | find /c ".jar"
 echo jars in AL-Login\lib
 dir build\dist\AL-Login
-pause
+if "%NO_PAUSE%"=="0" pause
+exit /b 0
+
+:dependency_copy_failed
+echo ERROR: Maven dependency copy failed.
+if "%NO_PAUSE%"=="0" pause
+exit /b 1
+
+:maven_build_failed
+echo BUILD FAILED
+if "%NO_PAUSE%"=="0" pause
+exit /b 1

@@ -17,14 +17,18 @@
 package com.aionemu.gameserver.network.aion;
 
 import java.nio.ByteBuffer;
-//import org.slf4j.Logger;
-//import org.slf4j.LoggerFactory;
+
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 
 import com.aionemu.commons.network.packet.BaseServerPacket;
 import com.aionemu.gameserver.configs.administration.DeveloperConfig;
+import com.aionemu.gameserver.configs.network.NetworkConfig;
 import com.aionemu.gameserver.model.gameobjects.player.Player;
-import com.aionemu.gameserver.network.Crypt;
+import com.aionemu.gameserver.network.Aion84Crypt;
+import com.aionemu.gameserver.network.Aion84ProtocolProfile;
 import com.aionemu.gameserver.network.aion.AionConnection.State;
+import com.aionemu.gameserver.network.aion.serverpackets.SM_KEY;
 import com.aionemu.gameserver.utils.PacketSendUtility;
 import com.aionemu.gameserver.utils.Util;
 
@@ -36,14 +40,14 @@ import com.aionemu.gameserver.utils.Util;
  */
 public abstract class AionServerPacket extends BaseServerPacket {
 
-	// private static final Logger log = LoggerFactory.getLogger(AionServerPacket.class);
+	private static final Logger log = LoggerFactory.getLogger(AionServerPacket.class);
 
 	/**
 	 * Constructs new server packet
 	 */
 	protected AionServerPacket() {
 		super();
-		setOpcode(ServerPacketsOpcodes.getOpcode(getClass()));
+		setOpcode(Aion84ServerPacketsOpcodes.getOpcode(getClass()));
 	}
 
 	/**
@@ -56,17 +60,17 @@ public abstract class AionServerPacket extends BaseServerPacket {
 		/**
 		 * obfuscate packet id
 		 */
-		int op = Crypt.encodeOpcodec(value);
+		int op = Aion84Crypt.encodeOpcodec(value);
 		buf.putShort((short) (op));
 		/**
 		 * put static server packet code
 		 */
-		buf.put(Crypt.staticServerPacketCode);
+		buf.put(Aion84Crypt.staticServerPacketCode);
 
 		/**
 		 * for checksum?
 		 */
-		buf.putShort((short) (~op));
+		buf.putShort((short) Aion84ProtocolProfile.serverPacketChecksum(op));
 	}
 
 	public final void write(AionConnection con) {
@@ -169,9 +173,54 @@ public abstract class AionServerPacket extends BaseServerPacket {
 		buf.position(BufCurrentPos);
 
 		buf.putShort((short) buf.limit());
+		boolean traceInGame = con.getState() == State.IN_GAME && Boolean.getBoolean("aion84.traceInGamePackets");
+		if ((con.getState() == State.AUTHED || traceInGame) && NetworkConfig.DISPLAY_UNKNOWNPACKETS) {
+			ByteBuffer payload = buf.asReadOnlyBuffer();
+			payload.position(Math.min(7, payload.limit()));
+			int payloadLength = payload.remaining();
+			log.info("[AION84-TRACE] GS->CM packet={} opcode=0x{} encodedOpcode=0x{} peer={} state={} payloadLength={} payload=[{}]",
+				getPacketName(), String.format("%04X", getOpcode()), String.format("%04X", buf.getShort(2) & 0xffff),
+				con.getIP(), con.getState(), payloadLength, toHexLimited(payload, traceInGame ? 1024 : 2048));
+		}
 		ByteBuffer b = buf.slice();
 		buf.position(0);
+		if (this instanceof com.aionemu.gameserver.network.aion.serverpackets.SM_VERSION_CHECK) {
+			log.info("[HANDSHAKE-PCAP] GS->CM SM_VERSION_CHECK plaintext to {} ({} bytes): {}", con.getIP(), buf.remaining(), toHex(buf));
+		}
 		con.encrypt(b);
+		if (this instanceof SM_KEY) {
+			ByteBuffer capture = buf.asReadOnlyBuffer();
+			log.info("[HANDSHAKE-PCAP] GS->CM SM_KEY to {} ({} bytes): {}", con.getIP(), capture.remaining(), toHex(capture));
+		}
+	}
+
+	private static String toHex(ByteBuffer buffer) {
+		ByteBuffer copy = buffer.asReadOnlyBuffer();
+		StringBuilder hex = new StringBuilder(copy.remaining() * 3);
+		while (copy.hasRemaining()) {
+			hex.append(String.format("%02X", copy.get() & 0xff));
+			if (copy.hasRemaining()) {
+				hex.append(' ');
+			}
+		}
+		return hex.toString();
+	}
+
+	private static String toHexLimited(ByteBuffer buffer, int maxBytes) {
+		ByteBuffer copy = buffer.asReadOnlyBuffer();
+		StringBuilder hex = new StringBuilder(Math.min(copy.remaining(), maxBytes) * 3);
+		int loggedBytes = 0;
+		while (copy.hasRemaining() && loggedBytes < maxBytes) {
+			if (hex.length() > 0) {
+				hex.append(' ');
+			}
+			hex.append(String.format("%02X", copy.get() & 0xff));
+			loggedBytes++;
+		}
+		if (copy.hasRemaining()) {
+			hex.append(" ...");
+		}
+		return hex.toString();
 	}
 
 	/**

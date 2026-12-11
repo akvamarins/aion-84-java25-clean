@@ -16,6 +16,9 @@
  */
 package com.aionemu.gameserver.network.aion.clientpackets;
 
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
+
 import com.aionemu.gameserver.network.aion.AionClientPacket;
 import com.aionemu.gameserver.network.aion.AionConnection.State;
 import com.aionemu.gameserver.network.loginserver.LoginServer;
@@ -27,6 +30,8 @@ import com.aionemu.gameserver.network.loginserver.LoginServer;
  */
 // TODO: L2AUTH? Really? :O
 public class CM_L2AUTH_LOGIN_CHECK extends AionClientPacket {
+
+	private static final Logger log = LoggerFactory.getLogger(CM_L2AUTH_LOGIN_CHECK.class);
 
 	/**
 	 * playOk2 is part of session key - its used for security purposes we will check if this is the key what login server sends.
@@ -65,7 +70,16 @@ public class CM_L2AUTH_LOGIN_CHECK extends AionClientPacket {
 	protected void readImpl() {
 		playOk2 = readD();
 		playOk1 = readD();
-		accountId = readD();
+		int wireAccountId = readD();
+		if ((wireAccountId & 0xFF000000) == 0x63000000) {
+			// The captured Gameforge packet tags the 24-bit account ID with 0x63.
+			accountId = wireAccountId & 0x00FFFFFF;
+			log.info("[HANDSHAKE-PCAP] CM_L2AUTH_LOGIN_CHECK accountId tag 0x63: wire=0x{}, accountId={}",
+				String.format("%08X", wireAccountId), accountId);
+		}
+		else {
+			accountId = wireAccountId;
+		}
 		loginOk = readD();
 		unk1 = readD();
 		unk2 = readD();

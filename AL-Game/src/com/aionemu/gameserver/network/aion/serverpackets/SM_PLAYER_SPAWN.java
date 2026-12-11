@@ -110,7 +110,10 @@ public class SM_PLAYER_SPAWN extends AionServerPacket {
 		}
 		// Fast Track Server
 		writeC(World.getInstance().getWorldMap(player.getWorldId()).getTemplate().getBeginnerTwinCount() > 0 && FastTrackConfig.FASTTRACK_ENABLE ? 1 : 0);
-		writeD(0); // 4.0 protocol changed
-		writeC(0); // 4.7 new part
+		writeD(0);
+		// The 8.6 map loader reads DWORDs at 0x2B and 0x2F before the final byte.
+		writeD(0);
+		writeD(0);
+		writeC(0);
 	}
 }

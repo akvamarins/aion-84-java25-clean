@@ -51,17 +51,30 @@ public class _60007ForestRescue extends QuestHandler {
 		qe.registerQuestNpc(700030).addOnTalkEvent(questId); // Odium Cauldron
 		qe.registerQuestItem(182216249, questId); // Thin Flute Of Elim
 		qe.registerQuestItem(182216250, questId); // Daminu Flute
+		qe.registerGetingItem(182216251, questId); // Kobold Axe
+		qe.registerGetingItem(182216252, questId); // Axe Bundle
 		qe.registerOnLevelUp(questId);
 		qe.registerOnEnterWorld(questId);
+	}
+
+	@Override
+	public boolean onGetItemEvent(QuestEnv env) {
+		QuestState qs = env.getPlayer().getQuestStateList().getQuestState(questId);
+		if (qs == null || qs.getStatus() != QuestStatus.START || qs.getQuestVarById(0) != 2) {
+			return false;
+		}
+
+		updateQuestStatus(env);
+		return true;
 	}
 
 	@Override
 	public boolean onEnterWorldEvent(QuestEnv env) {
 		Player player = env.getPlayer();
 		QuestState qs = player.getQuestStateList().getQuestState(questId);
-		if (qs == null) {
+		if (qs == null || qs.getStatus() == QuestStatus.NONE) {
 			env.setQuestId(questId);
-			QuestService.startQuest(env);
+			startQuestAndRefreshList(env);
 		}
 		return false;
 	}
@@ -162,6 +175,6 @@ public class _60007ForestRescue extends QuestHandler {
 
 	@Override
 	public boolean onLvlUpEvent(QuestEnv env) {
-		return defaultOnLvlUpEvent(env);
+		return startUnlockedQuestAndRefreshList(env);
 	}
 }

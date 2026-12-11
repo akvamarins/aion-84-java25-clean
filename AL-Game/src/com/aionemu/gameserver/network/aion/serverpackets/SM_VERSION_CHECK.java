@@ -90,16 +90,8 @@ public class SM_VERSION_CHECK extends AionServerPacket {
 	 */
 	@Override
 	protected void writeImpl(AionConnection con) {
-		// aion 3.0 = 194
-		// aion 3.5 = 196
-		// aion 4.0 = 201
-		// aion 4.5 = 203
-		// aion 4.7 = 204
-		// aion 4.7.0.7 = 205
-		// aion 4.7.5.x = 206
-		// aion 5.1.x.x = 212
 		if (version < 216) {
-			// Send wrong client version
+			// Nonzero status means that the client version is not compatible.
 			writeC(0x02);
 			return;
 		}
@@ -109,6 +101,8 @@ public class SM_VERSION_CHECK extends AionServerPacket {
 		else if (version < 216) {
 			log.info("Authentication with Client Version lower than 7.5");
 		}
+		// Gameforge 8.6 expects the success status first, then the game server ID.
+		// Keep the fixed 127-byte layout used by the client's version-check parser.
 		writeC(0x00);
 		writeC(NetworkConfig.GAMESERVER_ID);
 		writeD(190219);// start year month day
@@ -120,8 +114,8 @@ public class SM_VERSION_CHECK extends AionServerPacket {
 		writeC(GSConfig.SERVER_COUNTRY_CODE);// country code;
 		int serverMode = (characterLimitCount * 0x10) | characterFactionsMode;
 		writeC(serverMode | characterCreateMode);
-		writeD((int) (Calendar.getInstance().getTimeInMillis() / 1000));
-		writeD(-3600);// 5.8 (-3600 = +1 Std, 0 = -1Std)
+		writeD((int) (Calendar.getInstance().getTimeInMillis() / 1000L));
+		writeD(-3600);
 		writeD(40014200);
 		// MOVED TO PACKET 168 
         // writeC(GSConfig.CHARACTER_REENTRY_TIME);

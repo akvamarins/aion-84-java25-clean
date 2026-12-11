@@ -47,9 +47,21 @@ public class AionPacketHandlerFactory {
 		addPacket(new CM_VERSION_CHECK(0xC0, State.CONNECTED)); // 8.4 client packet (captured)
 		addPacket(new CM_TIME_CHECK(0xDB, State.CONNECTED, State.AUTHED, State.IN_GAME)); // 8.4 capture: 4-byte client time value
 		addPacket(new CM_L2AUTH_LOGIN_CHECK(0x158, State.CONNECTED)); // 7.5 EU
+		addPacket(new CM_L2AUTH_LOGIN_CHECK(0x13B, State.CONNECTED)); // Current Gameforge client capture: 24-byte login-session packet
 		addPacket(new CM_MAC_ADDRESS(0x180, State.CONNECTED, State.AUTHED, State.IN_GAME)); // 7.5 EU
+		addPacket(new CM_MAC_ADDRESS(0x13A, State.AUTHED, State.IN_GAME)); // Current Gameforge client: identity/network packet after auth
 		addPacket(new CM_CHARACTER_LIST(0x159, State.AUTHED)); // 7.5 EU
-		addPacket(new CM_MAY_LOGIN_INTO_GAME(0x18D, State.AUTHED)); // 7.5 EU
+		addPacket(new CM_CHARACTER_LIST(0x150, State.AUTHED)); // Current Gameforge client: 4-byte character-list request after auth
+		addPacket(new CM_CHECK_NICKNAME(0x204, State.AUTHED)); // Current client capture: character-name availability request
+		addPacket(new CM_CREATE_CHARACTER(0x0B3, State.AUTHED)); // Current client capture: 187-byte character-create request
+		addPacket(new CM_AION84_ENTER_WORLD_PROBE(0x2EB, State.AUTHED)); // Diagnostic probe: captured lobby Start packet
+		addPacket(new CM_ENTER_WORLD(0x162, State.AUTHED)); // Current client capture: 13-byte character-entry request
+		addPacket(new CM_PING(0x188, State.AUTHED, State.IN_GAME)); // Current client capture: empty keepalive
+
+		// 0x018D is not mapped to the 7.5 CM_MAY_LOGIN_INTO_GAME yet. The 8.6 client
+		// sends a 5-byte packet here; the legacy handler treats it as empty and its
+		// 0x0089 reply makes the client send CM_QUIT. Keep it unknown so the full
+		// payload is logged until the 8.6 request/response is identified.
 		addPacket(new CM_ENTER_WORLD(0xDE, State.AUTHED)); // 7.5 EU
 		addPacket(new CM_UI_SETTINGS(0xDC, State.IN_GAME)); // 7.5 EU
 		addPacket(new CM_MOTION(0x109, State.IN_GAME)); // 7.5 EU
@@ -126,7 +138,8 @@ public class AionPacketHandlerFactory {
 		addPacket(new CM_LEGION_SEND_EMBLEM_INFO(0x2F1, State.IN_GAME)); // 7.5 EU
 		addPacket(new CM_LEGION_SEND_EMBLEM(0xE6, State.IN_GAME)); // 7.5 EU
 		//addPacket(new CM_LEGION_MODIFY_EMBLEM(0x12A, State.IN_GAME)); // 7.2 EU
-		addPacket(new CM_LEGION_TABS(0x2F9, State.IN_GAME)); // 7.5 EU
+		// 0x02F9 is not mapped to the 7.5 CM_LEGION_TABS yet: current 8.6 capture
+		// is an empty frame, while that legacy parser expects fields.
 		//addPacket(new CM_STONESPEAR_SIEGE(0xE4, State.IN_GAME)); // 5.4 EU
 
 		// ******************(GROUP)******************* (BUGGY)
@@ -167,7 +180,8 @@ public class AionPacketHandlerFactory {
 		addPacket(new CM_SEND_MAIL(0x14B, State.IN_GAME)); // 7.5 EU
 		addPacket(new CM_READ_MAIL(0x149, State.IN_GAME)); // 7.5 EU
 		addPacket(new CM_READ_EXPRESS_MAIL(0x175, State.IN_GAME)); // 7.5 EU
-		addPacket(new CM_DELETE_MAIL(0x15C, State.IN_GAME)); // 7.5 EU
+		// 0x015C is not mapped to the 7.5 CM_DELETE_MAIL yet: current 8.6 capture
+		// is an empty frame, while that legacy parser expects a mail identifier.
 		addPacket(new CM_GET_MAIL_ATTACHMENT(0x15F, State.IN_GAME)); // 7.5 EU
 
 		// ******************(EXCHANGE)******************

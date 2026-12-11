@@ -33,6 +33,7 @@ import com.aionemu.gameserver.controllers.attack.AttackResult;
 import com.aionemu.gameserver.controllers.attack.AttackStatus;
 import com.aionemu.gameserver.controllers.attack.AttackUtil;
 import com.aionemu.gameserver.model.TaskId;
+import com.aionemu.gameserver.model.TribeClass;
 import com.aionemu.gameserver.model.gameobjects.Creature;
 import com.aionemu.gameserver.model.gameobjects.Homing;
 import com.aionemu.gameserver.model.gameobjects.Npc;
@@ -251,6 +252,12 @@ public abstract class CreatureController<T extends Creature> extends VisibleObje
 		// Reduce the damage to exactly what is required to ensure death.
 		// - Important that we don't include 7k worth of damage when the
 		// creature only has 100 hp remaining. (For AggroList dmg count.)
+		if (damage > 0 && isTrainingDummy()) {
+			// Practice targets still receive attack notifications (some tutorial quests count hits),
+			// but they must stay at full health and never enter the normal death/despawn flow.
+			getOwner().getLifeStats().setCurrentHpPercent(100);
+			damage = 0;
+		}
 		if (damage > getOwner().getLifeStats().getCurrentHp()) {
 			damage = getOwner().getLifeStats().getCurrentHp() + 1;
 		}
@@ -294,6 +301,20 @@ public abstract class CreatureController<T extends Creature> extends VisibleObje
 				PacketSendUtility.broadcastPacket(player, new SM_TARGET_UPDATE(player));
 			}
 		}
+	}
+
+	private boolean isTrainingDummy() {
+		if (!(getOwner() instanceof Npc)) {
+			return false;
+		}
+
+		Npc npc = (Npc) getOwner();
+		String name = npc.getObjectTemplate().getName();
+		TribeClass tribe = npc.getObjectTemplate().getTribe();
+		return tribe == TribeClass.DUMMY || tribe == TribeClass.DUMMY2
+			|| "Exam Scarecrow".equalsIgnoreCase(name)
+			|| "Training Scarecrow".equalsIgnoreCase(name)
+			|| "Training Dummy".equalsIgnoreCase(name);
 	}
 
 	/**
