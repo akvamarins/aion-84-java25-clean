@@ -59,7 +59,8 @@ public class SM_INVENTORY_ADD_ITEM extends AionServerPacket {
 				mask = ItemAddType.PARTIAL_WITH_SLOT.getMask();
 			}
 		}
-		writeH(mask); //
+		writeD(mask);
+		writeC(0);
 		writeH(size); // number of entries
 		for (Item item : items) {
 			writeItemInfo(item);
@@ -71,13 +72,12 @@ public class SM_INVENTORY_ADD_ITEM extends AionServerPacket {
 
 		writeD(item.getObjectId());
 		writeD(itemTemplate.getTemplateId());
-		writeH(0x24);// Testing
 		writeNameId(itemTemplate.getNameId());
 
 		ItemInfoBlob itemInfoBlob = ItemInfoBlob.getFullBlob(player, item);
 		itemInfoBlob.writeMe(getBuf());
 
-		writeH(-1);
+		writeH((int) (item.getEquipmentSlot() & 0xFFFF));
 		writeC(item.getItemTemplate().isCloth() ? 1 : 0);
 	}
 }

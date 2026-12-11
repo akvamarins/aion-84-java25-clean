@@ -16,6 +16,8 @@
  */
 package com.aionemu.gameserver.network.aion.serverpackets;
 
+import java.util.Comparator;
+
 import com.aionemu.gameserver.model.gameobjects.Item;
 import com.aionemu.gameserver.model.items.GodStone;
 import com.aionemu.gameserver.model.items.ItemSlot;
@@ -43,6 +45,7 @@ public class SM_UPDATE_PLAYER_APPEARANCE extends AionServerPacket {
 	protected void writeImpl(AionConnection con) {
 		writeD(playerId);
 
+		items.sort(Comparator.comparingLong(Item::getEquipmentSlot));
 		int mask = 0;
 		for (Item item : items) {
 			if (item.getItemTemplate().isTwoHandWeapon()) {

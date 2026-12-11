@@ -7,8 +7,8 @@
 	<instance_exit instance_id="300190000" exit_world="210050000" race="ELYOS" x="2874.4358" y="449.3526" z="327.43152" h="69"/><!-- 6.x -->
 	<instance_exit instance_id="300190000" exit_world="220070000" race="ASMODIANS" x="982.5511" y="2563.8296" z="241.29547" h="56"/><!-- 6.x -->
 	<!-- Haramel -->
-	<instance_exit instance_id="300200000" exit_world="210030000" race="ELYOS" x="872.0" y="1188.0" z="111.5" h="0"/><!-- 6.x -->
-	<instance_exit instance_id="300200000" exit_world="220030000" race="ASMODIANS" x="597.0" y="2482.0" z="279.125" h="14"/><!-- 6.x -->
+	<instance_exit instance_id="300200000" exit_world="210010000" race="ELYOS" x="872.0" y="1188.0" z="111.5" h="0"/>
+	<instance_exit instance_id="300200000" exit_world="220010000" race="ASMODIANS" x="597.0" y="2482.0" z="279.125" h="14"/>
 	<!-- Kromede's Trial -->
 	<instance_exit instance_id="300230000" exit_world="210040000" race="ELYOS" x="119.791626" y="1562.4653" z="124.879135" h="83"/><!-- 6.x -->
 	<instance_exit instance_id="300230000" exit_world="220040000" race="ASMODIANS" x="1939.405" y="490.71375" z="412.125" h="116"/><!-- 6.x -->

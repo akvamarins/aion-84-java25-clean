@@ -276166,4 +276166,56 @@
     <skill_template skill_id="50052" name="actionkey_emergency_escape" nameId="0" name_desc="actionkey_emergency_escape" lvl="1" skilltype="MAGICAL" activation="ACTIVE" cooldown="0" duration="0" skillsubtype="NONE"><properties first_target="TARGET" first_target_range="25" target_relation="ENEMY" target_type="ONLYONE"/><effects><damage effectid="175" e="1" hoptype="SKILLLV" hopb="1000"/></effects></skill_template>
     <skill_template skill_id="50053" name="action_pet_pc_buff" nameId="0" name_desc="action_pet_pc_buff" lvl="1" skilltype="MAGICAL" activation="ACTIVE" cooldown="0" duration="0" skillsubtype="BUFF"><properties first_target="TARGET" first_target_range="25" target_relation="ENEMY" target_type="ONLYONE"/><effects><damage effectid="175" e="1" hoptype="SKILLLV" hopb="1000"/></effects></skill_template>
     <skill_template skill_id="50054" name="action_fam_pc_alarm" nameId="0" name_desc="action_fam_pc_alarm" lvl="1" skilltype="MAGICAL" activation="ACTIVE" cooldown="0" duration="0" skillsubtype="NONE"><properties first_target="TARGET" first_target_range="25" target_relation="ENEMY" target_type="ONLYONE"/><effects><damage effectid="175" e="1" hoptype="SKILLLV" hopb="1000"/></effects></skill_template>
+    <skill_template skill_id="6618" name="Vaizel's Apostle" nameId="4592771" name_desc="Trans_Grade_04_SKill_25_VaizelApostle" stack="TRANS_GRADE_04_SKILL_25_VAIZELAPOSTLE" lvl="1" skill_group="NONE" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" activation="ACTIVE" cooldown="0" duration="0">
+        <properties first_target="ME" first_target_range="2" target_relation="ALL" target_type="ONLYONE" target_species="PC"/>
+        <startconditions>
+            <target value="PC"/>
+        </startconditions>
+        <effects>
+            <shapechange model="0" type="PC" duration2="600000" effectid="150301" e="1" basiclvl="100" noresist="true"/>
+            <statup duration2="600000" e="2" noresist="true" element="WIND" preeffect="1">
+                <change stat="ATTACK_SPEED" func="PERCENT" value="-20"/>
+                <change stat="BOOST_CASTING_TIME" func="PERCENT" value="35"/>
+                <change stat="SPEED" func="PERCENT" value="60"/>
+                <change stat="HEAL_BOOST" func="ADD" value="60"/>
+            </statup>
+            <statup duration2="600000" e="3" noresist="true" element="WIND" preeffect="1">
+                <change stat="PHYSICAL_ATTACK" func="ADD" delta="8" value="152"/>
+                <change stat="MAGICAL_ATTACK" func="ADD" delta="8" value="152"/>
+                <change stat="PHYSICAL_DEFENSE" func="ADD" delta="8" value="160"/>
+                <change stat="MAGICAL_DEFEND" func="ADD" delta="8" value="160"/>
+            </statup>
+            <statup duration2="600000" e="4" noresist="true" element="WIND" preeffect="1">
+                <change stat="PHYSICAL_CRITICAL" func="ADD" delta="13" value="250"/>
+                <change stat="MAGICAL_CRITICAL" func="ADD" delta="13" value="250"/>
+            </statup>
+        </effects>
+        <motion name="normalfire"/>
+    </skill_template>
+    <skill_template skill_id="6619" name="Lumiel's Apostle" nameId="4592773" name_desc="Trans_Grade_04_SKill_26_LumielApostle" stack="TRANS_GRADE_04_SKILL_26_LUMIELAPOSTLE" lvl="1" skill_group="NONE" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" activation="ACTIVE" cooldown="0" duration="0">
+        <properties first_target="ME" first_target_range="2" target_relation="ALL" target_type="ONLYONE" target_species="PC"/>
+        <startconditions>
+            <target value="PC"/>
+        </startconditions>
+        <effects>
+            <shapechange model="0" type="PC" duration2="600000" effectid="150301" e="1" basiclvl="100" noresist="true"/>
+            <statup duration2="600000" e="2" noresist="true" element="WIND" preeffect="1">
+                <change stat="ATTACK_SPEED" func="PERCENT" value="-20"/>
+                <change stat="BOOST_CASTING_TIME" func="PERCENT" value="35"/>
+                <change stat="SPEED" func="PERCENT" value="60"/>
+                <change stat="HEAL_BOOST" func="ADD" value="60"/>
+            </statup>
+            <statup duration2="600000" e="3" noresist="true" element="WIND" preeffect="1">
+                <change stat="PHYSICAL_ATTACK" func="ADD" delta="8" value="152"/>
+                <change stat="MAGICAL_ATTACK" func="ADD" delta="8" value="152"/>
+                <change stat="PHYSICAL_DEFENSE" func="ADD" delta="8" value="160"/>
+                <change stat="MAGICAL_DEFEND" func="ADD" delta="8" value="160"/>
+            </statup>
+            <statup duration2="600000" e="4" noresist="true" element="WIND" preeffect="1">
+                <change stat="PHYSICAL_CRITICAL" func="ADD" delta="13" value="250"/>
+                <change stat="MAGICAL_CRITICAL" func="ADD" delta="13" value="250"/>
+            </statup>
+        </effects>
+        <motion name="normalfire"/>
+    </skill_template>
 </skill_data>

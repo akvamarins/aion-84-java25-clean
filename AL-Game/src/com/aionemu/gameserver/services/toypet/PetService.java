@@ -87,37 +87,41 @@ public class PetService {
 
 	public void removeObject(int objectId, int count, int action, Player player) {
 		Item item = player.getInventory().getItemByObjId(objectId);
-		if (item == null || player.getPet() == null || count > item.getItemCount()) {
+		if (item == null || player.getPet() == null || count <= 0 || count > item.getItemCount()) {
 			return;
 		}
 
 		Pet pet = player.getPet();
+		PetFunction function = pet.getPetTemplate().getPetFunction(PetFunctionType.FOOD);
+		PetFlavour flavour = function == null ? null : DataManager.PET_FEED_DATA.getFlavourById(function.getId());
+		if (flavour == null) {
+			PacketSendUtility.sendMessage(player, "This pet has no available feeding rules.");
+			return;
+		}
 		pet.getCommonData().setCancelFeed(false);
 		PacketSendUtility.sendPacket(player, new SM_PET(1, action, item.getObjectId(), count, pet));
 		PacketSendUtility.sendPacket(player, new SM_EMOTION(player, EmotionType.START_FEEDING, 0, player.getObjectId()));
 
-		schedule(pet, player, item, count, action);
+		schedule(pet, player, item, count, action, flavour);
 	}
 
-	private void schedule(final Pet pet, final Player player, final Item item, final int count, final int action) {
+	private void schedule(final Pet pet, final Player player, final Item item, final int count, final int action, final PetFlavour flavour) {
 		ThreadPoolManager.getInstance().schedule(new Runnable() {
 
 			@Override
 			public void run() {
 				if (!pet.getCommonData().getCancelFeed()) {
-					checkFeeding(pet, player, item, count, action);
+					checkFeeding(pet, player, item, count, action, flavour);
 				}
 			}
 		}, 2500);
 	}
 
-	private void checkFeeding(Pet pet, Player player, Item item, int count, int action) {
+	private void checkFeeding(Pet pet, Player player, Item item, int count, int action, PetFlavour flavour) {
 		PetCommonData commonData = pet.getCommonData();
 		PetFeedProgress progress = commonData.getFeedProgress();
 
 		if (!commonData.getCancelFeed()) {
-			PetFunction func = pet.getPetTemplate().getPetFunction(PetFunctionType.FOOD);
-			PetFlavour flavour = DataManager.PET_FEED_DATA.getFlavourById(func.getId());
 			FoodType foodType = flavour.getFoodType(item.getItemId());
 			PetFeedResult reward = null;
 
@@ -157,7 +161,7 @@ public class PetService {
 				progress.reset();
 			}
 			else if (count > 0) {
-				schedule(pet, player, item, count, action);
+				schedule(pet, player, item, count, action, flavour);
 			}
 			else {
 				PacketSendUtility.sendPacket(player, new SM_PET(5, action, 0, 0, pet));

@@ -72,4 +72,9 @@ public class WorldMapsData implements Iterable<WorldMapTemplate> {
 	public WorldMapTemplate getTemplate(int worldId) {
 		return worldIdMap.get(worldId);
 	}
+
+	public boolean isClientAvailable(int worldId) {
+		WorldMapTemplate map = getTemplate(worldId);
+		return map != null && map.isClientAvailable();
+	}
 }

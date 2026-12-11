@@ -51,6 +51,8 @@ public class WorldMapTemplate {
 	protected boolean prison = false;
 	@XmlAttribute(name = "instance")
 	protected boolean instance = false;
+	@XmlAttribute(name = "client_available")
+	protected boolean clientAvailable = true;
 	@XmlAttribute(name = "death_level", required = true)
 	protected int deathlevel = 0;
 	@XmlAttribute(name = "water_level", required = true)
@@ -107,6 +109,10 @@ public class WorldMapTemplate {
 
 	public boolean isInstance() {
 		return instance;
+	}
+
+	public boolean isClientAvailable() {
+		return clientAvailable;
 	}
 
 	public int getWaterLevel() {

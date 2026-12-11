@@ -102048,8 +102048,8 @@
         <rewards gold="653" exp="1881">
             <reward_item item_id="188070360" count="1" />
         </rewards>
-        <quest_drop npc_id="651860" item_id="182216249" drop_each_member="0" collecting_step="3" chance="100" />
-        <quest_drop npc_id="651861" item_id="182216249" drop_each_member="0" collecting_step="3" chance="100" />
+        <quest_drop npc_id="651860" item_id="182216249" drop_each_member="1" collecting_step="3" chance="100" />
+        <quest_drop npc_id="651861" item_id="182216249" drop_each_member="1" collecting_step="3" chance="100" />
         <start_conditions>
             <finished quest_id="60005" />
         </start_conditions>

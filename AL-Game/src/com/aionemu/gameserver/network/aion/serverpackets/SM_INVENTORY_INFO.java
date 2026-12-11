@@ -66,7 +66,6 @@ public class SM_INVENTORY_INFO extends AionServerPacket {
 
 		writeD(item.getObjectId());
 		writeD(itemTemplate.getTemplateId());
-        writeH(36);
 		writeNameId(itemTemplate.getNameId());
 
 		ItemInfoBlob itemInfoBlob = ItemInfoBlob.getFullBlob(player, item);

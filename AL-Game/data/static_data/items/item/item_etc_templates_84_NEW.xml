@@ -3004,20 +3004,6 @@
     </item_template>
     <item_template id="152080268" name="material_upgrade_weapons_t5" desc="0" name_desc="material_upgrade_weapons_t5" level="85" mask="0" category="NONE" max_stack_count="10000" item_type="NORMAL" quality="FINALITY" price="0" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" bonus_apply="EQUIP" equipment_type="NONE" slot="0">
     </item_template>
-    <item_template id="152150000" name="world_luna_craft_material_monstone_01" desc="0" name_desc="world_luna_craft_material_monstone_01" level="1" mask="0" category="NONE" max_stack_count="1000" item_type="NORMAL" quality="COMMON" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" bonus_apply="EQUIP" equipment_type="NONE" slot="0">
-    </item_template>
-    <item_template id="152150001" name="world_luna_craft_material_tuestone_01" desc="0" name_desc="world_luna_craft_material_tuestone_01" level="1" mask="0" category="NONE" max_stack_count="1000" item_type="NORMAL" quality="COMMON" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" bonus_apply="EQUIP" equipment_type="NONE" slot="0">
-    </item_template>
-    <item_template id="152150002" name="world_luna_craft_material_wedstone_01" desc="0" name_desc="world_luna_craft_material_wedstone_01" level="1" mask="0" category="NONE" max_stack_count="1000" item_type="NORMAL" quality="COMMON" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" bonus_apply="EQUIP" equipment_type="NONE" slot="0">
-    </item_template>
-    <item_template id="152150003" name="world_luna_craft_material_thurstone_01" desc="0" name_desc="world_luna_craft_material_thurstone_01" level="1" mask="0" category="NONE" max_stack_count="1000" item_type="NORMAL" quality="COMMON" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" bonus_apply="EQUIP" equipment_type="NONE" slot="0">
-    </item_template>
-    <item_template id="152150004" name="world_luna_craft_material_fristone_01" desc="0" name_desc="world_luna_craft_material_fristone_01" level="1" mask="0" category="NONE" max_stack_count="1000" item_type="NORMAL" quality="COMMON" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" bonus_apply="EQUIP" equipment_type="NONE" slot="0">
-    </item_template>
-    <item_template id="152150005" name="world_luna_craft_material_lunalight_01" desc="0" name_desc="world_luna_craft_material_lunalight_01" level="1" mask="0" category="NONE" max_stack_count="1000" item_type="NORMAL" quality="COMMON" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" bonus_apply="EQUIP" equipment_type="NONE" slot="0">
-    </item_template>
-    <item_template id="152150006" name="world_luna_craft_material_lunabless_01" desc="0" name_desc="world_luna_craft_material_lunabless_01" level="1" mask="0" category="NONE" max_stack_count="1000" item_type="NORMAL" quality="COMMON" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" bonus_apply="EQUIP" equipment_type="NONE" slot="0">
-    </item_template>
     <item_template id="160005069" name="test_juice_hundred_herbmedicine" desc="0" name_desc="test_juice_hundred_herbmedicine" level="60" mask="0" category="NONE" max_stack_count="1000" item_type="NORMAL" quality="UNIQUE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" bonus_apply="EQUIP" equipment_type="NONE" slot="0">
     </item_template>
     <item_template id="160010711" name="test_food_afsaranta_special_food_01_live" desc="0" name_desc="test_food_afsaranta_special_food_01_live" level="80" mask="0" category="NONE" max_stack_count="1000" item_type="NORMAL" quality="LEGEND" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" bonus_apply="EQUIP" equipment_type="NONE" slot="0">

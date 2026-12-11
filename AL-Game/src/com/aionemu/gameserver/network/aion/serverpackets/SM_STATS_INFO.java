@@ -150,6 +150,7 @@ public class SM_STATS_INFO extends AionServerPacket {
 		writeD(player.getInventory().getLimit()); //
 		writeD(player.getInventory().size()); //
 		writeQ(0); // TODO
+		writeD(0); // The 8.6 profile reads the class ID at payload offset 0x100.
 		writeD(pcd.getPlayerClass().getClassId()); // <-- OK
 		writeH(player.getPlayerSettings().getDisplay()); // <-- OK
 		writeH(player.getPlayerSettings().getDeny()); // <-- OK

@@ -109,7 +109,6 @@ public class Skill {
 	 */
 	private int duration;
 	private int hitTime;// from CM_CASTSPELL
-	private int serverTime;// time when effect is applied
 	private long castStartTime;
 	private String chainCategory = null;
 	private volatile boolean isMultiCast = false;
@@ -1162,31 +1161,25 @@ public class Skill {
 		}
 
 		int finalTime = Math.round(serverTime);
-		if (motion.getInstantSkill() && hitTime == 0) {
-			this.serverTime = (int) ammoTime;
-		}
-		else {
-			if (clientTime < finalTime) {
-				// check for no animation Hacks
-				if (SecurityConfig.NO_ANIMATION) {
-					float clientTme = clientTime;
-					float serverTme = serverTime;
-					float checkTme = clientTme / serverTme;
-					// check if values are too low
-					if (clientTime < 0 || checkTme < SecurityConfig.NO_ANIMATION_VALUE) {
-						if (SecurityConfig.NO_ANIMATION_KICK) {
-							player.getClientConnection().close(new SM_QUIT_RESPONSE(), false);
-							AuditLogger.info(player, "Modified client_skills:" + this.getSkillId() + " (clientTime<finalTime:" + clientTime + "/" + finalTime + ") Kicking Player: " + player.getName());
-						}
-						else {
-							AuditLogger.info(player, "Modified client_skills:" + this.getSkillId() + " (clientTime<finalTime:" + clientTime + "/" + finalTime + ")");
-						}
-						return false;
+		if (!motion.getInstantSkill() && clientTime < finalTime) {
+			// check for no animation Hacks
+			if (SecurityConfig.NO_ANIMATION) {
+				float clientTme = clientTime;
+				float serverTme = serverTime;
+				float checkTme = clientTme / serverTme;
+				// check if values are too low
+				if (clientTime < 0 || checkTme < SecurityConfig.NO_ANIMATION_VALUE) {
+					if (SecurityConfig.NO_ANIMATION_KICK) {
+						player.getClientConnection().close(new SM_QUIT_RESPONSE(), false);
+						AuditLogger.info(player, "Modified client_skills:" + this.getSkillId() + " (clientTime<finalTime:" + clientTime + "/" + finalTime + ") Kicking Player: " + player.getName());
 					}
+					else {
+						AuditLogger.info(player, "Modified client_skills:" + this.getSkillId() + " (clientTime<finalTime:" + clientTime + "/" + finalTime + ")");
+					}
+					return false;
 				}
-				log.warn("Possible modified client_skills:" + this.getSkillId() + " (clientTime<finalTime:" + clientTime + "/" + finalTime + ") player Name: " + player.getName());
 			}
-			this.serverTime = hitTime;
+			log.warn("Possible modified client_skills:" + this.getSkillId() + " (clientTime<finalTime:" + clientTime + "/" + finalTime + ") player Name: " + player.getName());
 		}
 		player.setNextSkillUse(System.currentTimeMillis() + duration + finalTime);
 		return true;
@@ -1448,7 +1441,11 @@ public class Skill {
 			}
 		}
 
-		if (hitTime == 0) {
+		int impactDelay = Math.clamp(hitTime, 0, 0xFFFF);
+		if (skillMethod == SkillMethod.CAST || skillMethod == SkillMethod.CHARGE) {
+			sendCastspellEnd(spellStatus, dashStatus, effects, impactDelay);
+		}
+		if (impactDelay == 0) {
 			applyEffect(effects);
 		}
 		else {
@@ -1458,10 +1455,10 @@ public class Skill {
 				public void run() {
 					applyEffect(effects);
 				}
-			}, hitTime);
+			}, impactDelay);
 		}
-		if (skillMethod == SkillMethod.CAST || skillMethod == SkillMethod.ITEM || skillMethod == SkillMethod.CHARGE) {
-			sendCastspellEnd(spellStatus, dashStatus, effects);
+		if (skillMethod == SkillMethod.ITEM) {
+			sendCastspellEnd(spellStatus, dashStatus, effects, impactDelay);
 		}
 
 		endCondCheck();
@@ -1491,22 +1488,22 @@ public class Skill {
 	 * @param spellStatus
 	 * @param effects
 	 */
-	private void sendCastspellEnd(int spellStatus, int dashStatus, List<Effect> effects) {
+	private void sendCastspellEnd(int spellStatus, int dashStatus, List<Effect> effects, int impactDelay) {
 		getSkillSkinData();
 		if (skillMethod == SkillMethod.CAST || skillMethod == SkillMethod.CHARGE) {
 			switch (targetType) {
 				case 0: // PlayerObjectId as Target
-					PacketSendUtility.broadcastPacketAndReceive(effector, new SM_CASTSPELL_RESULT(this, effects, serverTime, chainSuccess, spellStatus, dashStatus, skillskinId));
+					PacketSendUtility.broadcastPacketAndReceive(effector, new SM_CASTSPELL_RESULT(this, effects, impactDelay, chainSuccess, spellStatus, dashStatus, skillskinId));
 					PacketSendUtility.broadcastPacketAndReceive(effector, new SM_ATTACK_STATUS(firstTarget, effector, SM_ATTACK_STATUS.TYPE.REGULAR, 0, 0, SM_ATTACK_STATUS.LOG.ATTACK));
 					break;
 
 				case 3: // Target not in sight?
-					PacketSendUtility.broadcastPacketAndReceive(effector, new SM_CASTSPELL_RESULT(this, effects, serverTime, chainSuccess, spellStatus, dashStatus, skillskinId));
+					PacketSendUtility.broadcastPacketAndReceive(effector, new SM_CASTSPELL_RESULT(this, effects, impactDelay, chainSuccess, spellStatus, dashStatus, skillskinId));
 					PacketSendUtility.broadcastPacketAndReceive(effector, new SM_ATTACK_STATUS(firstTarget, effector, SM_ATTACK_STATUS.TYPE.REGULAR, 0, 0, SM_ATTACK_STATUS.LOG.ATTACK));
 					break;
 
 				case 1: // XYZ as Target
-					PacketSendUtility.broadcastPacketAndReceive(effector, new SM_CASTSPELL_RESULT(this, effects, serverTime, chainSuccess, spellStatus, dashStatus, targetType, skillskinId));
+					PacketSendUtility.broadcastPacketAndReceive(effector, new SM_CASTSPELL_RESULT(this, effects, impactDelay, chainSuccess, spellStatus, dashStatus, targetType, skillskinId));
 					PacketSendUtility.broadcastPacketAndReceive(effector, new SM_ATTACK_STATUS(firstTarget, effector, SM_ATTACK_STATUS.TYPE.REGULAR, 0, 0, SM_ATTACK_STATUS.LOG.ATTACK));
 					break;
 			}

@@ -48,6 +48,8 @@ public final class Aion84PacketHandlerFactory {
 		addPacket(new CM_DIALOG_SELECT(0x02E1, State.IN_GAME)); // Captured 18-byte target/dialog/reward/page/quest selection body
 		addPacket(new CM_CASTSPELL(0x0E4, State.IN_GAME)); // Captured 14-byte body matches skillId/level/targetType/target/hitTime/unk
 		addPacket(new CM_USE_ITEM(0x0E1, State.IN_GAME)); // Captured twice on scroll use: item objectId(D)+use type(C); not legacy 7.5 target-select here
+		addPacket(new CM_EQUIP_ITEM(0x00D6, State.IN_GAME)); // Captured action(C), slot(Q), item ID(D) when equipping Old Paint Rings
+		addPacket(new CM_MOVE_ITEM(0x0156, State.IN_GAME)); // Captured item ID, source, destination and cube slot after item additions
 		addPacket(new CM_AION84_QUICKBAR_CONFIG(0x0FFD1, State.IN_GAME)); // Captured compressed UTF-16 quickbar XML
 		addPacket(new CM_AION84_QUICKBAR_CONFIG(0x0FFCF, State.IN_GAME)); // Earlier captured quickbar_option_ex XML on this client
 		addPacket(new CM_AION84_QUICKBAR_ACTION(0x02F7, State.IN_GAME)); // Captured one-byte action; slot 1 matches quickbar skill 2864

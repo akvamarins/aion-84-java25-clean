@@ -51,9 +51,7 @@ public class _60006ElimInDanger extends QuestHandler {
 		qe.registerQuestNpc(820007).addOnTalkEvent(questId); // Rooted Elder
 		qe.registerQuestNpc(820008).addOnTalkEvent(questId); // Branching Elder
 		qe.registerQuestNpc(820009).addOnTalkEvent(questId); // Leafy Elder
-		qe.registerQuestNpc(651860).addOnKillEvent(questId);
 		qe.registerQuestItem(182216250, questId);
-		qe.addHandlerSideQuestDrop(questId, 651860, 182216249, 1, 100);
 		qe.registerOnLevelUp(questId);
 		qe.registerOnEnterWorld(questId);
 	}

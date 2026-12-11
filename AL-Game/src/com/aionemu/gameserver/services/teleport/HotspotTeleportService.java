@@ -23,6 +23,7 @@ import com.aionemu.gameserver.dataholders.DataManager;
 import com.aionemu.gameserver.model.TaskId;
 import com.aionemu.gameserver.model.gameobjects.Creature;
 import com.aionemu.gameserver.model.gameobjects.player.Player;
+import com.aionemu.gameserver.model.templates.teleport.HotspotTeleportTemplate;
 import com.aionemu.gameserver.network.aion.serverpackets.SM_HOTSPOT_TELEPORT;
 import com.aionemu.gameserver.network.aion.serverpackets.SM_SYSTEM_MESSAGE;
 import com.aionemu.gameserver.skillengine.effect.AbnormalState;
@@ -39,10 +40,11 @@ public class HotspotTeleportService {
 	}
 
 	public void doTeleport(final Player player, final int teleportId, final int price) {
-		final int worldId = DataManager.HOTSPOT_TELEPORTER_DATA.getHotspotTemplate(teleportId).getMapId();
-		final float getX = DataManager.HOTSPOT_TELEPORTER_DATA.getHotspotTemplate(teleportId).getX();
-		final float getY = DataManager.HOTSPOT_TELEPORTER_DATA.getHotspotTemplate(teleportId).getY();
-		final float getZ = DataManager.HOTSPOT_TELEPORTER_DATA.getHotspotTemplate(teleportId).getZ();
+		HotspotTeleportTemplate destination = DataManager.HOTSPOT_TELEPORTER_DATA.getHotspotTemplate(teleportId);
+		if (destination == null || !DataManager.WORLD_MAPS_DATA.isClientAvailable(destination.getMapId())) {
+			PacketSendUtility.sendPacket(player, SM_SYSTEM_MESSAGE.STR_CANNOT_MOVE_TO_AIRPORT_NO_ROUTE);
+			return;
+		}
 		final int cooldown = CustomConfig.HOTSPOT_TELEPORT_COOLDOWN_DELAY; // 1 Minute = 60 Seconds
 
 		player.getController().addTask(TaskId.HOTSPOT_TELEPORT, ThreadPoolManager.getInstance().schedule(new Runnable() {
@@ -54,9 +56,10 @@ public class HotspotTeleportService {
 
 					@Override
 					public void run() {
-						TeleportService2.teleportTo(player, worldId, getX, getY, getZ);
-						player.getInventory().decreaseKinah(price);
-						PacketSendUtility.sendPacket(player, new SM_HOTSPOT_TELEPORT(player, 3, teleportId, cooldown));
+						if (TeleportService2.teleportTo(player, destination.getMapId(), destination.getX(), destination.getY(), destination.getZ())) {
+							player.getInventory().decreaseKinah(price);
+							PacketSendUtility.sendPacket(player, new SM_HOTSPOT_TELEPORT(player, 3, teleportId, cooldown));
+						}
 					}
 				}, 1000));
 				ActionObserver attackedObserver = new ActionObserver(ObserverType.ATTACKED) {

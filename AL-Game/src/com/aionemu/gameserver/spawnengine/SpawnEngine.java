@@ -253,8 +253,11 @@ public class SpawnEngine {
 	 * @param instanceId
 	 */
 	public static void spawnInstance(int worldId, int instanceId, byte difficultId, int ownerId) {
-		List<SpawnGroup2> worldSpawns = DataManager.SPAWNS_DATA2.getSpawnsByWorldId(worldId);
 		WorldMapTemplate worldTemplate = DataManager.WORLD_MAPS_DATA.getTemplate(worldId);
+		if (worldTemplate == null || !worldTemplate.isClientAvailable()) {
+			return;
+		}
+		List<SpawnGroup2> worldSpawns = DataManager.SPAWNS_DATA2.getSpawnsByWorldId(worldId);
 		StaticDoorSpawnManager.spawnTemplate(worldId, instanceId);
 
 		if (worldSpawns != null) {

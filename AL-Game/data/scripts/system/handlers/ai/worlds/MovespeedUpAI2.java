@@ -31,6 +31,8 @@ import javolution.util.FastMap;
 @AIName("f2p_movespeedup")
 public class MovespeedUpAI2 extends NpcAI2 {
 
+	private static final int MOVEMENT_SPEED_SKILL_ID = 22882;
+
 	private FastMap<Integer, GaleCycloneObserver> observed = new FastMap<Integer, GaleCycloneObserver>().shared();
 	private boolean blocked;
 
@@ -46,7 +48,7 @@ public class MovespeedUpAI2 extends NpcAI2 {
 				@Override
 				public void onMove() {
 					if (!blocked) {
-						SkillEngine.getInstance().getSkill(getOwner(), 22883, 540, player).useNoAnimationSkill();
+						SkillEngine.getInstance().applyEffectDirectly(MOVEMENT_SPEED_SKILL_ID, getOwner(), player, 0);
 					}
 				}
 			};

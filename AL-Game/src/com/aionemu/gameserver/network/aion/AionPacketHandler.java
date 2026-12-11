@@ -75,14 +75,15 @@ public class AionPacketHandler {
 					break;
 				}
 			}
-			// Preserve the legacy invalid-state log when no registered state matches.
-			if (prototype == null && !candidates.isEmpty()) {
-				prototype = candidates.get(0);
-			}
 		}
 
 		if (prototype == null) {
-			unknownPacket(state, id, buf);
+			if (candidates == null) {
+				unknownPacket(state, id, buf);
+			}
+			else {
+				log.debug("Ignoring opcode 0x{} in state {} because no handler is registered for that state", Integer.toHexString(id), state);
+			}
 			return null;
 		}
 

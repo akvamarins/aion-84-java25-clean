@@ -123,12 +123,13 @@ public final class QuestService {
 		QuestTemplate template = questsData.getQuestById(id);
 		
 		org.slf4j.LoggerFactory.getLogger("QDIAG").info("[QDIAG] finishQuest questId=" + id + " reward=" + reward + " template=" + (template == null ? "NULL" : template.getCategory()) + " qsStatus=" + (qs == null ? "null" : qs.getStatus()) + " rewards=" + (template == null ? "-" : template.getRewards().size()) + " bonus=" + (template == null ? "-" : template.getBonus().size()));
-		if (qs == null || template.getCategory() != QuestCategory.TUTORIAL && qs.getStatus() != QuestStatus.REWARD) {
+		if (qs == null || template == null || template.getCategory() != QuestCategory.TUTORIAL && qs.getStatus() != QuestStatus.REWARD) {
 			return false;
 		}
 		
-		if (template.getCategory() == QuestCategory.EPISODE && template.getCategory() == QuestCategory.GUIDE && template.getCategory() == QuestCategory.MISSION && qs.getCompleteCount() != 0) {
-			return false; // prevent repeatable reward because of wrong quest handling
+		if (qs.getCompleteCount() > 0 && template.getMaxRepeatCount() == 1
+			&& (template.getCategory() == QuestCategory.EPISODE || template.getCategory() == QuestCategory.GUIDE || template.getCategory() == QuestCategory.MISSION)) {
+			return false;
 		}
 		List<QuestItems> questItems = new ArrayList<QuestItems>();
 		if (!template.getExtendedRewards().isEmpty()) {

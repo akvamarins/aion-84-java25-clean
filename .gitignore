@@ -22,7 +22,11 @@ client_data_bxml_converted/
 client_data_full/
 client_data_full_all/
 geodata_tmp/
-AL-Game/data/static_data/static_data.xml
+/build/
+/portable-tools/
+__pycache__/
+/DB/*.sql
+!/DB/aion86-mariadb-clean-*.sql
 
 # one-time fix scripts - local only, ne pusim
 fix_*.py

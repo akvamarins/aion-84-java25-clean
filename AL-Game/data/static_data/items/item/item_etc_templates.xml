@@ -27465,25 +27465,25 @@
     </item_template>
     <item_template id="100050064" name="Old Longsword" desc="1776555" name_desc="sword_l_start_pve_c0_a_3a" level="3" mask="6732" category="SWORD" weapon_type="SWORD_1H" attack_type="PHYSICAL" max_stack_count="1" item_type="NORMAL" quality="COMMON" price="1" race="ELYOS" rnd_count="0" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" bonus_apply="EQUIP" equipment_type="WEAPON" slot="3" max_enchant_bonus="0" option_slot_add_count="0" option_slot_max="0" enchant_type="PVE">
         <modifiers>
-            <add name="PHYSICAL_ATTACK" value="18"/>
-            <add name="PHYSICAL_ATTACK" value="8" bonus="true"/>
-            <add name="PHYSICAL_ACCURACY" value="9" bonus="true"/>
+            <add name="PHYSICAL_ATTACK" value="174"/>
+            <add name="PHYSICAL_ATTACK" value="15" bonus="true"/>
+            <add name="PHYSICAL_ACCURACY" value="23" bonus="true"/>
         </modifiers>
         <actions>
             <remodel type="2"/>
         </actions>
-        <weapon_stats min_damage="11" max_damage="15" attack_speed="1400" physical_accuracy="36" parry="36" magical_accuracy="18" attack_range="1500" hit_count="2"/>
+        <weapon_stats min_damage="21" max_damage="25" attack_speed="1400" physical_accuracy="137" parry="137" magical_accuracy="137" attack_range="1500" hit_count="2"/>
     </item_template>
     <item_template id="100050065" name="Old Longsword" desc="1776581" name_desc="sword_d_start_pve_c0_a_3a" level="3" mask="6732" category="SWORD" weapon_type="SWORD_1H" attack_type="PHYSICAL" max_stack_count="1" item_type="NORMAL" quality="COMMON" price="1" race="ASMODIANS" rnd_count="0" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" bonus_apply="EQUIP" equipment_type="WEAPON" slot="3" max_enchant_bonus="0" option_slot_add_count="0" option_slot_max="0" enchant_type="PVE">
         <modifiers>
-            <add name="PHYSICAL_ATTACK" value="18"/>
-            <add name="PHYSICAL_ATTACK" value="8" bonus="true"/>
-            <add name="PHYSICAL_ACCURACY" value="9" bonus="true"/>
+            <add name="PHYSICAL_ATTACK" value="174"/>
+            <add name="PHYSICAL_ATTACK" value="15" bonus="true"/>
+            <add name="PHYSICAL_ACCURACY" value="23" bonus="true"/>
         </modifiers>
         <actions>
             <remodel type="2"/>
         </actions>
-        <weapon_stats min_damage="11" max_damage="15" attack_speed="1400" physical_accuracy="36" parry="36" magical_accuracy="18" attack_range="1500" hit_count="2"/>
+        <weapon_stats min_damage="21" max_damage="25" attack_speed="1400" physical_accuracy="137" parry="137" magical_accuracy="137" attack_range="1500" hit_count="2"/>
     </item_template>
     <item_template id="100050066" name="Black Opal Pirates' Longsword" desc="1777469" name_desc="cash_qshop_sw_cash_pirate01_changeskin" level="1" mask="5704" category="SWORD" weapon_type="SWORD_1H" attack_type="PHYSICAL" max_stack_count="1" item_type="NORMAL" quality="COMMON" price="0" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" bonus_apply="EQUIP" equipment_type="WEAPON" slot="3" enchant_type="NONE">
         <actions>
@@ -52699,7 +52699,7 @@
         <actions>
             <remodel type="2"/>
         </actions>
-        <weapon_stats min_damage="11" max_damage="15" attack_speed="1500" physical_accuracy="36" parry="36" magical_accuracy="18" attack_range="1500" hit_count="3"/>
+        <weapon_stats min_damage="20" max_damage="30" attack_speed="1500" physical_accuracy="137" parry="137" magical_accuracy="137" attack_range="1500" hit_count="3"/>
     </item_template>
     <item_template id="100150065" name="Old Mace" desc="1776583" name_desc="mace_d_start_pve_c0_a_3a" level="3" mask="6732" category="MACE" weapon_type="MACE_1H" attack_type="PHYSICAL" max_stack_count="1" item_type="NORMAL" quality="COMMON" price="1" race="ASMODIANS" rnd_count="0" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" bonus_apply="EQUIP" equipment_type="WEAPON" slot="3" max_enchant_bonus="0" option_slot_add_count="0" option_slot_max="0" enchant_type="PVE">
         <modifiers>
@@ -52710,7 +52710,7 @@
         <actions>
             <remodel type="2"/>
         </actions>
-        <weapon_stats min_damage="11" max_damage="15" attack_speed="1500" physical_accuracy="36" parry="36" magical_accuracy="18" attack_range="1500" hit_count="3"/>
+        <weapon_stats min_damage="20" max_damage="30" attack_speed="1500" physical_accuracy="137" parry="137" magical_accuracy="137" attack_range="1500" hit_count="3"/>
     </item_template>
     <item_template id="100150066" name="Black Opal Pirates' Mace" desc="1777665" name_desc="cash_qshop_ma_cash_pirate01_changeskin" level="1" mask="5704" category="MACE" weapon_type="MACE_1H" attack_type="PHYSICAL" max_stack_count="1" item_type="NORMAL" quality="COMMON" price="0" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" bonus_apply="EQUIP" equipment_type="WEAPON" slot="3" enchant_type="NONE">
         <actions>
@@ -77992,25 +77992,25 @@
     </item_template>
     <item_template id="100250064" name="Old Dagger" desc="1776559" name_desc="dagger_l_start_pve_c0_a_3a" level="3" mask="6732" category="DAGGER" weapon_type="DAGGER_1H" attack_type="PHYSICAL" max_stack_count="1" item_type="NORMAL" quality="COMMON" price="1" race="ELYOS" rnd_count="0" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" bonus_apply="EQUIP" equipment_type="WEAPON" slot="3" max_enchant_bonus="0" option_slot_add_count="0" option_slot_max="0" enchant_type="PVE">
         <modifiers>
-            <add name="PHYSICAL_ATTACK" value="18"/>
-            <add name="PHYSICAL_ATTACK" value="8" bonus="true"/>
-            <add name="PHYSICAL_ACCURACY" value="9" bonus="true"/>
+            <add name="PHYSICAL_ATTACK" value="174"/>
+            <add name="PHYSICAL_ATTACK" value="15" bonus="true"/>
+            <add name="PHYSICAL_ACCURACY" value="23" bonus="true"/>
         </modifiers>
         <actions>
             <remodel type="2"/>
         </actions>
-        <weapon_stats min_damage="11" max_damage="15" attack_speed="1200" physical_accuracy="36" parry="36" magical_accuracy="18" attack_range="1500" hit_count="1"/>
+        <weapon_stats min_damage="19" max_damage="21" attack_speed="1200" physical_accuracy="137" parry="137" magical_accuracy="137" attack_range="1500" hit_count="1"/>
     </item_template>
     <item_template id="100250065" name="Old Dagger" desc="1776585" name_desc="dagger_d_start_pve_c0_a_3a" level="3" mask="6732" category="DAGGER" weapon_type="DAGGER_1H" attack_type="PHYSICAL" max_stack_count="1" item_type="NORMAL" quality="COMMON" price="1" race="ASMODIANS" rnd_count="0" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" bonus_apply="EQUIP" equipment_type="WEAPON" slot="3" max_enchant_bonus="0" option_slot_add_count="0" option_slot_max="0" enchant_type="PVE">
         <modifiers>
-            <add name="PHYSICAL_ATTACK" value="18"/>
-            <add name="PHYSICAL_ATTACK" value="8" bonus="true"/>
-            <add name="PHYSICAL_ACCURACY" value="9" bonus="true"/>
+            <add name="PHYSICAL_ATTACK" value="174"/>
+            <add name="PHYSICAL_ATTACK" value="15" bonus="true"/>
+            <add name="PHYSICAL_ACCURACY" value="23" bonus="true"/>
         </modifiers>
         <actions>
             <remodel type="2"/>
         </actions>
-        <weapon_stats min_damage="11" max_damage="15" attack_speed="1200" physical_accuracy="36" parry="36" magical_accuracy="18" attack_range="1500" hit_count="1"/>
+        <weapon_stats min_damage="19" max_damage="21" attack_speed="1200" physical_accuracy="137" parry="137" magical_accuracy="137" attack_range="1500" hit_count="1"/>
     </item_template>
     <item_template id="100250066" name="Black Opal Pirates' Dagger" desc="1777701" name_desc="cash_qshop_da_cash_pirate01_changeskin" level="1" mask="5704" category="DAGGER" weapon_type="DAGGER_1H" attack_type="PHYSICAL" max_stack_count="1" item_type="NORMAL" quality="COMMON" price="0" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" bonus_apply="EQUIP" equipment_type="WEAPON" slot="3" enchant_type="NONE">
         <actions>
@@ -103867,7 +103867,7 @@
         <actions>
             <remodel type="2"/>
         </actions>
-        <weapon_stats min_damage="11" max_damage="15" attack_speed="2200" physical_accuracy="36" parry="36" magical_accuracy="18" attack_range="2500" hit_count="1"/>
+        <weapon_stats min_damage="33" max_damage="40" attack_speed="2200" physical_accuracy="137" parry="137" magical_accuracy="137" attack_range="2500" hit_count="1"/>
     </item_template>
     <item_template id="100550065" name="Old Orb" desc="1776587" name_desc="orb_d_start_pve_c0_a_3a" level="3" mask="6732" category="ORB" weapon_type="ORB_2H" attack_type="MAGICAL_FIRE" max_stack_count="1" item_type="NORMAL" quality="COMMON" price="1" race="ASMODIANS" rnd_count="0" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" bonus_apply="EQUIP" equipment_type="WEAPON" slot="3" max_enchant_bonus="0" option_slot_add_count="0" option_slot_max="0" enchant_type="PVE">
         <modifiers>
@@ -103878,7 +103878,7 @@
         <actions>
             <remodel type="2"/>
         </actions>
-        <weapon_stats min_damage="11" max_damage="15" attack_speed="2200" physical_accuracy="36" parry="36" magical_accuracy="18" attack_range="2500" hit_count="1"/>
+        <weapon_stats min_damage="33" max_damage="40" attack_speed="2200" physical_accuracy="137" parry="137" magical_accuracy="137" attack_range="2500" hit_count="1"/>
     </item_template>
     <item_template id="100550066" name="Black Opal Pirates' Orb" desc="1777739" name_desc="cash_qshop_or_cash_pirate01_changeskin" level="1" mask="7752" category="ORB" weapon_type="ORB_2H" attack_type="MAGICAL_FIRE" max_stack_count="1" item_type="NORMAL" quality="COMMON" price="0" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" bonus_apply="EQUIP" equipment_type="WEAPON" slot="3" enchant_type="NONE">
         <actions>
@@ -129376,7 +129376,7 @@
         <actions>
             <remodel type="2"/>
         </actions>
-        <weapon_stats min_damage="11" max_damage="15" attack_speed="2200" physical_accuracy="36" parry="36" magical_accuracy="18" attack_range="15000" hit_count="1"/>
+        <weapon_stats min_damage="28" max_damage="31" attack_speed="2200" physical_accuracy="137" parry="137" magical_accuracy="137" attack_range="15000" hit_count="1"/>
     </item_template>
     <item_template id="100650065" name="Old Spellbook" desc="1776589" name_desc="book_d_start_pve_c0_a_3a" level="3" mask="6732" category="SPELLBOOK" weapon_type="BOOK_2H" attack_type="MAGICAL_WATER" max_stack_count="1" item_type="NORMAL" quality="COMMON" price="1" race="ASMODIANS" rnd_count="0" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" bonus_apply="EQUIP" equipment_type="WEAPON" slot="3" max_enchant_bonus="0" option_slot_add_count="0" option_slot_max="0" enchant_type="PVE">
         <modifiers>
@@ -129387,7 +129387,7 @@
         <actions>
             <remodel type="2"/>
         </actions>
-        <weapon_stats min_damage="11" max_damage="15" attack_speed="2200" physical_accuracy="36" parry="36" magical_accuracy="18" attack_range="15000" hit_count="1"/>
+        <weapon_stats min_damage="28" max_damage="31" attack_speed="2200" physical_accuracy="137" parry="137" magical_accuracy="137" attack_range="15000" hit_count="1"/>
     </item_template>
     <item_template id="100650066" name="Black Opal Pirates' Spellbook" desc="1777775" name_desc="cash_qshop_bo_cash_pirate01_changeskin" level="1" mask="7752" category="SPELLBOOK" weapon_type="BOOK_2H" attack_type="MAGICAL_WATER" max_stack_count="1" item_type="NORMAL" quality="COMMON" price="0" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" bonus_apply="EQUIP" equipment_type="WEAPON" slot="3" enchant_type="NONE">
         <actions>
@@ -154044,25 +154044,25 @@
     </item_template>
     <item_template id="100950064" name="Old Greatsword" desc="1776565" name_desc="2hsword_l_start_pve_c0_a_3a" level="3" mask="6732" category="SWORD" weapon_type="SWORD_2H" attack_type="PHYSICAL" max_stack_count="1" item_type="NORMAL" quality="COMMON" price="1" race="ELYOS" rnd_count="0" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" bonus_apply="EQUIP" equipment_type="WEAPON" slot="3" max_enchant_bonus="0" option_slot_add_count="0" option_slot_max="0" enchant_type="PVE">
         <modifiers>
-            <add name="PHYSICAL_ATTACK" value="18"/>
-            <add name="PHYSICAL_ATTACK" value="8" bonus="true"/>
-            <add name="PHYSICAL_ACCURACY" value="9" bonus="true"/>
+            <add name="PHYSICAL_ATTACK" value="174"/>
+            <add name="PHYSICAL_ATTACK" value="15" bonus="true"/>
+            <add name="PHYSICAL_ACCURACY" value="23" bonus="true"/>
         </modifiers>
         <actions>
             <remodel type="2"/>
         </actions>
-        <weapon_stats min_damage="11" max_damage="15" attack_speed="2400" physical_accuracy="36" parry="36" magical_accuracy="18" attack_range="2000" hit_count="3"/>
+        <weapon_stats min_damage="54" max_damage="57" attack_speed="2400" physical_accuracy="137" parry="137" magical_accuracy="137" attack_range="2000" hit_count="3"/>
     </item_template>
     <item_template id="100950065" name="Old Greatsword" desc="1776591" name_desc="2hsword_d_start_pve_c0_a_3a" level="3" mask="6732" category="SWORD" weapon_type="SWORD_2H" attack_type="PHYSICAL" max_stack_count="1" item_type="NORMAL" quality="COMMON" price="1" race="ASMODIANS" rnd_count="0" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" bonus_apply="EQUIP" equipment_type="WEAPON" slot="3" max_enchant_bonus="0" option_slot_add_count="0" option_slot_max="0" enchant_type="PVE">
         <modifiers>
-            <add name="PHYSICAL_ATTACK" value="18"/>
-            <add name="PHYSICAL_ATTACK" value="8" bonus="true"/>
-            <add name="PHYSICAL_ACCURACY" value="9" bonus="true"/>
+            <add name="PHYSICAL_ATTACK" value="174"/>
+            <add name="PHYSICAL_ATTACK" value="15" bonus="true"/>
+            <add name="PHYSICAL_ACCURACY" value="23" bonus="true"/>
         </modifiers>
         <actions>
             <remodel type="2"/>
         </actions>
-        <weapon_stats min_damage="11" max_damage="15" attack_speed="2400" physical_accuracy="36" parry="36" magical_accuracy="18" attack_range="2000" hit_count="3"/>
+        <weapon_stats min_damage="54" max_damage="57" attack_speed="2400" physical_accuracy="137" parry="137" magical_accuracy="137" attack_range="2000" hit_count="3"/>
     </item_template>
     <item_template id="100950066" name="Black Opal Pirates' Greatsword" desc="1777809" name_desc="cash_qshop_ts_cash_pirate01_changeskin" level="1" mask="7752" category="GREATSWORD" weapon_type="SWORD_2H" attack_type="PHYSICAL" max_stack_count="1" item_type="NORMAL" quality="COMMON" price="0" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" bonus_apply="EQUIP" equipment_type="WEAPON" slot="3" enchant_type="NONE">
         <actions>
@@ -177723,25 +177723,25 @@
     </item_template>
     <item_template id="101350064" name="Old Polearm" desc="1776567" name_desc="polearm_l_start_pve_c0_a_3a" level="3" mask="6732" category="POLEARM" weapon_type="POLEARM_2H" attack_type="PHYSICAL" max_stack_count="1" item_type="NORMAL" quality="COMMON" price="1" race="ELYOS" rnd_count="0" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" bonus_apply="EQUIP" equipment_type="WEAPON" slot="3" max_enchant_bonus="0" option_slot_add_count="0" option_slot_max="0" enchant_type="PVE">
         <modifiers>
-            <add name="PHYSICAL_ATTACK" value="18"/>
-            <add name="PHYSICAL_ATTACK" value="8" bonus="true"/>
-            <add name="PHYSICAL_ACCURACY" value="9" bonus="true"/>
+            <add name="PHYSICAL_ATTACK" value="174"/>
+            <add name="PHYSICAL_ATTACK" value="15" bonus="true"/>
+            <add name="PHYSICAL_ACCURACY" value="23" bonus="true"/>
         </modifiers>
         <actions>
             <remodel type="2"/>
         </actions>
-        <weapon_stats min_damage="11" max_damage="15" attack_speed="2800" physical_accuracy="36" parry="36" magical_accuracy="18" attack_range="2500" hit_count="4"/>
+        <weapon_stats min_damage="42" max_damage="79" attack_speed="2800" physical_accuracy="137" parry="137" magical_accuracy="137" attack_range="2500" hit_count="4"/>
     </item_template>
     <item_template id="101350065" name="Old Polearm" desc="1776593" name_desc="polearm_d_start_pve_c0_a_3a" level="3" mask="6732" category="POLEARM" weapon_type="POLEARM_2H" attack_type="PHYSICAL" max_stack_count="1" item_type="NORMAL" quality="COMMON" price="1" race="ASMODIANS" rnd_count="0" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" bonus_apply="EQUIP" equipment_type="WEAPON" slot="3" max_enchant_bonus="0" option_slot_add_count="0" option_slot_max="0" enchant_type="PVE">
         <modifiers>
-            <add name="PHYSICAL_ATTACK" value="18"/>
-            <add name="PHYSICAL_ATTACK" value="8" bonus="true"/>
-            <add name="PHYSICAL_ACCURACY" value="9" bonus="true"/>
+            <add name="PHYSICAL_ATTACK" value="174"/>
+            <add name="PHYSICAL_ATTACK" value="15" bonus="true"/>
+            <add name="PHYSICAL_ACCURACY" value="23" bonus="true"/>
         </modifiers>
         <actions>
             <remodel type="2"/>
         </actions>
-        <weapon_stats min_damage="11" max_damage="15" attack_speed="2800" physical_accuracy="36" parry="36" magical_accuracy="18" attack_range="2500" hit_count="4"/>
+        <weapon_stats min_damage="42" max_damage="79" attack_speed="2800" physical_accuracy="137" parry="137" magical_accuracy="137" attack_range="2500" hit_count="4"/>
     </item_template>
     <item_template id="101350066" name="Black Opal Pirates' Polearm" desc="1777843" name_desc="cash_qshop_pa_cash_pirate01_changeskin" level="1" mask="7752" category="POLEARM" weapon_type="POLEARM_2H" attack_type="PHYSICAL" max_stack_count="1" item_type="NORMAL" quality="COMMON" price="0" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" bonus_apply="EQUIP" equipment_type="WEAPON" slot="3" enchant_type="NONE">
         <actions>
@@ -202748,25 +202748,25 @@
     </item_template>
     <item_template id="101550064" name="Warrior's Staff" desc="1776569" name_desc="staff_l_start_pve_c0_a_3a" level="3" mask="6732" category="STAFF" weapon_type="STAFF_2H" attack_type="PHYSICAL" max_stack_count="1" item_type="NORMAL" quality="COMMON" price="1" race="ELYOS" rnd_count="0" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" bonus_apply="EQUIP" equipment_type="WEAPON" slot="3" max_enchant_bonus="0" option_slot_add_count="0" option_slot_max="0" enchant_type="PVE">
         <modifiers>
-            <add name="PHYSICAL_ATTACK" value="18"/>
-            <add name="PHYSICAL_ATTACK" value="8" bonus="true"/>
-            <add name="PHYSICAL_ACCURACY" value="9" bonus="true"/>
+            <add name="PHYSICAL_ATTACK" value="174"/>
+            <add name="PHYSICAL_ATTACK" value="15" bonus="true"/>
+            <add name="PHYSICAL_ACCURACY" value="23" bonus="true"/>
         </modifiers>
         <actions>
             <remodel type="2"/>
         </actions>
-        <weapon_stats min_damage="11" max_damage="15" attack_speed="2000" physical_accuracy="36" parry="36" magical_accuracy="18" attack_range="2000" hit_count="3"/>
+        <weapon_stats min_damage="34" max_damage="52" attack_speed="2000" physical_accuracy="137" parry="137" magical_accuracy="137" attack_range="2000" hit_count="3"/>
     </item_template>
     <item_template id="101550065" name="Warrior's Staff" desc="1776595" name_desc="staff_d_start_pve_c0_a_3a" level="3" mask="6732" category="STAFF" weapon_type="STAFF_2H" attack_type="PHYSICAL" max_stack_count="1" item_type="NORMAL" quality="COMMON" price="1" race="ASMODIANS" rnd_count="0" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" bonus_apply="EQUIP" equipment_type="WEAPON" slot="3" max_enchant_bonus="0" option_slot_add_count="0" option_slot_max="0" enchant_type="PVE">
         <modifiers>
-            <add name="PHYSICAL_ATTACK" value="18"/>
-            <add name="PHYSICAL_ATTACK" value="8" bonus="true"/>
-            <add name="PHYSICAL_ACCURACY" value="9" bonus="true"/>
+            <add name="PHYSICAL_ATTACK" value="174"/>
+            <add name="PHYSICAL_ATTACK" value="15" bonus="true"/>
+            <add name="PHYSICAL_ACCURACY" value="23" bonus="true"/>
         </modifiers>
         <actions>
             <remodel type="2"/>
         </actions>
-        <weapon_stats min_damage="11" max_damage="15" attack_speed="2000" physical_accuracy="36" parry="36" magical_accuracy="18" attack_range="2000" hit_count="3"/>
+        <weapon_stats min_damage="34" max_damage="52" attack_speed="2000" physical_accuracy="137" parry="137" magical_accuracy="137" attack_range="2000" hit_count="3"/>
     </item_template>
     <item_template id="101550066" name="Black Opal Pirates' Staff" desc="1777881" name_desc="cash_qshop_st_cash_pirate01_changeskin" level="1" mask="7752" category="STAFF" weapon_type="STAFF_2H" attack_type="PHYSICAL" max_stack_count="1" item_type="NORMAL" quality="COMMON" price="0" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" bonus_apply="EQUIP" equipment_type="WEAPON" slot="3" enchant_type="NONE">
         <actions>
@@ -226667,25 +226667,25 @@
     </item_template>
     <item_template id="101750064" name="Old Bow" desc="1776571" name_desc="bow_l_start_pve_c0_a_3a" level="3" mask="6732" category="BOW" weapon_type="BOW" attack_type="PHYSICAL" max_stack_count="1" item_type="NORMAL" quality="COMMON" price="1" race="ELYOS" rnd_count="0" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" bonus_apply="EQUIP" equipment_type="WEAPON" slot="3" max_enchant_bonus="0" option_slot_add_count="0" option_slot_max="0" enchant_type="PVE">
         <modifiers>
-            <add name="PHYSICAL_ATTACK" value="18"/>
-            <add name="PHYSICAL_ATTACK" value="8" bonus="true"/>
-            <add name="PHYSICAL_ACCURACY" value="9" bonus="true"/>
+            <add name="PHYSICAL_ATTACK" value="174"/>
+            <add name="PHYSICAL_ATTACK" value="15" bonus="true"/>
+            <add name="PHYSICAL_ACCURACY" value="23" bonus="true"/>
         </modifiers>
         <actions>
             <remodel type="2"/>
         </actions>
-        <weapon_stats min_damage="11" max_damage="15" attack_speed="2400" physical_accuracy="36" parry="36" magical_accuracy="18" attack_range="25000" hit_count="1"/>
+        <weapon_stats min_damage="40" max_damage="55" attack_speed="2400" physical_accuracy="137" parry="137" magical_accuracy="137" attack_range="25000" hit_count="1"/>
     </item_template>
     <item_template id="101750065" name="Old Bow" desc="1776597" name_desc="bow_d_start_pve_c0_a_3a" level="3" mask="6732" category="BOW" weapon_type="BOW" attack_type="PHYSICAL" max_stack_count="1" item_type="NORMAL" quality="COMMON" price="1" race="ASMODIANS" rnd_count="0" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" bonus_apply="EQUIP" equipment_type="WEAPON" slot="3" max_enchant_bonus="0" option_slot_add_count="0" option_slot_max="0" enchant_type="PVE">
         <modifiers>
-            <add name="PHYSICAL_ATTACK" value="18"/>
-            <add name="PHYSICAL_ATTACK" value="8" bonus="true"/>
-            <add name="PHYSICAL_ACCURACY" value="9" bonus="true"/>
+            <add name="PHYSICAL_ATTACK" value="174"/>
+            <add name="PHYSICAL_ATTACK" value="15" bonus="true"/>
+            <add name="PHYSICAL_ACCURACY" value="23" bonus="true"/>
         </modifiers>
         <actions>
             <remodel type="2"/>
         </actions>
-        <weapon_stats min_damage="11" max_damage="15" attack_speed="2400" physical_accuracy="36" parry="36" magical_accuracy="18" attack_range="25000" hit_count="1"/>
+        <weapon_stats min_damage="40" max_damage="55" attack_speed="2400" physical_accuracy="137" parry="137" magical_accuracy="137" attack_range="25000" hit_count="1"/>
     </item_template>
     <item_template id="101750066" name="Black Opal Pirates' Bow" desc="1777915" name_desc="cash_qshop_bw_cash_pirate01_changeskin" level="1" mask="7752" category="BOW" weapon_type="BOW" attack_type="PHYSICAL" max_stack_count="1" item_type="NORMAL" quality="COMMON" price="0" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" bonus_apply="EQUIP" equipment_type="WEAPON" slot="3" enchant_type="NONE">
         <actions>
@@ -248425,7 +248425,7 @@
         <actions>
             <remodel type="2"/>
         </actions>
-        <weapon_stats min_damage="11" max_damage="15" attack_speed="1800" physical_accuracy="36" parry="36" magical_accuracy="18" attack_range="20000" hit_count="1"/>
+        <weapon_stats min_damage="28" max_damage="31" attack_speed="1800" physical_accuracy="137" parry="137" magical_accuracy="137" attack_range="20000" hit_count="1"/>
     </item_template>
     <item_template id="101850065" name="Old Aether Revolver" desc="1776599" name_desc="gun_d_start_pve_c0_a_3a" level="3" mask="6732" category="GUN" weapon_type="GUN_1H" attack_type="MAGICAL_FIRE" max_stack_count="1" item_type="NORMAL" quality="COMMON" price="1" race="ASMODIANS" rnd_count="0" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" bonus_apply="EQUIP" equipment_type="WEAPON" slot="3" max_enchant_bonus="0" option_slot_add_count="0" option_slot_max="0" enchant_type="PVE">
         <modifiers>
@@ -248436,7 +248436,7 @@
         <actions>
             <remodel type="2"/>
         </actions>
-        <weapon_stats min_damage="11" max_damage="15" attack_speed="1800" physical_accuracy="36" parry="36" magical_accuracy="18" attack_range="20000" hit_count="1"/>
+        <weapon_stats min_damage="28" max_damage="31" attack_speed="1800" physical_accuracy="137" parry="137" magical_accuracy="137" attack_range="20000" hit_count="1"/>
     </item_template>
     <item_template id="101850066" name="Black Opal Pirates' Aether Revolver" desc="1777513" name_desc="cash_qshop_gu_cash_pirate01_changeskin" level="1" mask="5704" category="GUN" weapon_type="GUN_1H" attack_type="MAGICAL_FIRE" max_stack_count="1" item_type="NORMAL" quality="COMMON" price="0" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" bonus_apply="EQUIP" equipment_type="WEAPON" slot="3" enchant_type="NONE">
         <actions>
@@ -269661,7 +269661,7 @@
         <actions>
             <remodel type="2"/>
         </actions>
-        <weapon_stats min_damage="11" max_damage="15" attack_speed="2800" physical_accuracy="36" parry="36" magical_accuracy="18" attack_range="25000" hit_count="1"/>
+        <weapon_stats min_damage="35" max_damage="58" attack_speed="2800" physical_accuracy="137" parry="137" magical_accuracy="137" attack_range="25000" hit_count="1"/>
     </item_template>
     <item_template id="101950065" name="Old Aether Cannon" desc="1776601" name_desc="cannon_d_start_pve_c0_a_3a" level="3" mask="6732" category="CANNON" weapon_type="CANNON_2H" attack_type="MAGICAL_FIRE" max_stack_count="1" item_type="NORMAL" quality="COMMON" price="1" race="ASMODIANS" rnd_count="0" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" bonus_apply="EQUIP" equipment_type="WEAPON" slot="3" max_enchant_bonus="0" option_slot_add_count="0" option_slot_max="0" enchant_type="PVE">
         <modifiers>
@@ -269672,7 +269672,7 @@
         <actions>
             <remodel type="2"/>
         </actions>
-        <weapon_stats min_damage="11" max_damage="15" attack_speed="2800" physical_accuracy="36" parry="36" magical_accuracy="18" attack_range="25000" hit_count="1"/>
+        <weapon_stats min_damage="35" max_damage="58" attack_speed="2800" physical_accuracy="137" parry="137" magical_accuracy="137" attack_range="25000" hit_count="1"/>
     </item_template>
     <item_template id="101950066" name="Black Opal Pirates' Aether Cannon" desc="1777553" name_desc="cash_qshop_ca_cash_pirate01_changeskin" level="1" mask="7752" category="CANNON" weapon_type="CANNON_2H" attack_type="MAGICAL_FIRE" max_stack_count="1" item_type="NORMAL" quality="COMMON" price="0" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" bonus_apply="EQUIP" equipment_type="WEAPON" slot="3" enchant_type="NONE">
         <actions>
@@ -291661,7 +291661,7 @@
         <actions>
             <remodel type="2"/>
         </actions>
-        <weapon_stats min_damage="11" max_damage="15" attack_speed="2400" physical_accuracy="36" parry="36" magical_accuracy="18" attack_range="25000" hit_count="1"/>
+        <weapon_stats min_damage="38" max_damage="42" attack_speed="2400" physical_accuracy="137" parry="137" magical_accuracy="137" attack_range="25000" hit_count="1"/>
     </item_template>
     <item_template id="102050065" name="Old Stringed Instrument" desc="1776603" name_desc="harp_d_start_pve_c0_a_3a" level="3" mask="6732" category="HARP" weapon_type="HARP_2H" attack_type="MAGICAL_WATER" max_stack_count="1" item_type="NORMAL" quality="COMMON" price="1" race="ASMODIANS" rnd_count="0" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" bonus_apply="EQUIP" equipment_type="WEAPON" slot="3" max_enchant_bonus="0" option_slot_add_count="0" option_slot_max="0" enchant_type="PVE">
         <modifiers>
@@ -291672,7 +291672,7 @@
         <actions>
             <remodel type="2"/>
         </actions>
-        <weapon_stats min_damage="11" max_damage="15" attack_speed="2400" physical_accuracy="36" parry="36" magical_accuracy="18" attack_range="25000" hit_count="1"/>
+        <weapon_stats min_damage="38" max_damage="42" attack_speed="2400" physical_accuracy="137" parry="137" magical_accuracy="137" attack_range="25000" hit_count="1"/>
     </item_template>
     <item_template id="102050066" name="Black Opal Pirates' Stringed Instrument" desc="1777583" name_desc="cash_qshop_ha_cash_pirate01_changeskin" level="1" mask="7752" category="HARP" weapon_type="HARP_2H" attack_type="MAGICAL_WATER" max_stack_count="1" item_type="NORMAL" quality="COMMON" price="0" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" bonus_apply="EQUIP" equipment_type="WEAPON" slot="3" enchant_type="NONE">
         <actions>
@@ -313068,7 +313068,7 @@
         <actions>
             <remodel type="2"/>
         </actions>
-        <weapon_stats min_damage="11" max_damage="15" attack_speed="2400" physical_accuracy="36" parry="36" magical_accuracy="18" attack_range="2000" hit_count="1"/>
+        <weapon_stats min_damage="39" max_damage="40" attack_speed="2400" physical_accuracy="137" parry="137" magical_accuracy="137" attack_range="2000" hit_count="1"/>
     </item_template>
     <item_template id="102150065" name="Old Aether Key" desc="1776605" name_desc="keyblade_d_start_pve_c0_a_3a" level="3" mask="6732" category="KEYBLADE" weapon_type="KEYBLADE_2H" attack_type="MAGICAL_EARTH" max_stack_count="1" item_type="NORMAL" quality="COMMON" price="1" race="ASMODIANS" rnd_count="0" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" robot_id="2500002" bonus_apply="EQUIP" equipment_type="WEAPON" slot="3" max_enchant_bonus="0" option_slot_add_count="0" option_slot_max="0" enchant_type="PVE">
         <modifiers>
@@ -313079,7 +313079,7 @@
         <actions>
             <remodel type="2"/>
         </actions>
-        <weapon_stats min_damage="11" max_damage="15" attack_speed="2400" physical_accuracy="36" parry="36" magical_accuracy="18" attack_range="2000" hit_count="1"/>
+        <weapon_stats min_damage="39" max_damage="40" attack_speed="2400" physical_accuracy="137" parry="137" magical_accuracy="137" attack_range="2000" hit_count="1"/>
     </item_template>
     <item_template id="102150066" name="Black Opal Pirates' Aether Key" desc="1777619" name_desc="cash_qshop_kb_pirate01a_changeskin" level="1" mask="7752" category="KEYBLADE" weapon_type="KEYBLADE_2H" attack_type="MAGICAL_EARTH" max_stack_count="1" item_type="NORMAL" quality="COMMON" price="0" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" robot_id="2500062" bonus_apply="EQUIP" equipment_type="WEAPON" slot="3" enchant_type="NONE">
         <actions>
@@ -317532,25 +317532,25 @@
     </item_template>
     <item_template id="102220102" name="Old Paint Rings" desc="4003737" name_desc="spray_l_start_pve_c0_a_3a" level="3" mask="6732" category="SPRAY" weapon_type="SPRAY_2H" attack_type="PHYSICAL" max_stack_count="1" item_type="NORMAL" quality="COMMON" price="1" race="ELYOS" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" bonus_apply="EQUIP" equipment_type="WEAPON" slot="3" max_enchant_bonus="0" option_slot_add_count="0" option_slot_max="0" enchant_type="PVE">
         <modifiers>
-            <add name="PHYSICAL_ATTACK" value="18"/>
-            <add name="PHYSICAL_ATTACK" value="8" bonus="true"/>
-            <add name="PHYSICAL_ACCURACY" value="9" bonus="true"/>
+            <add name="PHYSICAL_ATTACK" value="174"/>
+            <add name="PHYSICAL_ATTACK" value="15" bonus="true"/>
+            <add name="PHYSICAL_ACCURACY" value="23" bonus="true"/>
         </modifiers>
         <actions>
             <remodel type="2"/>
         </actions>
-        <weapon_stats min_damage="11" max_damage="15" attack_speed="2000" physical_accuracy="36" parry="36" magical_accuracy="18" attack_range="15000" hit_count="1"/>
+        <weapon_stats min_damage="30" max_damage="36" attack_speed="2000" physical_accuracy="137" parry="137" magical_accuracy="137" attack_range="15000" hit_count="1"/>
     </item_template>
     <item_template id="102220103" name="Old Paint Rings" desc="4003739" name_desc="spray_d_start_pve_c0_a_3a" level="3" mask="6732" category="SPRAY" weapon_type="SPRAY_2H" attack_type="PHYSICAL" max_stack_count="1" item_type="NORMAL" quality="COMMON" price="1" race="ASMODIANS" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" bonus_apply="EQUIP" equipment_type="WEAPON" slot="3" max_enchant_bonus="0" option_slot_add_count="0" option_slot_max="0" enchant_type="PVE">
         <modifiers>
-            <add name="PHYSICAL_ATTACK" value="18"/>
-            <add name="PHYSICAL_ATTACK" value="8" bonus="true"/>
-            <add name="PHYSICAL_ACCURACY" value="9" bonus="true"/>
+            <add name="PHYSICAL_ATTACK" value="174"/>
+            <add name="PHYSICAL_ATTACK" value="15" bonus="true"/>
+            <add name="PHYSICAL_ACCURACY" value="23" bonus="true"/>
         </modifiers>
         <actions>
             <remodel type="2"/>
         </actions>
-        <weapon_stats min_damage="11" max_damage="15" attack_speed="2000" physical_accuracy="36" parry="36" magical_accuracy="18" attack_range="15000" hit_count="1"/>
+        <weapon_stats min_damage="30" max_damage="36" attack_speed="2000" physical_accuracy="137" parry="137" magical_accuracy="137" attack_range="15000" hit_count="1"/>
     </item_template>
     <item_template id="102220104" name="Daeva Apprentice’s Paint Rings" desc="4003741" name_desc="spray_quest_pve_a0_a_5a" level="5" mask="6732" category="SPRAY" weapon_type="SPRAY_2H" attack_type="PHYSICAL" max_stack_count="1" item_type="NORMAL" quality="ANCIENT" price="1" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" bonus_apply="EQUIP" equipment_type="WEAPON" slot="3" max_enchant_bonus="0" option_slot_add_count="0" option_slot_max="0" enchant_type="PVE" temp_exchange_time="10">
         <modifiers>

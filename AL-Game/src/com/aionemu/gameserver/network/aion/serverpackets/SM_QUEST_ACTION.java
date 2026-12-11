@@ -31,13 +31,21 @@ public class SM_QUEST_ACTION extends AionServerPacket {
 	protected int questId;
 	private int status;
 	private int step;
+	private int completeCount;
 	protected int action;
 	private int timer;
 	private int sharerId;
 	@SuppressWarnings("unused")
 	private boolean unk;
 
-	SM_QUEST_ACTION() {
+	private void initializeAction(int action, int questId) {
+		this.action = action;
+		this.questId = questId;
+		QuestTemplate questTemplate = DataManager.QUEST_DATA.getQuestById(questId);
+		if (questTemplate != null && questTemplate.getExtraCategory() != QuestExtraCategory.NONE) {
+			// These quests use a different UI. Skip the packet before it is queued.
+			setOpcode(-1);
+		}
 	}
 
 	/**
@@ -48,8 +56,7 @@ public class SM_QUEST_ACTION extends AionServerPacket {
 	 * @param step
 	 */
 	public SM_QUEST_ACTION(int questId, int status, int step) {
-		this.action = 1;
-		this.questId = questId;
+		initializeAction(1, questId);
 		this.status = status;
 		this.step = step;
 	}
@@ -62,10 +69,14 @@ public class SM_QUEST_ACTION extends AionServerPacket {
 	 * @param step
 	 */
 	public SM_QUEST_ACTION(int questId, QuestStatus status, int step) {
-		this.action = 2;
-		this.questId = questId;
+		this(questId, status, step, 0);
+	}
+
+	public SM_QUEST_ACTION(int questId, QuestStatus status, int step, int completeCount) {
+		initializeAction(2, questId);
 		this.status = status.value();
 		this.step = step;
+		this.completeCount = completeCount;
 	}
 
 	/**
@@ -74,8 +85,7 @@ public class SM_QUEST_ACTION extends AionServerPacket {
 	 * @param questId
 	 */
 	public SM_QUEST_ACTION(int questId) {
-		this.action = 3;
-		this.questId = questId;
+		initializeAction(3, questId);
 	}
 
 	/**
@@ -85,15 +95,13 @@ public class SM_QUEST_ACTION extends AionServerPacket {
 	 * @param timer
 	 */
 	public SM_QUEST_ACTION(int questId, int timer) {
-		this.action = 4;
-		this.questId = questId;
+		initializeAction(4, questId);
 		this.timer = timer;
 		this.step = 0;
 	}
 
 	public SM_QUEST_ACTION(int questId, int sharerId, boolean unk) {
-		this.action = 5;
-		this.questId = questId;
+		initializeAction(5, questId);
 		this.sharerId = sharerId;
 		this.unk = unk;
 	}
@@ -106,8 +114,7 @@ public class SM_QUEST_ACTION extends AionServerPacket {
 	 * @param timer
 	 */
 	public SM_QUEST_ACTION(int questId, boolean fake) {
-		this.action = 6;
-		this.questId = questId;
+		initializeAction(6, questId);
 		this.timer = 0;
 		this.step = 0;
 	}
@@ -118,10 +125,6 @@ public class SM_QUEST_ACTION extends AionServerPacket {
 	 */
 	@Override
 	protected void writeImpl(AionConnection con) {
-		QuestTemplate questTemplate = DataManager.QUEST_DATA.getQuestById(questId);
-		if (questTemplate != null && questTemplate.getExtraCategory() != QuestExtraCategory.NONE) {
-			return;
-		}
 		writeC(action);
 		writeD(questId);
 		switch (action) {
@@ -136,7 +139,8 @@ public class SM_QUEST_ACTION extends AionServerPacket {
 				writeC(status);// quest status goes by ENUM value
 				writeC(0x0);
 				writeD(step);// current quest step
-				writeH(0);
+				writeC(completeCount);
+				writeC(0);
 				break;
 			case 3:
 				writeD(0);

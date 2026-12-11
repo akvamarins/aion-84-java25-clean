@@ -243,8 +243,12 @@ public abstract class AionServerPacket extends BaseServerPacket {
 	}
 
 	protected void writeNameId(int nameId) {
-		writeH(0x24);
-		writeD(nameId);
+		// The client reads a zero-terminated UTF-16 string before the next field.
+		// An empty name lets it use the item template's name.
+		if (nameId > 0 && (nameId & 0xFFFF) != 0 && (nameId >>> 16) != 0) {
+			writeH(0x24);
+			writeD(nameId);
+		}
 		writeH(0x00);
 	}
 }

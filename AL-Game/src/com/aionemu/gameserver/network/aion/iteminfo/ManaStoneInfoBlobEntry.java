@@ -38,6 +38,8 @@ import com.aionemu.gameserver.network.aion.iteminfo.ItemInfoBlob.ItemBlobType;
  * @reworked Himiko and FrozenKiller
  */
 public class ManaStoneInfoBlobEntry extends ItemBlobEntry {
+	private static final int CLIENT_SIZE = 261;
+	private static final int RESERVED_TAIL_SIZE = 13;
 
 	ManaStoneInfoBlobEntry() {
 		super(ItemBlobType.MANA_SOCKETS);
@@ -94,6 +96,8 @@ public class ManaStoneInfoBlobEntry extends ItemBlobEntry {
 		writeRandomBonus(buf); // TODO
 		writeD(buf, item.getItemSkinTemplate().getTemplateId());
 		writeGrind(buf);
+		// The 8.6 reader consumes these bytes before reading the next item-info tag.
+		skip(buf, RESERVED_TAIL_SIZE);
 	}
 
     private void writeGrind(ByteBuffer buf) {
@@ -316,6 +320,6 @@ public class ManaStoneInfoBlobEntry extends ItemBlobEntry {
 
 	@Override
 	public int getSize() {
-		return 248; // 7.5
+		return CLIENT_SIZE;
 	}
 }

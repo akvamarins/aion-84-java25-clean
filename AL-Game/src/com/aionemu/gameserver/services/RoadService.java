@@ -44,6 +44,10 @@ public class RoadService {
 	private RoadService() {
 		GameServer.log.info("[RoadService] started ..");
 		for (RoadTemplate rt : DataManager.ROAD_DATA.getRoadTemplates()) {
+			if (!DataManager.WORLD_MAPS_DATA.isClientAvailable(rt.getMap())
+					|| !DataManager.WORLD_MAPS_DATA.isClientAvailable(rt.getRoadExit().getMap())) {
+				continue;
+			}
 			for (Integer instanceId : World.getInstance().getWorldMap(rt.getMap()).getAvailableInstanceIds()) {
 				Road r = new Road(rt, instanceId);
 				r.spawn();

@@ -102,6 +102,8 @@ public class _60005SpecialMission extends QuestHandler {
 				}
 			} else if (targetId == 820001) {
 				switch (action) {
+				case USE_OBJECT:
+					return qs.getQuestVarById(0) == 3 && sendQuestDialog(env, 2034);
 				case QUEST_SELECT:
 					return sendQuestDialog(env, 2034);
 				case SELECT_ACTION_2035:

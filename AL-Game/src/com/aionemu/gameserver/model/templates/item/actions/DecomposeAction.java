@@ -141,12 +141,15 @@ public class DecomposeAction extends AbstractItemAction {
 		// Extracts all Items of the specified ItemId
 		List<ExtractedItemsCollection> itemsCollections = DataManager.DECOMPOSABLE_ITEMS_DATA.getInfoByItemId(parentItem.getItemId());
 
-		// Filters only Items that are suitable for Player Level
-		Collection<ExtractedItemsCollection> levelSuitableItems = filterItemsByLevel(player, itemsCollections);
+		Collection<ExtractedItemsCollection> eligibleCollections = filterEligibleCollections(player, itemsCollections);
+		if (eligibleCollections.isEmpty()) {
+			PacketSendUtility.sendPacket(player, SM_SYSTEM_MESSAGE.STR_DECOMPOSE_ITEM_INVALID_STANCE(parentItem.getNameId()));
+			return;
+		}
 
 		// Select only 1 Item based on Chance Attributes
-		final ExtractedItemsCollection selectedCollection = selectItemByChance(levelSuitableItems);
-		final ExtractedItemsCollection selectedCollections = selectItemByChance(levelSuitableItems);
+		final ExtractedItemsCollection selectedCollection = selectItemByChance(eligibleCollections);
+		final ExtractedItemsCollection selectedCollections = selectItemByChance(eligibleCollections);
 
 		PacketSendUtility.broadcastPacketAndReceive(player, new SM_ITEM_USAGE_ANIMATION(player.getObjectId(), 0, parentItem.getObjectId(), parentItem.getItemId(), USAGE_DELAY, 0));
 
@@ -568,34 +571,12 @@ public class DecomposeAction extends AbstractItemAction {
 				return true;
 			}
 
-			private boolean canAcquire(Player player, ResultedItem resultItem) {
-				Race race = resultItem.getRace();
-				if (race != Race.PC_ALL && !race.equals(player.getRace())) {
-					return false;
-				}
-				PlayerClass playerClass = resultItem.getPlayerClass();
-
-				if (!playerClass.equals(PlayerClass.ALL) && !playerClass.equals(player.getPlayerClass())) {
-					return false;
-				}
-				return true;
-			}
-
-			private boolean canAcquire(Player player, RandomItem randomItem) {
-				Race race = randomItem.getRace();
-				if (race != Race.PC_ALL && !race.equals(player.getRace())) {
-					return false;
-				}
-				PlayerClass playerClass = randomItem.getPlayerClass();
-
-				if (!playerClass.equals(PlayerClass.ALL) && !playerClass.equals(player.getPlayerClass())) {
-					return false;
-				}
-				return true;
-			}
-
 			boolean postValidate(Player player, Item parentItem) {
 				if (!canAct(player, parentItem, targetItem)) {
+					return false;
+				}
+				if (!hasEligibleReward(player, selectedCollection)) {
+					PacketSendUtility.sendPacket(player, SM_SYSTEM_MESSAGE.STR_DECOMPOSE_ITEM_INVALID_STANCE(parentItem.getNameId()));
 					return false;
 				}
 				Storage inventory = player.getInventory();
@@ -616,19 +597,30 @@ public class DecomposeAction extends AbstractItemAction {
 					PacketSendUtility.sendPacket(player, SM_SYSTEM_MESSAGE.STR_DECOMPOSE_ITEM_NO_TARGET_ITEM);
 					return false;
 				}
-				if (selectedCollection.getItems().isEmpty() && selectedCollection.getRandomItems().isEmpty()) {
-					PacketSendUtility.sendPacket(player, SM_SYSTEM_MESSAGE.STR_DECOMPOSE_ITEM_FAILED(parentItem.getNameId()));
-					return false;
-				}
 				return true;
 			}
 		}, USAGE_DELAY));
 	}
 
-	/**
-	 * Add to result collection only items witch suits player's level
-	 */
-	private Collection<ExtractedItemsCollection> filterItemsByLevel(Player player, List<ExtractedItemsCollection> itemsCollections) {
+	private boolean canAcquire(Player player, ResultedItem item) {
+		return canAcquire(player, item.getRace(), item.getPlayerClass());
+	}
+
+	private boolean canAcquire(Player player, RandomItem item) {
+		return canAcquire(player, item.getRace(), item.getPlayerClass());
+	}
+
+	private boolean canAcquire(Player player, Race race, PlayerClass playerClass) {
+		return (race == Race.PC_ALL || race == player.getRace())
+			&& (playerClass == PlayerClass.ALL || playerClass == player.getPlayerClass());
+	}
+
+	private boolean hasEligibleReward(Player player, ExtractedItemsCollection collection) {
+		return collection.getItems().stream().anyMatch(item -> canAcquire(player, item))
+			|| collection.getRandomItems().stream().anyMatch(item -> canAcquire(player, item));
+	}
+
+	private Collection<ExtractedItemsCollection> filterEligibleCollections(Player player, List<ExtractedItemsCollection> itemsCollections) {
 		int playerLevel = player.getLevel();
 		Collection<ExtractedItemsCollection> result = new ArrayList<ExtractedItemsCollection>();
 		for (ExtractedItemsCollection collection : itemsCollections) {
@@ -638,7 +630,9 @@ public class DecomposeAction extends AbstractItemAction {
 			if (collection.getMaxLevel() > 0 && collection.getMaxLevel() < playerLevel) {
 				continue;
 			}
-			result.add(collection);
+			if (collection.getChance() > 0 && hasEligibleReward(player, collection)) {
+				result.add(collection);
+			}
 		}
 		return result;
 	}
@@ -649,7 +643,7 @@ public class DecomposeAction extends AbstractItemAction {
 	private ExtractedItemsCollection selectItemByChance(Collection<ExtractedItemsCollection> itemsCollections) {
 		float sumOfChances = calcSumOfChances(itemsCollections);
 		float currentSum = 0f;
-		float rnd = (float) Rnd.get(0, (int) (sumOfChances - 1) * 1000) / 1000;
+		double rnd = (double) Rnd.get() * sumOfChances;
 		ExtractedItemsCollection selectedCollection = null;
 		for (ExtractedItemsCollection collection : itemsCollections) {
 			currentSum += collection.getChance();

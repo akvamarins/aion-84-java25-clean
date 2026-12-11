@@ -62,22 +62,29 @@ import com.aionemu.gameserver.world.knownlist.PlayerAwareKnownList;
 
 public class MinionService {
 
-	private List<Integer> minions;
 	private MinionBuff mb;
 	Logger log = LoggerFactory.getLogger(MinionService.class);
 	private ScheduledFuture<?> conbine = null;
 
 	public void init() {
-		this.minions = DataManager.MINION_DATA.getAll();
 		this.mb = new MinionBuff();
-		log.info("[MinionService] Loaded " + minions.size() + " Minions");
+		log.info("[MinionService] Loaded {} Minions", DataManager.MINION_DATA.getAll().size());
 	}
 
 	public void makeMinion(final Player player, final int itemObjId) {
 		final Item item = player.getInventory().getItemByObjId(itemObjId);
+		if (item == null || !item.getItemTemplate().getMinionTicket()) {
+			return;
+		}
 		final ItemTemplate it = item.getItemTemplate();
 		ItemMinionList minionList = DataManager.ITEM_MINION_LIST.getMinionList(it.getMinionList());
-		final int minionRnd = RndArray.get(minionList.getMinionId());
+		if (minionList == null || minionList.getMinionId().isEmpty()
+			|| minionList.getMinionId().stream().anyMatch(id -> DataManager.MINION_DATA.getMinionTemplate(id) == null)) {
+			log.warn("Minion contract {} refers to incomplete reward list {}", item.getItemId(), it.getMinionList());
+			PacketSendUtility.sendMessage(player, "This minion contract is unavailable because its reward list is incomplete.");
+			return;
+		}
+		MinionTemplate reward = DataManager.MINION_DATA.getMinionTemplate(RndArray.get(minionList.getMinionId()));
 		PacketSendUtility.broadcastPacketAndReceive(player, new SM_ITEM_USAGE_ANIMATION(player.getObjectId(), item.getObjectId(), item.getItemId(), 1500, 0));
 		player.getController().cancelTask(TaskId.ITEM_USE);
 		final ItemUseObserver moveObserver = new ItemUseObserver() {
@@ -97,28 +104,6 @@ public class MinionService {
 			public void run() {
 				player.getController().cancelTask(TaskId.ITEM_USE);
 				player.getObserveController().removeObserver(moveObserver);
-				int minionId = 0;
-				String grade = "";
-				String name = "";
-				if (!it.getMinionTicket()) {
-					return;
-				}
-				if (it.isMinionCashContract()) {
-					minionId = minionRnd;
-					final MinionTemplate mt = DataManager.MINION_DATA.getMinionTemplate(minionId);
-					grade = mt.getGrade();
-					name = mt.getName();
-				} else {
-					for (Integer asd : MinionService.this.minions) {
-						MinionTemplate mt2 = DataManager.MINION_DATA.getMinionTemplate(asd);
-						if (mt2.getLevel() == 1) {
-							minionId = minionRnd;
-							MinionTemplate mt3 = DataManager.MINION_DATA.getMinionTemplate(minionId);
-							grade = mt3.getGrade();
-							name = mt3.getName();
-						}
-					}
-				}
 				if (!player.getInventory().decreaseByObjectId(itemObjId, 1)) {
 					return;
 				}
@@ -133,7 +118,7 @@ public class MinionService {
 						ClassChangeService.onUpdateQuest25545(player);
 					}
 				}
-				MinionCommonData mcd = player.getMinionList().addNewMinion(player, minionId, name, grade, 1, 0);
+				MinionCommonData mcd = player.getMinionList().addNewMinion(player, reward.getId(), reward.getName(), reward.getGrade(), 1, 0);
 				if (mcd != null) {
 					PacketSendUtility.sendPacket(player, new SM_MINIONS(2, mcd, 0));
 				}

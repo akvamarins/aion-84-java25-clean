@@ -78,6 +78,7 @@ import com.aionemu.gameserver.model.account.Account;
 import com.aionemu.gameserver.model.account.PlayerAccountData;
 import com.aionemu.gameserver.model.gameobjects.Item;
 import com.aionemu.gameserver.model.gameobjects.PersistentState;
+import com.aionemu.gameserver.model.gameobjects.player.BindPointPosition;
 import com.aionemu.gameserver.model.gameobjects.player.Equipment;
 import com.aionemu.gameserver.model.gameobjects.player.MacroList;
 import com.aionemu.gameserver.model.gameobjects.player.Mailbox;
@@ -295,6 +296,19 @@ public class PlayerService {
 		DAOManager.getDAO(HouseObjectCooldownsDAO.class).loadHouseObjectCooldowns(player);
 		// load bind point
 		DAOManager.getDAO(PlayerBindPointDAO.class).loadBindPoint(player);
+		BindPointPosition bindPoint = player.getBindPoint();
+		if (bindPoint != null && !DataManager.WORLD_MAPS_DATA.isClientAvailable(bindPoint.getMapId())) {
+			player.setBindPoint(null);
+			bindPoint = null;
+		}
+		if (!DataManager.WORLD_MAPS_DATA.isClientAvailable(player.getWorldId())) {
+			if (bindPoint != null) {
+				World.getInstance().setPosition(player, bindPoint.getMapId(), bindPoint.getX(), bindPoint.getY(), bindPoint.getZ(), bindPoint.getHeading());
+			} else {
+				LocationData start = DataManager.PLAYER_INITIAL_DATA.getSpawnLocation(player.getRace());
+				World.getInstance().setPosition(player, start.getMapId(), start.getX(), start.getY(), start.getZ(), start.getHeading());
+			}
+		}
 		// load craft cooldowns
 		DAOManager.getDAO(CraftCooldownsDAO.class).loadCraftCooldowns(player);
 		// load luna items

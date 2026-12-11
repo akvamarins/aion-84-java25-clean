@@ -43,6 +43,7 @@ import com.aionemu.gameserver.network.aion.serverpackets.SM_EMOTION;
 import com.aionemu.gameserver.network.aion.serverpackets.SM_ITEM_USAGE_ANIMATION;
 import com.aionemu.gameserver.network.aion.serverpackets.SM_NPC_INFO;
 import com.aionemu.gameserver.network.aion.serverpackets.SM_PLAY_MOVIE;
+import com.aionemu.gameserver.network.aion.serverpackets.SM_QUEST_ACTION;
 import com.aionemu.gameserver.network.aion.serverpackets.SM_QUEST_LIST;
 import com.aionemu.gameserver.network.aion.serverpackets.SM_SYSTEM_MESSAGE;
 import com.aionemu.gameserver.questEngine.QuestEngine;
@@ -1230,9 +1231,13 @@ public abstract class QuestHandler extends AbstractQuestHandler implements Const
 	private void sendUpdatePacket(QuestEnv env) {
 		Player player = env.getPlayer();
 		QuestState qs = player.getQuestStateList().getQuestState(questId);
-		// SM_QUEST_ACTION has no verified server opcode in the current 8.6 profile.
-		// Send the mapped full quest list and refresh nearby quest markers instead.
-		refreshQuestList(player);
+		SM_QUEST_ACTION update = qs == null ? null : new SM_QUEST_ACTION(questId, qs.getStatus(), qs.getQuestVars().getQuestVars(), qs.getCompleteCount());
+		if (update != null && update.getOpcode() >= 0) {
+			PacketSendUtility.sendPacket(player, update);
+		}
+		else {
+			refreshQuestList(player);
+		}
 		player.getController().updateZone();
 		player.getController().updateNearbyQuests();
 	}

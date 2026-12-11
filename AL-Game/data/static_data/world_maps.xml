@@ -11,7 +11,7 @@
     <map id="140010000" name="Refuge of Returnees" death_level="0" water_level="3" world_type="ASMODAE" world_size="1024" flags="RECALL RIDE FLY_RIDE PVP DUEL_SAME_RACE"/>
     <map id="210010000" name="Poeta" twin_count="2" beginner_twin_count="6" max_user="200" death_level="0" water_level="100" world_type="ELYSEA" world_size="3072" flags="BIND RECALL GLIDE PVP DUEL_SAME_RACE"/>
     <map id="210020000" name="Eltnen" beginner_twin_count="5" death_level="0" water_level="6" world_type="ELYSEA" world_size="3072" flags="BIND RECALL GLIDE RIDE FLY_RIDE PVP DUEL_SAME_RACE"/>
-    <map id="210030000" name="Verteron" twin_count="3" beginner_twin_count="4" max_user="200" death_level="0" water_level="100" world_type="ELYSEA" world_size="3072" flags="BIND RECALL GLIDE RIDE FLY_RIDE PVP DUEL_SAME_RACE"/>
+    <map id="210030000" name="Verteron" client_available="false" twin_count="3" beginner_twin_count="4" max_user="200" death_level="0" water_level="100" world_type="ELYSEA" world_size="3072" flags="BIND RECALL GLIDE RIDE FLY_RIDE PVP DUEL_SAME_RACE"/>
     <map id="210040000" name="Heiron" beginner_twin_count="3" death_level="0" water_level="100" world_type="ELYSEA" world_size="3072" flags="BIND RECALL GLIDE RIDE FLY_RIDE PVP DUEL_SAME_RACE"/>
     <map id="210050000" name="Inggison" death_level="0" water_level="16" world_type="BALAUREA" world_size="3072" flags="BIND RECALL GLIDE RIDE FLY_RIDE PVP DUEL_SAME_RACE"/>
     <map id="210060000" name="Theobomos" twin_count="1" beginner_twin_count="2" death_level="0" water_level="1" world_type="ELYSEA" world_size="3072" flags="BIND RECALL GLIDE RIDE FLY_RIDE PVP DUEL_SAME_RACE"/>

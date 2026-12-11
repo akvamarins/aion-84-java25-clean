@@ -664,15 +664,8 @@ public class Equipment {
 	 */
 	public FastList<Item> getEquippedItemsWithoutStigma() {
 		FastList<Item> equippedItems = FastList.newInstance();
-		Item twoHanded = null;
-		for (Item item : equipment.values()) {
+		for (Item item : getEquippedItems()) {
 			if (!ItemSlot.isStigma(item.getEquipmentSlot())) {
-				if (item.getItemTemplate().isTwoHandWeapon()) {
-					if (twoHanded != null) {
-						continue;
-					}
-					twoHanded = item;
-				}
 				equippedItems.add(item);
 			}
 		}
@@ -713,19 +706,10 @@ public class Equipment {
 	 */
 	public FastList<Item> getEquippedForApparence() {
 		FastList<Item> equippedItems = FastList.newInstance();
-		Item twoHanded = null;
-		for (Item item : equipment.values()) {
+		for (Item item : getEquippedItems()) {
 			long slot = item.getEquipmentSlot();
-			if (!ItemSlot.isStigma(slot) || slot > ItemSlot.GLYPH.getSlotIdMask()) {
-				if (slot <= ItemSlot.BRACELET.getSlotIdMask()) {
-					if (item.getItemTemplate().isTwoHandWeapon()) {
-						if (twoHanded != null) {
-							continue;
-						}
-						twoHanded = item;
-					}
-					equippedItems.add(item);
-				}
+			if (slot <= ItemSlot.BRACELET.getSlotIdMask() && !ItemSlot.isStigma(slot)) {
+				equippedItems.add(item);
 			}
 		}
 		return equippedItems;

@@ -69,6 +69,10 @@ public class MySQL5PlayerEffectsDAO extends PlayerEffectsDAO {
 				while (rset.next()) {
 					int skillId = rset.getInt("skill_id");
 					int skillLvl = rset.getInt("skill_lvl");
+					// The Poeta speed NPC previously applied the boss's attack buff at level 540.
+					if (skillId == 22883 && skillLvl == 540) {
+						continue;
+					}
 					int remainingTime = rset.getInt("current_time");
 					long endTime = rset.getLong("end_time");
 

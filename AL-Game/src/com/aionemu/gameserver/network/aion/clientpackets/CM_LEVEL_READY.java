@@ -70,6 +70,8 @@ public class CM_LEVEL_READY extends AionClientPacket {
 	@Override
 	protected void runImpl() {
 		Player activePlayer = getConnection().getActivePlayer();
+		// Initial login pre-spawns the player and already sends the saved quickbar.
+		boolean restoreQuickbar = !activePlayer.isSpawned();
 
 		if (activePlayer.getHouseRegistry() != null) {
 			sendPacket(new SM_HOUSE_OBJECTS(activePlayer));
@@ -162,6 +164,9 @@ public class CM_LEVEL_READY extends AionClientPacket {
             MinionService.getInstance().spawnMinion(activePlayer, activePlayer.getCommonData().getLastMinion());
         }
 		activePlayer.setPortAnimation(2);
+		if (restoreQuickbar) {
+			TeleportService2.resendQuickbarSettings(activePlayer);
+		}
 		PacketSendUtility.sendPacket(activePlayer, new SM_YOUTUBE_VIDEO());
 	}
 }

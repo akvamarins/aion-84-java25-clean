@@ -80,9 +80,6 @@
             <drop item_id="182010000" chance="10.00" min_amount="1" max_amount="1" no_reduce="false" eachmember="false" name="Faded Membrane" />
             <drop item_id="182010003" chance="10.00" min_amount="1" max_amount="1" no_reduce="false" eachmember="false" name="Faded Essence" />
         </drop_group>
-        <drop_group name="QUEST_COMMON" use_category="true" race="PC_ALL">
-            <drop item_id="182216249" chance="10.00" min_amount="1" max_amount="1" no_reduce="false" eachmember="false" name="Thin Flute Of Elim" />
-        </drop_group>
         <drop_group name="STONE_JUNK" use_category="true" race="PC_ALL">
             <drop item_id="182010005" chance="10.00" min_amount="1" max_amount="1" no_reduce="false" eachmember="false" name="Faded Elemental Stone Fragment" />
         </drop_group>

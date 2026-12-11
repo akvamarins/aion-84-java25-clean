@@ -26,16 +26,12 @@ import com.aionemu.gameserver.network.aion.AionServerPacket;
  */
 public class SM_TELEPORT_LOC extends AionServerPacket {
 
-	private int portAnimation;
-	private int mapId;
-	private int instanceId;
-	private float x, y, z;
-	private byte heading;
-	private boolean isInstance;
+	private final int portAnimation;
+	private final int mapId;
+	private final float x, y, z;
+	private final byte heading;
 
-	public SM_TELEPORT_LOC(boolean isInstance, int instanceId, int mapId, float x, float y, float z, byte heading, int portAnimation) {
-		this.isInstance = isInstance;
-		this.instanceId = instanceId;
+	public SM_TELEPORT_LOC(int mapId, float x, float y, float z, byte heading, int portAnimation) {
 		this.mapId = mapId;
 		this.x = x;
 		this.y = y;
@@ -50,8 +46,9 @@ public class SM_TELEPORT_LOC extends AionServerPacket {
 	@Override
 	protected void writeImpl(AionConnection con) {
 		writeC(portAnimation); // portAnimation
-		writeD(mapId);// new 4.3 NA -->old //writeH(mapId & 0xFFFF);
-		writeD(isInstance ? instanceId : mapId); // mapId | instanceId
+		writeD(mapId);
+		// The client uses its level ID here. The server's instance index stays in the server position.
+		writeD(mapId);
 		writeF(x); // x
 		writeF(y); // y
 		writeF(z); // z

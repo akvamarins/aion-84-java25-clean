@@ -145,6 +145,11 @@ public class TeleportService2 {
 			return;
 		}
 
+		if (!DataManager.WORLD_MAPS_DATA.isClientAvailable(locationTemplate.getMapId())) {
+			PacketSendUtility.sendPacket(player, SM_SYSTEM_MESSAGE.STR_CANNOT_MOVE_TO_AIRPORT_NO_ROUTE);
+			return;
+		}
+
 		if (location.getRequiredQuest() > 0) {
 			if (player.getRace() == Race.ELYOS) {
 				QuestState qs = player.getQuestStateList().getQuestState(location.getRequiredQuest());
@@ -236,7 +241,6 @@ public class TeleportService2 {
 	}
 
 	private static void sendLoc(final Player player, final int mapId, final int instanceId, final float x, final float y, final float z, final byte h, final TeleportAnimation animation) {
-		boolean isInstance = DataManager.WORLD_MAPS_DATA.getTemplate(mapId).isInstance();
 		int delay = TELEPORT_DEFAULT_DELAY;
 
 		if (animation.equals(TeleportAnimation.BEAM_ANIMATION)) {
@@ -246,10 +250,10 @@ public class TeleportService2 {
 			player.setPortAnimation(11);
 		}
 		if (player.getLevel() >= 66) {
-			PacketSendUtility.sendPacket(player, new SM_TELEPORT_LOC(isInstance, instanceId, mapId, x, y, z, h, 3));// 3 = Archdaeva Animation
+			PacketSendUtility.sendPacket(player, new SM_TELEPORT_LOC(mapId, x, y, z, h, 3));// 3 = Archdaeva Animation
 		}
 		else {
-			PacketSendUtility.sendPacket(player, new SM_TELEPORT_LOC(isInstance, instanceId, mapId, x, y, z, h, animation.getStartAnimationId()));
+			PacketSendUtility.sendPacket(player, new SM_TELEPORT_LOC(mapId, x, y, z, h, animation.getStartAnimationId()));
 		}
 		player.unsetPlayerMode(PlayerMode.RIDE);
 		playerTransformation(player);
@@ -323,6 +327,10 @@ public class TeleportService2 {
 	}
 
 	public static void teleportDeadTo(Player player, int worldId, int instanceId, float x, float y, float z, byte heading) {
+		if (!DataManager.WORLD_MAPS_DATA.isClientAvailable(worldId)) {
+			PacketSendUtility.sendPacket(player, SM_SYSTEM_MESSAGE.STR_CANNOT_MOVE_TO_AIRPORT_NO_ROUTE);
+			return;
+		}
 		player.getController().onLeaveWorld();
 		World.getInstance().despawn(player);
 		World.getInstance().setPosition(player, worldId, instanceId, x, y, z, heading);
@@ -375,6 +383,10 @@ public class TeleportService2 {
 	 * @return
 	 */
 	public static boolean teleportTo(final Player player, final int worldId, final int instanceId, final float x, final float y, final float z, final byte heading, TeleportAnimation animation) {
+		if (!DataManager.WORLD_MAPS_DATA.isClientAvailable(worldId)) {
+			PacketSendUtility.sendPacket(player, SM_SYSTEM_MESSAGE.STR_CANNOT_MOVE_TO_AIRPORT_NO_ROUTE);
+			return false;
+		}
 		if (player.getLifeStats().isAlreadyDead()) {
 			return false;
 		}
@@ -480,10 +492,12 @@ public class TeleportService2 {
 		}
 		sendWorldSwitchMessage(player, currentWorldId, worldId, isInstance);
 		AchievementService.getInstance().onUpdateAchievementAction(player, worldId, 1, AchievementActionType.ENTER_WORLD);
-		resendQuickbarSettings(player);
+		if (currentWorldId == worldId) {
+			resendQuickbarSettings(player);
+		}
 	}
 
-	private static void resendQuickbarSettings(Player player) {
+	public static void resendQuickbarSettings(Player player) {
 		if (player.getPlayerSettings() == null) {
 			return;
 		}
@@ -751,7 +765,7 @@ public class TeleportService2 {
 		player.getController().onLeaveWorld();
 		World.getInstance().despawn(player);
 		WorldReviveStartPoints startPoint = getReviveWorldStartPoints(worldId, player.getRace(), player.getLevel());
-		if (startPoint != null) {
+		if (startPoint != null && DataManager.WORLD_MAPS_DATA.isClientAvailable(startPoint.getReviveWorld())) {
 			World.getInstance().setPosition(player, startPoint.getReviveWorld(), 0, startPoint.getX(), startPoint.getY(), startPoint.getZ(), (byte) startPoint.getH());
 		} else {
 			moveToBindLocation(player, false);

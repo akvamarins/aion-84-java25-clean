@@ -69,8 +69,7 @@ public final class Aion84ServerPacketsOpcodes {
 		register(SM_MESSAGE.class, 0x018);
 		register(SM_SYSTEM_MESSAGE.class, 0x019);
 		register(SM_INVENTORY_INFO.class, 0x01A);
-		// Keep SM_INVENTORY_ADD_ITEM unmapped until its 8.6 payload is verified.
-		// The first live 0x1B trial was followed immediately by an aion.bin crash.
+		register(SM_INVENTORY_ADD_ITEM.class, 0x01B);
 		// Required UI replies for NPC dialogs and item stack updates. These IDs
 		// match the repository's 8.4 reference table; confirm against the live
 		// client after the next interaction capture.
@@ -83,6 +82,7 @@ public final class Aion84ServerPacketsOpcodes {
 		register(SM_TRADELIST.class, 0x0FF);
 		register(SM_ITEM_USAGE_ANIMATION.class, 0x0B7);
 		register(SM_PLAYER_INFO.class, 0x020);
+		register(SM_UPDATE_PLAYER_APPEARANCE.class, 0x024);
 		register(SM_GAME_TIME.class, 0x026);
 		register(SM_SKILL_LIST.class, 0x02C);
 		register(SM_MOVE.class, 0x037);
@@ -92,6 +92,8 @@ public final class Aion84ServerPacketsOpcodes {
 		register(SM_EMOTION.class, 0x025);
 		register(SM_QUEST_LIST.class, 0x047);
 		register(SM_QUEST_COMPLETED_LIST.class, 0x07B);
+		// The 8.6 client consumes the quest state update here and refreshes the completed marker.
+		register(SM_QUEST_ACTION.class, 0x07C);
 		register(SM_NEARBY_QUESTS.class, 0x07F);
 		// The installed client parses loot status as target ID + state + DWORD,
 		// and the loot list as target ID + count + 16-byte item records.

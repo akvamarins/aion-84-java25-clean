@@ -69,7 +69,8 @@ public class PetCommonData extends VisibleObjectTemplate implements IExpirable {
 		PetTemplate template = DataManager.PET_DATA.getPetTemplate(petId);
 		if (template.ContainsFunction(PetFunctionType.FOOD)) {
 			int flavourId = template.getPetFunction(PetFunctionType.FOOD).getId();
-			int lovedLimit = DataManager.PET_FEED_DATA.getFlavourById(flavourId).getLovedFoodLimit();
+			var flavour = DataManager.PET_FEED_DATA.getFlavourById(flavourId);
+			int lovedLimit = flavour == null ? 0 : flavour.getLovedFoodLimit();
 			feedProgress = new PetFeedProgress((byte) (lovedLimit & 0xFF));
 		}
 		if (template.ContainsFunction(PetFunctionType.DOPING)) {

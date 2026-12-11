@@ -51,7 +51,7 @@ public class SM_INVENTORY_UPDATE_ITEM extends AionServerPacket {
 		ItemTemplate itemTemplate = item.getItemTemplate();
 
 		writeD(item.getObjectId());
-		writeNameId(itemTemplate.getNameId()); // Includes writeH(0x24) + writeD(itemNameId) + writeH(0x00);
+		writeNameId(itemTemplate.getNameId());
 
 		ItemInfoBlob itemInfoBlob;
 		switch (updateType) {
@@ -68,8 +68,7 @@ public class SM_INVENTORY_UPDATE_ITEM extends AionServerPacket {
 		}
 		itemInfoBlob.writeMe(getBuf());
 
-		if (updateType.isSendable()) {
-			writeH(updateType.getMask());
-		}
+		writeD(updateType.isSendable() ? updateType.getMask() : 0);
+		writeC(0);
 	}
 }
