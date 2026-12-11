@@ -17,6 +17,8 @@
 package com.aionemu.gameserver.network.aion;
 
 import java.io.IOException;
+import java.net.InetAddress;
+import java.net.NetworkInterface;
 import java.nio.channels.SocketChannel;
 
 import org.slf4j.Logger;
@@ -64,8 +66,14 @@ public class GameConnectionFactoryImpl implements ConnectionFactory {
 	 */
 	@Override
 	public AConnection create(SocketChannel socket, Dispatcher dispatcher) throws IOException {
+		InetAddress remoteAddress = socket.socket().getInetAddress();
+		if (NetworkConfig.LOCAL_CLIENTS_ONLY && !remoteAddress.isLoopbackAddress() && NetworkInterface.getByInetAddress(remoteAddress) == null) {
+			socket.close();
+			return null;
+		}
+
 		if (NetworkConfig.ENABLE_FLOOD_CONNECTIONS) {
-			String host = socket.socket().getInetAddress().getHostAddress();
+			String host = remoteAddress.getHostAddress();
 			final Result isFlooding = floodAcceptor.isFlooding(host, true);
 			switch (isFlooding) {
 				case REJECTED: {

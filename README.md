@@ -12,9 +12,16 @@ An Aion server based on AionLightning and AionGerman-Core. The build targets Win
    ```
 
 3. Run `build.bat`. The server files and launch scripts appear in `build/dist`.
-4. Run `START_ALL_SERVERS.bat`. To start individual services, use `START_LOGIN_SERVER.bat`, `START_CHAT_SERVER.bat`, or `START_GAME_SERVER.bat`.
+4. Run `START_ALL_SERVERS.bat`. To start individual services, use `START_LOGIN_SERVER.bat`, `START_CHAT_SERVER.bat`, or `START_GAME_SERVER.bat`. Before selecting Siel in the client, wait for `Gameserver #1 is now online.` in the LoginServer console. GameServer can take several minutes to load.
 
 The installer verifies archive checksums and extracts the JDK and Maven to `portable-tools/jdk25` and `portable-tools/maven`. [Eclipse Temurin](https://adoptium.net/temurin/releases/?version=25) · [Apache Maven 3.9.9](https://archive.apache.org/dist/maven/maven-3/3.9.9/binaries/)
+
+## Connection errors
+
+- If account creation fails and the LoginServer log shows `Unknown column 'toll'`, apply the [database update](DB/RESTORE.md#update-an-existing-installation).
+- If the client shows error (6) after selecting Siel, check `build/dist/AL-Login/log/console.log` for the GameServer registration and the result of `CM_PLAY`. If LoginServer accepts `CM_PLAY`, check the advertised GameServer address in the `Server list entry` log line and look for the incoming connection in `build/dist/AL-Game/log/console.log`.
+
+The tested 8.6 client logs in at `127.0.0.1:2106` and needs the computer's non-loopback IPv4 address to connect to GameServer. For a local-only source build, set that address as the `default` in `AL-Game/config/network/ipconfig.xml` and as `gameserver.network.client.host` in `AL-Game/config/network/network.properties`. Set `gameserver.network.client.local_only = true` in the same properties file to restrict gameplay to clients on the same computer. Rebuild and wait for GameServer to register before logging in.
 
 ## Aion 8.6 changes
 

@@ -32,6 +32,8 @@ public class NetworkConfig {
 	 */
 	@Property(key = "gameserver.network.client.host", defaultValue = "*")
 	public static String GAME_BIND_ADDRESS;
+	@Property(key = "gameserver.network.client.local_only", defaultValue = "false")
+	public static boolean LOCAL_CLIENTS_ONLY;
 	/**
 	 * Max allowed online players
 	 */

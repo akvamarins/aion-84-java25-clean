@@ -12,6 +12,16 @@ mariadb -u root -p < DB\aion86-mariadb-clean-2026-12-11.sql
 
 If `mariadb.exe` is outside `PATH`, use its full path. The import stops on a table-name conflict and preserves existing tables.
 
+## Update an existing installation
+
+If you imported an earlier dump and the LoginServer reports `Unknown column 'toll'` during account creation, run this statement as a MariaDB user with permission to alter the login database.
+
+```sql
+ALTER TABLE al_server_ls.account_data ADD COLUMN IF NOT EXISTS toll BIGINT NOT NULL DEFAULT 0;
+```
+
+The update preserves existing accounts, and the current dump includes the column.
+
 ## Configure connections
 
 Create a MariaDB user with your own password and register the GameServer. Replace both `REPLACE_…` values in this example.

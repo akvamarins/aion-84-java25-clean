@@ -1440,6 +1440,7 @@ CREATE TABLE `account_data` (
   `question` varchar(50) DEFAULT NULL,
   `answer` varchar(50) DEFAULT NULL,
   `balance` float DEFAULT NULL,
+  `toll` bigint(20) NOT NULL DEFAULT 0,
   `luna` bigint(13) NOT NULL DEFAULT 0,
   `return_account` tinyint(1) NOT NULL DEFAULT 0,
   `return_end` timestamp NOT NULL DEFAULT current_timestamp() ON UPDATE current_timestamp(),
