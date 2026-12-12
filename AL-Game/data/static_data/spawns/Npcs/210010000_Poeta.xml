@@ -1511,10 +1511,6 @@
 			<spot x="845.0" y="1210.0" z="118.6" h="90"/>
 		</spawn>
 		<!-- Retail Poeta helper 7.9 -->
-		<spawn npc_id="203726" respawn_time="295">
-			<spot x="847.0" y="1212.0" z="118.6" h="90"/>
-		</spawn>
-		<!-- Retail Poeta helper 7.9 -->
 		<spawn npc_id="203732" respawn_time="295">
 			<spot x="842.0" y="1215.0" z="118.6" h="90"/>
 		</spawn>

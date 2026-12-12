@@ -46,6 +46,7 @@ public final class Aion84PacketHandlerFactory {
 		addPacket(new CM_TARGET_SELECT(0x0D7, State.IN_GAME)); // Captured body is objectId(D)+selectionType(C); IDs match SM_NPC_INFO
 		addPacket(new CM_SHOW_DIALOG(0x02F1, State.IN_GAME)); // Observed after selecting/interacting with NPCs; body is target objectId(D)
 		addPacket(new CM_DIALOG_SELECT(0x02E1, State.IN_GAME)); // Captured 18-byte target/dialog/reward/page/quest selection body
+		addPacket(new CM_TELEPORT_SELECT(0x014C, State.IN_GAME)); // Captured teleporter object ID, destination ID and trailing short
 		addPacket(new CM_CASTSPELL(0x0E4, State.IN_GAME)); // Captured 14-byte body matches skillId/level/targetType/target/hitTime/unk
 		addPacket(new CM_USE_ITEM(0x0E1, State.IN_GAME)); // Captured twice on scroll use: item objectId(D)+use type(C); not legacy 7.5 target-select here
 		addPacket(new CM_EQUIP_ITEM(0x00D6, State.IN_GAME)); // Captured action(C), slot(Q), item ID(D) when equipping Old Paint Rings

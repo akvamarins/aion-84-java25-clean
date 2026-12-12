@@ -16,6 +16,8 @@
  */
 package com.aionemu.gameserver.network.aion.serverpackets;
 
+import java.util.Comparator;
+
 import com.aionemu.commons.database.dao.DAOManager;
 import com.aionemu.gameserver.configs.administration.AdminConfig;
 import com.aionemu.gameserver.configs.main.MembershipConfig;
@@ -204,6 +206,7 @@ public class SM_PLAYER_INFO extends AionServerPacket {
 		int mask = 0;
 
 		FastList<Item> items = player.getEquipment().getEquippedForApparence();
+		items.sort(Comparator.comparingLong(Item::getEquipmentSlot));
 		for (Item item : items) {
 			if (item.getItemTemplate().isTwoHandWeapon()) {
 				ItemSlot[] slots = ItemSlot.getSlotsFor(item.getEquipmentSlot());
